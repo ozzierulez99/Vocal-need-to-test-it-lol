@@ -1,0 +1,120 @@
+{
+ "name": "808 - Fault Line Chopped 808",
+ "description": "Short break-friendly 808. A tuned root with an upper distorted flick that decays well ahead of the main body.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.79,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "soft_clip",
+   "warp_amount": 0.26
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0036,
+   "hold": 0.0,
+   "decay": 0.25,
+   "sustain": 0.13,
+   "release": 0.03
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.03,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.069,
+   "sustain": 0.0,
+   "release": 0.016
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 56.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 38.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 315.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 1460.0,
+    "kParamGain2": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.51,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

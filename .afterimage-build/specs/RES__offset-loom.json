@@ -1,0 +1,237 @@
+{
+ "name": "Offset Loom",
+ "description": "A held note turns sustained audio into three unequal accents per cycle. Play repeated single notes and dyads around MIDI 55\u201377. Accents restart on each note so they can be phrased against any tempo.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "sample_playback_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.32,
+   "pan": 0.0,
+   "sample_center_pan": false,
+   "sample_loop": "forward",
+   "sample_loop_start": 8.0,
+   "sample_loop_end": 92.0,
+   "sample_loop_crossfade": 14.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.52,
+   "resonance": 21.0,
+   "drive": 4.0,
+   "wet": 68.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.005,
+   "hold": 0.01,
+   "decay": 0.2,
+   "sustain": 0.9,
+   "release": 0.18
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Retrig",
+   "beat_sync": false,
+   "rate": 2.2,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.08,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.13,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.27,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.3,
+     "y": 0.32,
+     "tension": 0.5
+    },
+    {
+     "x": 0.39,
+     "y": 0.32,
+     "tension": 0.5
+    },
+    {
+     "x": 0.44,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.61,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65,
+     "y": 0.55,
+     "tension": 0.5
+    },
+    {
+     "x": 0.77,
+     "y": 0.55,
+     "tension": 0.5
+    },
+    {
+     "x": 0.84,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.96,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.08,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.43,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.32,
+     "tension": 0.5
+    },
+    {
+     "x": 0.24,
+     "y": 0.18,
+     "tension": 0.5
+    },
+    {
+     "x": 0.68,
+     "y": 0.93,
+     "tension": 0.63
+    },
+    {
+     "x": 1.0,
+     "y": 0.32,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Cut",
+   "value": 78.0
+  },
+  {
+   "name": "Thread",
+   "value": 54.0
+  },
+  {
+   "name": "Phase",
+   "value": 28.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXPhaser",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamRate": 0.18,
+    "kParamDepth": 44.0,
+    "kParamFeedback": 13.0,
+    "kParamFreq": 990.0,
+    "kParamNumPoles": 4.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": -29.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.resonance",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator0.volume",
+   "amount": 24.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx0.wet",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "filter0.wet",
+   "amount": -15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 5.0,
+  "master_volume": 0.46,
+  "portamento_time": 0.0
+ }
+}

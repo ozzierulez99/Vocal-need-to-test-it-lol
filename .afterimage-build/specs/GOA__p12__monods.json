@@ -1,0 +1,101 @@
+{
+ "name": "Sugar Static - Mono Downsample",
+ "description": "Mono variation of Sugar Static: a dry rounded lead with a light downsampled grit on the stronger peaks.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.43,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 142.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.13,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.67,
+   "resonance": 12.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.29,
+   "sustain": 0.75,
+   "release": 0.13
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Pixel",
+   "value": 27.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 6.0,
+   "params": {
+    "kParamMode": "kDownsample",
+    "kParamDrive": 28.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.46,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,32 @@
+Preset: Air Handler over Tiles
+Description: Drone / Room Tone. Filtered brown airflow and a faint pair of electrical-like harmonics share a steady room. Its job is to make a long pause feel occupied.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.25  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.09  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.04  pan=+0  noise_type=Brown
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.44  resonance=7%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1280.0ms  decay=2.40s  sustain=0.88  release=1.55s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free  mono
+
+Macro 1 "Airflow": 33%
+Macro 2 "Distance": 26%
+
+FX chain:
+  - FXReverb (wet=16%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator3.volume: +7%, bipolar
+  - macro0 -> oscillator3.volume: +21%
+  - macro1 -> fx0.wet: +26%
+
+Global: master_volume=0.30  mono=on  poly=1

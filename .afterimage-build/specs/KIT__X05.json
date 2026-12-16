@@ -1,0 +1,164 @@
+{
+ "name": "Sinkhole",
+ "description": "Sub impact. A falling low body with a slow, shallow pitch component and a short filtered strike above it.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.78,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 6.0,
+   "fine": 15.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.22
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.52,
+   "resonance": 18.0,
+   "drive": 9.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 1.04,
+   "sustain": 0.0,
+   "release": 0.17
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.108,
+   "sustain": 0.0,
+   "release": 0.027
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.44,
+   "sustain": 0.0,
+   "release": 0.05
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.094,
+   "sustain": 0.0,
+   "release": 0.022
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 62.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 55.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 255.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 3600.0,
+    "kParamGain2": -1.7
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 69.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 3.0,
+    "kParamAttack": 14.0,
+    "kParamRelease": 112.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator0.pitch",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env3",
+   "destination": "oscillator1.volume",
+   "amount": 42.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env3",
+   "destination": "oscillator3.volume",
+   "amount": 37.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

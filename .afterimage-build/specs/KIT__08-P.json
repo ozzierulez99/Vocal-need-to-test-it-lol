@@ -1,0 +1,151 @@
+{
+ "name": "Perc - Copper Procession Foundry Bell",
+ "description": "Midrange bell percussion. A lower bell tone and two faster inharmonic modes. There is a brief harder strike before it falls into the shared room.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.4,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 25.0,
+   "volume": 0.0,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": -32.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.391,
+   "sustain": 0.0,
+   "release": 0.077
+  },
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.095,
+   "sustain": 0.0,
+   "release": 0.023
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.038,
+   "sustain": 0.0,
+   "release": 0.015
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Distance",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 49.0,
+   "params": {
+    "kParamMode": "kDiode1",
+    "kParamDrive": 35.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 484.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 3900.0,
+    "kParamGain2": -1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 26.0,
+    "kParamDelay": 20.0,
+    "kParamWidth": 64.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 40.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

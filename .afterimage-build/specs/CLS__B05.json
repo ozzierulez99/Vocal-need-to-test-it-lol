@@ -1,0 +1,148 @@
+{
+ "name": "Picked Floor",
+ "description": "Picked synth-bass for guitar arrangements. A solid triangle and saw bass voice with a small high pick transient. Soft accents retain the pitch, and harder accents add a bit of amp-like edge.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.25,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.15
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.22
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.58,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.59,
+   "resonance": 12.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.45,
+   "sustain": 0.55,
+   "release": 0.064
+  },
+  {
+   "attack": 0.0016,
+   "hold": 0.0,
+   "decay": 0.076,
+   "sustain": 0.0,
+   "release": 0.024
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 43.0,
+   "params": {
+    "kParamMode": "kDiode1",
+    "kParamDrive": 30.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 320.0,
+    "kParamGain1": -2.6,
+    "kParamFreq2": 2430.0,
+    "kParamGain2": 1.1
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 59.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 2.4,
+    "kParamAttack": 12.0,
+    "kParamRelease": 82.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator4.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,39 @@
+Preset: Hive at the Mic
+Description: Swarm fly-by transition. A centered hum leads two slightly spread, wavering wings and quieter rushing air. Slow pan and color motion suggest a grouped pass with several insects inside it.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.24  pan=-19  wavetable=analog_basic  table_pos=0.0  warp=fold(0.29)
+Osc B: ON   octave=+0  volume=0.26  pan=+20  wavetable=analog_basic  table_pos=0.0  warp=bend(0.43)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.07  pan=+0  noise_type=Pink
+Osc Sub: ON   octave=+0  volume=0.31  pan=+0  sub_shape=pulse
+
+Filter 1: ON   type=bandpass_12  cutoff=0.44  resonance=23%  drive=7%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=220.0ms  decay=0.98s  sustain=0.65  release=0.24s
+Env 2: attack=460.0ms  decay=0.81s  sustain=0.37  release=0.19s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free
+LFO 2: rate=2  mode=Free
+
+Macro 1 "Swarm": 44%
+
+FX chain:
+  - FXDistortion (wet=51%)
+  - FXEQ (wet=100%)
+  - FXChorus (wet=17%)
+  - FXReverb (wet=11%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator3.volume: +24%
+  - lfo0 -> oscillator0.pan: +19%, bipolar
+  - lfo0 -> oscillator1.pan: -16%, bipolar
+  - lfo0 -> filter0.cutoff: +14%, bipolar
+  - lfo1 -> oscillator0.fine: +28%, bipolar
+  - lfo1 -> oscillator1.fine: -25%, bipolar
+  - macro0 -> oscillator0.warp_amount: +26%
+
+Global: master_volume=0.41  mono=off  poly=5

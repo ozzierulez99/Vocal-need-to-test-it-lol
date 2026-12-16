@@ -1,0 +1,136 @@
+{
+ "name": "Quiet Octave",
+ "description": "Floating sine-and-air bed. A pair of softly pitched sine layers and a tiny band of pink-noise air. The upper sine arrives early enough to blend into the chord, then falls away before the root.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.34,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 9.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.07,
+   "pan": -8.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.74,
+   "resonance": 13.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.14,
+   "hold": 0.0,
+   "decay": 0.78,
+   "sustain": 0.68,
+   "release": 0.37
+  },
+  {
+   "attack": 0.19,
+   "hold": 0.0,
+   "decay": 0.45,
+   "sustain": 0.28,
+   "release": 0.25
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Breath",
+   "value": 22.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 390.0,
+    "kParamGain1": -2.6,
+    "kParamFreq2": 8100.0,
+    "kParamGain2": -1.7
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 19.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 42.0,
+    "kParamDelay": 19.0,
+    "kParamWidth": 85.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator3.volume",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator3.pan",
+   "amount": 6.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

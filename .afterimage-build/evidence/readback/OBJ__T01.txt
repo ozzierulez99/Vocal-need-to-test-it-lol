@@ -1,0 +1,38 @@
+Preset: First Flash
+Description: Flash and rolling thunder transition. A short crack leads a partly pitched low impact. Several uneven rolls travel through a darkening noise tail while the first boom clears.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.18  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.00  pan=+3  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.28  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.00  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.34  resonance=14%  drive=8%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1.2ms  decay=2.85s  sustain=0.11  release=0.43s
+Env 2: attack=0.5ms  decay=0.15s  sustain=0.00  release=0.03s
+Env 3: attack=8.0ms  decay=0.28s  sustain=0.00  release=0.10s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Envelope
+
+Macro 1 "Distance": 27%
+
+FX chain:
+  - FXDistortion (wet=56%)
+  - FXEQ (wet=100%)
+  - FXComp (wet=55%)
+  - FXReverb (wet=12%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +46%
+  - env1 -> oscillator0.pitch: +22%
+  - env2 -> oscillator1.volume: +38%
+  - lfo0 -> oscillator4.volume: +43%
+  - lfo0 -> oscillator3.volume: +34%
+  - macro0 -> filter0.cutoff: -17%
+  - macro0 -> fx3.wet: +19%
+
+Global: master_volume=0.42  mono=on  poly=1

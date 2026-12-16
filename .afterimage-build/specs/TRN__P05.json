@@ -1,0 +1,165 @@
+{
+ "name": "Frame Drag",
+ "description": "Short tape-snag pickup \u00b7 Underlay. A small pitched event sags and kinks upward once. The gesture can fill the breath between two syllables.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 93.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.31,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -2.0,
+   "volume": 0.16,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.53,
+   "resonance": 12.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.014,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.12,
+   "release": 0.031
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.11,
+     "y": 0.24,
+     "tension": 0.5
+    },
+    {
+     "x": 0.3,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.48,
+     "y": 0.28,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.87,
+     "y": 0.65,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 40.0
+  },
+  {
+   "name": "Edge",
+   "value": 19.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 26.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.pitch",
+   "amount": 20.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.pitch",
+   "amount": 20.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.3,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

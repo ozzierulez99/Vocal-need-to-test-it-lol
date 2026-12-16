@@ -1,0 +1,34 @@
+Preset: Whiteout Clocked
+Description: Host-synced uplifter · Accent. Soft eighth-note pulses rise through a brighter filter as the gate continues. The pulses stay on the musical grid at different session tempos, with a held root below them.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.27  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+0  wavetable=digital_fm  table_pos=78.0  warp=fm(0.00)  unison=2  detune=0.05
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.04  pan=+0  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.46  resonance=13%  drive=1%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=100.0ms  decay=0.64s  sustain=0.87  release=0.06s
+Env 2: attack=1100.0ms  decay=0.46s  sustain=0.78  release=0.06s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=11  mode=Retrig  beat_sync
+
+Macro 1 "Arc": 60%
+Macro 2 "Wash": 16%
+
+FX chain:
+  - FXChorus (wet=18%)
+  - FXReverb (wet=9%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator1.volume: +49%
+  - env1 -> filter0.cutoff: +29%
+  - env1 -> oscillator1.pitch: +15%
+  - macro1 -> fx1.wet: +24%
+
+Global: master_volume=0.34  mono=off  poly=4

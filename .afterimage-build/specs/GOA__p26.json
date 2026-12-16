@@ -1,0 +1,107 @@
+{
+ "name": "Kitchen Table Duet",
+ "description": "Light touches carry a warm reed. Accented notes ring like a bright tine.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 90.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.63,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 154.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.61,
+   "resonance": 16.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.39,
+   "sustain": 0.73,
+   "release": 0.15
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.23,
+   "sustain": 0.0,
+   "release": 0.074
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": -57.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator1.volume",
+   "amount": 43.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 62.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 10.0,
+  "master_volume": 0.46,
+  "portamento_time": 0.0
+ }
+}

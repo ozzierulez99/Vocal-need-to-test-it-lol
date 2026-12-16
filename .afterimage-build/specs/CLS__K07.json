@@ -1,0 +1,117 @@
+{
+ "name": "Small-Room Grand",
+ "description": "Factory piano for chord support. A factory baby grand with a short synth release and a lightly softened upper note response. This is the clean piano option before full-production layers.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "multisample_source": "piano_grand",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.58,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.64,
+   "resonance": 8.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0028,
+   "hold": 0.0,
+   "decay": 0.94,
+   "sustain": 0.63,
+   "release": 0.23
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Room",
+   "value": 23.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 275.0,
+    "kParamGain1": -2.5,
+    "kParamFreq2": 4160.0,
+    "kParamGain2": -1.2
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 42.0,
+   "params": {
+    "kParamThresh": 0.49,
+    "kParamRatio": 2.2,
+    "kParamAttack": 15.0,
+    "kParamRelease": 88.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 18.0,
+    "kParamDelay": 14.0,
+    "kParamWidth": 65.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 12.0,
+  "portamento_time": 0.0
+ }
+}

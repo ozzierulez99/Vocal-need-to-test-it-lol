@@ -1,0 +1,134 @@
+{
+ "name": "Folded Tines",
+ "description": "Effect first. Linear Fold at 100% wet and Drive 81. A sine with a changing input level lets the fold determine the attack and decay colors.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.54,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.0,
+   "pan": 4.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0035,
+   "hold": 0.0,
+   "decay": 0.38,
+   "sustain": 0.18,
+   "release": 0.082
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.075,
+   "sustain": 0.0,
+   "release": 0.018
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Pressure",
+   "value": 43.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kLinFold",
+    "kParamDrive": 81.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 430.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 4900.0,
+    "kParamGain2": -4.3
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 18.0,
+    "kParamDelay": 12.0,
+    "kParamWidth": 63.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

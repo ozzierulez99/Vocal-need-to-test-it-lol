@@ -1,0 +1,213 @@
+{
+ "name": "Slow-Bloom Sine",
+ "description": "Gliding sine lead. A central sine glides between notes. Soft attack blunts the click, delayed vibrato grows on held notes, and two quiet fine-shifted copies and a short chorus add dimension.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.57,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -5.0,
+   "volume": 0.13,
+   "pan": -13.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 6.0,
+   "volume": 0.12,
+   "pan": 13.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.017,
+   "hold": 0.0,
+   "decay": 0.44,
+   "sustain": 0.78,
+   "release": 0.141
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.2,
+   "mode": "Retrig",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.3,
+   "rise": 0.31,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Voice",
+   "value": 39.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 47.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 20.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamRate": 0.37,
+    "kParamDepth": 2.2,
+    "kParamDelay": 6.6,
+    "kParamFeedback": 3.0,
+    "kParamFilt": 6500.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 315.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 4390.0,
+    "kParamGain2": -1.25
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 24.0,
+    "kParamDelay": 17.0,
+    "kParamWidth": 72.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.fine",
+   "amount": 23.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 20.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator2.fine",
+   "amount": 20.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.42,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.085,
+  "porta_always": true
+ }
+}

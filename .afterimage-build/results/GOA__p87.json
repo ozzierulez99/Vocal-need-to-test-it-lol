@@ -1,0 +1,23 @@
+{
+ "key": "GOA:p87",
+ "book": "GOA",
+ "source_file": "GOATED-RECIPES.md",
+ "anchor": "page-87",
+ "lines": "5586-5657",
+ "orig_id": "80/80",
+ "orig_name": "Thumbprint Freeze",
+ "parent": "",
+ "bank": "01 Signature Instruments",
+ "folder": "Print & Resample",
+ "name": "Thumbprint Freeze",
+ "role": "PRINT & RESAMPLE",
+ "compat": "Manual",
+ "transition_use": "",
+ "special_notes": [],
+ "final_name": "Thumbprint Freeze",
+ "planned_path": "01 Signature Instruments/Print & Resample/Thumbprint Freeze.SerumPreset",
+ "status": "Scrapped",
+ "scrap_reason": "Manual build: needs Held-note.wav/Contact.wav printed from Thumbprint in Serum and a manual granular scan setup in the Serum UI (no renderer or Serum UI available). Scrapped per user: no manual input.",
+ "generation": "Not applicable",
+ "readback": "Not applicable"
+}

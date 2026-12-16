@@ -1,0 +1,84 @@
+{
+ "name": "Moth Clock",
+ "description": "Same-register pairs swell slowly down low and tremble more quickly up high.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 8.0,
+   "volume": 0.12,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.61,
+   "resonance": 12.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.016,
+   "hold": 0.0,
+   "decay": 0.44,
+   "sustain": 0.82,
+   "release": 0.19
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Wings",
+   "value": 39.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "macro0",
+   "destination": "oscillator1.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.42,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,27 @@
+Preset: Afterimage Choir
+Description: A high fifth slowly appears above the held notes and hangs in the reverb.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.56  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+0  wavetable=harmonic_smooth  table_pos=72.0  warp=fm(0.00)  unison=5  detune=0.09
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.64  resonance=12%  drive=2%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=480.0ms  decay=1.85s  sustain=0.74  release=1.20s
+Env 2: attack=2700.0ms  hold=180.0ms  decay=1.25s  sustain=0.88  release=1.50s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Choir": 68%
+
+FX chain:
+  - FXReverb (wet=32%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +57%
+
+Global: master_volume=0.35  mono=off  poly=8

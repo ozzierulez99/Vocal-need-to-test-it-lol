@@ -1,0 +1,32 @@
+Preset: Room Under the Room
+Description: Low-mid room tone · Underlay. Brown noise suggests faint air through a wall. Its slow movement supplies a background during a drumless breakdown.
+Author: serum-mcp
+
+Osc A: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.26  pan=+0  noise_type=Brown
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.42  resonance=13%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=660.0ms  decay=1.18s  sustain=0.82  release=0.79s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free  mono
+
+Macro 1 "Arc": 27%
+Macro 2 "Wash": 24%
+
+FX chain:
+  - FXReverb (wet=15%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> filter0.cutoff: +8%, bipolar
+  - lfo0 -> oscillator3.volume: +6%, bipolar
+  - macro1 -> fx0.wet: +22%
+
+Global: master_volume=0.25  mono=off  poly=2

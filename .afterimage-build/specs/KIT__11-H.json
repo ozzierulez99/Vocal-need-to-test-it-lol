@@ -1,0 +1,121 @@
+{
+ "name": "Hat - Fault Line Tight Hat",
+ "description": "Breakbeat closed hat. A very short pink-noise shell with a little high metallic definition, giving uneven velocities clear roles.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 8.0,
+   "fine": 20.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.33
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.5,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.67,
+   "resonance": 10.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0013,
+   "hold": 0.0,
+   "decay": 0.036,
+   "sustain": 0.0,
+   "release": 0.012
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.012,
+   "sustain": 0.0,
+   "release": 0.007
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 36.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 20.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 3800.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 9850.0,
+    "kParamGain2": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator3.pan",
+   "amount": 7.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.48,
+  "mono": false,
+  "poly_count": 9.0,
+  "portamento_time": 0.0
+ }
+}

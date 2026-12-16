@@ -1,0 +1,123 @@
+{
+ "name": "Velvet Curtains",
+ "description": "Damped midrange chord hold. Two pulse-like tones of different width hold softly against each other. A narrow upper-mid cut and small low-drive finish make this a close, almost dry layer.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 96.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -4.0,
+   "volume": 0.43,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 122.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 5.0,
+   "volume": 0.27,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.55,
+   "resonance": 9.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.048,
+   "hold": 0.0,
+   "decay": 0.64,
+   "sustain": 0.79,
+   "release": 0.19
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 15.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamRate": 0.23,
+    "kParamDepth": 2.0,
+    "kParamDelay": 6.2,
+    "kParamFeedback": 4.0,
+    "kParamFilt": 4600.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 285.0,
+    "kParamGain1": -2.6,
+    "kParamFreq2": 3140.0,
+    "kParamGain2": -1.5
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": false,
+  "poly_count": 9.0,
+  "portamento_time": 0.0
+ }
+}

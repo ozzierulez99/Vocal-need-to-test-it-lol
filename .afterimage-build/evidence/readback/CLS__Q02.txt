@@ -1,0 +1,31 @@
+Preset: Radio Arp
+Description: Filtered saw pulse. A saw has a short opening envelope and a restrained overtone doubling the input. Held notes still describe chord changes because the filtered tail keeps a small harmonic body.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.17  pan=+8  wavetable=analog_mini  table_pos=96.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.49  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_24  cutoff=0.44  resonance=18%  drive=4%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=3.8ms  decay=0.15s  sustain=0.14  release=0.06s
+Env 2: attack=1.8ms  decay=0.08s  sustain=0.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Filter push": 28%
+
+FX chain:
+  - FXDistortion (wet=49%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=8%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +27%
+  - velocity -> filter0.cutoff: +12%
+  - macro0 -> filter0.cutoff: +14%
+
+Global: master_volume=0.43  mono=off  poly=8

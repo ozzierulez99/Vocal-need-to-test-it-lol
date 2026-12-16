@@ -1,0 +1,143 @@
+{
+ "name": "Room Lands Late",
+ "description": "Effect first. Hall with 218 ms predelay, Size 24 and 73% wet. The short first hit leaves a gap before the room arrives.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.55,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 16.0,
+   "volume": 0.0,
+   "pan": 4.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.63,
+   "resonance": 14.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.073,
+   "sustain": 0.0,
+   "release": 0.034
+  },
+  {
+   "attack": 0.0006,
+   "hold": 0.0,
+   "decay": 0.024,
+   "sustain": 0.0,
+   "release": 0.009
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.013,
+   "sustain": 0.0,
+   "release": 0.008
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Direct",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 73.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 24.0,
+    "kParamDelay": 218.0,
+    "kParamWidth": 81.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 470.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 3930.0,
+    "kParamGain2": -2.6
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

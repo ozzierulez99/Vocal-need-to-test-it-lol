@@ -1,0 +1,31 @@
+{
+ "key": "IDL:III04B",
+ "book": "IDL",
+ "source_file": "Idle-Signals-Serum-2-Trilogy.md",
+ "anchor": "iii04b-waterline-contact-harmonic-table",
+ "lines": "2383-2444",
+ "orig_id": "III04B",
+ "orig_name": "Waterline Contact Harmonic Table",
+ "parent": "IDL:III04",
+ "bank": "04 Idle Signals",
+ "folder": "03 Atrium Screensaver",
+ "name": "Waterline Contact Harmonic Table",
+ "role": "Pluck / Droplet",
+ "compat": "Conditional",
+ "transition_use": "",
+ "final_name": "Waterline Contact Harmonic Table",
+ "planned_path": "04 Idle Signals/03 Atrium Screensaver/Waterline Contact Harmonic Table.SerumPreset",
+ "status": "Built",
+ "scrap_reason": "",
+ "compile_notes": [],
+ "generator_output": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/04 Idle Signals/03 Atrium Screensaver/Waterline Contact Harmonic Table.SerumPreset\nNOTE: this preset depends on 1 local file not embedded in the .SerumPreset itself (same real Serum limitation as a hand-drawn wavetable saved from Serum's own editor) -- bundle these alongside the preset if sharing it with anyone else or on another machine:\n  - /home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Tables/User/serum-mcp/wt_c61c775cd883c337.wav",
+ "staging_path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/04 Idle Signals/03 Atrium Screensaver/Waterline Contact Harmonic Table.SerumPreset",
+ "dependencies": [
+  "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Tables/User/serum-mcp/wt_c61c775cd883c337.wav"
+ ],
+ "generation": "Pass",
+ "readback_diffs": [],
+ "wire_type_issues": [],
+ "describe_ok": true,
+ "readback": "Pass"
+}

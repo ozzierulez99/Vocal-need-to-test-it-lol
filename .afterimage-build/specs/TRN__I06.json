@@ -1,0 +1,136 @@
+{
+ "name": "Soft Collision",
+ "description": "Two-stage impact \u00b7 Accent. A brief centered low boom leads into upper fragments panned around it. Independent layer contours leave the top audible after the low hit.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 93.0,
+   "octave": 2.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": -23.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 119.0,
+   "octave": 2.0,
+   "semitone": 0.0,
+   "fine": 9.0,
+   "volume": 0.15,
+   "pan": 23.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.31,
+   "sustain": 0.07,
+   "release": 0.085
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.081,
+   "sustain": 0.0,
+   "release": 0.032
+  },
+  {
+   "attack": 0.005,
+   "hold": 0.0,
+   "decay": 0.15,
+   "sustain": 0.0,
+   "release": 0.048
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Weight",
+   "value": 72.0
+  },
+  {
+   "name": "Edge",
+   "value": 60.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 69.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_source": "macro1",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.table_position",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

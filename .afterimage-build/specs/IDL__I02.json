@@ -1,0 +1,185 @@
+{
+ "name": "Regional Strings",
+ "description": "Pad. Soft, muted broadcast strings with a pulse edge that slowly changes shape. Keep the chord distinct enough to voice under a spoken line.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 83.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.055,
+   "warp_mode": "pwm",
+   "warp_amount": 0.13,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 95.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -3.0,
+   "volume": 0.18,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.48,
+   "resonance": 7.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.39,
+   "hold": 0.0,
+   "decay": 1.36,
+   "sustain": 0.79,
+   "release": 1.02
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.46,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Sweep",
+   "value": 22.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamRate": 0.37,
+    "kParamDepth": 5.0,
+    "kParamDelay": 7.0,
+    "kParamFeedback": 4.0,
+    "kParamFilt": 3700.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 16.0,
+    "kParamDelay": 8.0,
+    "kParamWidth": 33.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 9.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.cutoff",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.31,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

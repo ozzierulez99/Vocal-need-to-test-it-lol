@@ -1,0 +1,83 @@
+{
+ "name": "Clear Ice",
+ "description": "Clean long 808. A centered sine with a short strike and a clear, decaying tuned sustain. Very light saturation adds translation.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.81,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 1.15,
+   "sustain": 0.13,
+   "release": 0.095
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.043,
+   "sustain": 0.0,
+   "release": 0.013
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 37.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 17.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.55,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

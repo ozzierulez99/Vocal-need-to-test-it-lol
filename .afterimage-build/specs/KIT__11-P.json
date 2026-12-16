@@ -1,0 +1,124 @@
+{
+ "name": "Perc - Fault Line Split Button",
+ "description": "Double-contact plastic percussion. A fast high plastic tone and a second, lower pitched impact with separate stage timing, plus a soft diffuse room.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 5.0,
+   "fine": 16.0,
+   "volume": 0.35,
+   "pan": 7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.26
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 10.0,
+   "fine": -18.0,
+   "volume": 0.0,
+   "pan": 3.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.079,
+   "sustain": 0.0,
+   "release": 0.019
+  },
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.016,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 43.0,
+   "params": {
+    "kParamMode": "kAsym",
+    "kParamDrive": 32.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 660.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 3750.0,
+    "kParamGain2": 1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 15.0,
+    "kParamDelay": 12.0,
+    "kParamWidth": 66.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.warp_amount",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

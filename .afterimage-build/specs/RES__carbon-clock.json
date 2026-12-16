@@ -1,0 +1,212 @@
+{
+ "name": "Carbon Clock",
+ "description": "A hit of sample-derived wavetable grain with a compact decay. Use short staccato notes around MIDI 55\u201384. Each strike begins with a darker core and exposes coarse quantization as the note falls.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.3,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "table_position": 48.0,
+   "warp_mode": "quantize",
+   "warp_amount": 0.42,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.34,
+   "resonance": 8.0,
+   "drive": 4.0,
+   "wet": 74.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.009,
+   "decay": 0.135,
+   "sustain": 0.035,
+   "release": 0.087
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.009,
+   "decay": 0.08,
+   "sustain": 0.0,
+   "release": 0.05
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 10.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.4,
+     "y": 0.55,
+     "tension": 0.5
+    },
+    {
+     "x": 0.62,
+     "y": 0.1,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Crush",
+   "value": 49.0
+  },
+  {
+   "name": "Strike",
+   "value": 52.0
+  },
+  {
+   "name": "Scatter",
+   "value": 25.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamMode": "kDownsample",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXHyperD",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamRate": 22.0,
+    "kParamDetune": 16.0,
+    "kParamUnison": 3.0,
+    "kParamDimESize": 13.0,
+    "kParamDimEWet": 8.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator2.warp_amount",
+   "amount": -24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator2.pan",
+   "amount": 16.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 7.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator2.warp_amount",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator2.volume",
+   "amount": -8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator2.volume",
+   "amount": 29.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "env0.decay",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx1.wet",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": -8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 5.0,
+  "master_volume": 0.44,
+  "portamento_time": 0.0
+ }
+}

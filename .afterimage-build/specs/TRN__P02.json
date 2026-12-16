@@ -1,0 +1,123 @@
+{
+ "name": "Needle Return",
+ "description": "Tuned reverse-contour pickup \u00b7 Underlay. A nearly bare tone starts below pitch and comes up from behind the last chord. An overtone briefly appears at the top of the inhale.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.38,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.36,
+   "resonance": 6.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.31,
+   "hold": 0.0,
+   "decay": 0.17,
+   "sustain": 0.88,
+   "release": 0.01
+  },
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.22,
+   "sustain": 0.0,
+   "release": 0.02
+  },
+  {
+   "attack": 0.28,
+   "hold": 0.0,
+   "decay": 0.12,
+   "sustain": 0.52,
+   "release": 0.011
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 39.0
+  },
+  {
+   "name": "Edge",
+   "value": 29.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": -22.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": -22.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_source": "macro1",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.28,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

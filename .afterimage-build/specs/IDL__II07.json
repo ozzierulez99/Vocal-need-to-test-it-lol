@@ -1,0 +1,122 @@
+{
+ "name": "Rubber Checkpoint",
+ "description": "Pluck / Arp voice. A tuned synthetic mallet with a descending resonant filter and a momentary downward pitch settle. It will carry a quick arpeggio without filling the whole bar.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.44,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 63.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.28,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.47,
+   "resonance": 18.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.23,
+   "sustain": 0.05,
+   "release": 0.08
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.033
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Spring",
+   "value": 48.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 26.0,
+    "kParamDelay": 12.0,
+    "kParamWidth": 57.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.36,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

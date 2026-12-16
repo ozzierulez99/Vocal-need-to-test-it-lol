@@ -1,0 +1,27 @@
+Preset: Floor Dial
+Description: The same touch yields a rounded reed low down and a higher, brighter chime up the keyboard.
+Author: serum-mcp
+
+Osc A: ON   octave=+1  volume=0.04  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fold(0.27)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.76  pan=+0  sub_shape=round_rect
+
+Filter 1: ON   type=lowpass_12  cutoff=0.52  resonance=18%  drive=9%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=9.0ms  hold=25.0ms  decay=0.62s  sustain=0.56  release=0.25s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXChorus (wet=17%)
+
+Mod matrix (recognized routes only):
+  - key_track -> oscillator0.volume: +71%
+  - key_track -> oscillator4.volume: -68%
+  - key_track -> filter0.cutoff: +18%
+
+Global: master_volume=0.41  mono=off  poly=8

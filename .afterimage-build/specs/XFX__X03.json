@@ -1,0 +1,126 @@
+{
+ "name": "All Repeats",
+ "description": "Effect first. Delay at 100% wet and Feedback 63. Off-sync times request 0.130 s left and 0.247 s right.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.52,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 5.0,
+   "fine": 10.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.62,
+   "resonance": 10.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.03
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.04,
+   "sustain": 0.0,
+   "release": 0.014
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Drier",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDelay",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamTimeL": 0.13,
+    "kParamTimeR": 0.247,
+    "kParamBeatSync": false,
+    "kParamFeedback": 63.0,
+    "kParamFreq": 4300.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 370.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 4110.0,
+    "kParamGain2": -1.9
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

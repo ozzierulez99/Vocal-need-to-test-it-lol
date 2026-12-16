@@ -1,0 +1,132 @@
+{
+ "name": "Airlock Bubbles",
+ "description": "Pluck / Resonant FX. A softly opening bandpass makes a vowel-like bubble over a short pitched signal. The cavity impression comes from resonance sweeping across harmonics.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 98.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.012,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.43,
+   "resonance": 24.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.35,
+   "sustain": 0.13,
+   "release": 0.16
+  },
+  {
+   "attack": 0.026,
+   "hold": 0.0,
+   "decay": 0.16,
+   "sustain": 0.0,
+   "release": 0.059
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Cavity",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 44.0,
+    "kParamDelay": 40.0,
+    "kParamWidth": 71.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.33,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,29 @@
+Preset: Hollow Sun
+Description: A deep center and slowly drifting high light with relatively little harmonic energy in between.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.52  pan=+0  wavetable=User/serum-mcp/wt_b152237078db6321.wav  table_pos=110.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.76  resonance=10%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=290.0ms  decay=1.28s  sustain=0.84  release=0.83s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free  mono
+
+Macro 1 "Orbit": 75%
+
+FX chain:
+  - FXChorus (wet=9%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.table_position: +40%, bipolar
+
+Global: master_volume=0.36  mono=off  poly=8

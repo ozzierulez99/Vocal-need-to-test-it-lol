@@ -1,0 +1,150 @@
+{
+ "name": "Snare - Snow Glass Wire",
+ "description": "Narrow wire snare. Two quick head tones under a gauzy pink-noise wire. The tail is close and dark.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 1.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 5.0,
+   "fine": 18.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.45,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.58,
+   "resonance": 14.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0018,
+   "hold": 0.0,
+   "decay": 0.155,
+   "sustain": 0.0,
+   "release": 0.032
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.082,
+   "sustain": 0.0,
+   "release": 0.015
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.031,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 60.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 2.6,
+    "kParamAttack": 9.0,
+    "kParamRelease": 69.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 490.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 4870.0,
+    "kParamGain2": -1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 16.0,
+    "kParamDelay": 12.0,
+    "kParamWidth": 57.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.51,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "key": "GOA:p55:ftp",
+ "book": "GOA",
+ "source_file": "GOATED-RECIPES.md",
+ "anchor": "page-55",
+ "lines": "3482-3609",
+ "orig_id": "50/80 variant",
+ "orig_name": "Wrong Staircase - Free-Time Pulse",
+ "parent": "GOA:p55",
+ "bank": "01 Signature Instruments",
+ "folder": "Rhythm & Echoes",
+ "name": "Wrong Staircase - Free-Time Pulse",
+ "role": "RHYTHM & ECHOES",
+ "compat": "Conditional",
+ "transition_use": "",
+ "special_notes": [
+  "Free-time fallback: parent oscillators/Filter 1/FX/Global; arp.enabled=false; A volume=0.008; envelopes, matrix and LFO replaced from the fallback section; macros none"
+ ],
+ "final_name": "Wrong Staircase - Free-Time Pulse",
+ "planned_path": "01 Signature Instruments/Rhythm & Echoes/Wrong Staircase - Free-Time Pulse.SerumPreset",
+ "status": "Built",
+ "scrap_reason": "",
+ "compile_notes": [
+  "Free-time fallback: parent oscillators/Filter 1/FX/Global; arp.enabled=false; A volume=0.008; envelopes, matrix and LFO replaced from the fallback section; macros none"
+ ],
+ "generator_output": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Rhythm  Echoes/Wrong Staircase - Free-Time Pulse.SerumPreset",
+ "staging_path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Rhythm  Echoes/Wrong Staircase - Free-Time Pulse.SerumPreset",
+ "dependencies": [],
+ "generation": "Pass",
+ "readback_diffs": [],
+ "wire_type_issues": [],
+ "describe_ok": true,
+ "readback": "Pass"
+}

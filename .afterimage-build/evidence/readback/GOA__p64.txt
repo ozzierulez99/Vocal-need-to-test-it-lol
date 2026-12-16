@@ -1,0 +1,27 @@
+Preset: The Pool After Closing
+Description: A short chord lands close, followed by the sound of a much larger room in the gap.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.46  pan=+0  wavetable=fm_piano  table_pos=148.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.12  pan=+0  wavetable=analog_basic  table_pos=44.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.59  resonance=12%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=4.0ms  decay=0.10s  sustain=0.00  release=0.05s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Water": 33%
+
+FX chain:
+  - FXReverb (wet=17%)
+
+Mod matrix (recognized routes only):
+  - macro0 -> fx0.wet: +40%
+
+Global: master_volume=0.43  mono=off  poly=10

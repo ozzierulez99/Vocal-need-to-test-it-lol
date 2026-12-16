@@ -1,0 +1,119 @@
+{
+ "name": "Kick - Arcade Carpet Heel",
+ "description": "Fast bounce kick. A small centered thud with a rising sense of attack from pitch falling into a brief body.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.78,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.57,
+   "resonance": 11.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0017,
+   "hold": 0.0,
+   "decay": 0.086,
+   "sustain": 0.0,
+   "release": 0.014
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.026,
+   "sustain": 0.0,
+   "release": 0.007
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.008,
+   "sustain": 0.0,
+   "release": 0.006
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 56.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 295.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 3200.0,
+    "kParamGain2": -1.6
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.52,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

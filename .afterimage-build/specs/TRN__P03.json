@@ -1,0 +1,104 @@
+{
+ "name": "Quiet Ratchet",
+ "description": "One-beat noise roll \u00b7 Underlay. Soft, finely spaced taps give the last beat a shuffle. Narrower noise up high reads like contact under the drums.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.3,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_24",
+   "cutoff": 0.52,
+   "resonance": 18.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.052,
+   "sustain": 0.02,
+   "release": 0.018
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.036,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 25.0
+  },
+  {
+   "name": "Muffle",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "filter0.cutoff",
+   "amount": -14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.27,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

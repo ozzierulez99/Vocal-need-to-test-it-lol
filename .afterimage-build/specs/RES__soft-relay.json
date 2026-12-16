@@ -1,0 +1,205 @@
+{
+ "name": "Soft Relay",
+ "description": "A quiet pitched wavetable layer carries the chord while the drop-in audio supplies its surface. Play three- or four-note voicings around MIDI 53\u201376 and hold into the grain cloud.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.16,
+   "pan": -7.0,
+   "unison": 3.0,
+   "detune": 0.045,
+   "table_position": 30.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "granular_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.28,
+   "pan": 7.0,
+   "granular_density": 13.0,
+   "granular_grain_length": 185.0,
+   "granular_random_pitch": 0.2,
+   "granular_random_pan": 18.0,
+   "granular_random_grain_length": 8.0,
+   "granular_random_offset": 9.0,
+   "granular_loop": true,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.63,
+   "resonance": 10.0,
+   "drive": 2.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.23,
+   "hold": 0.06,
+   "decay": 1.3,
+   "sustain": 0.78,
+   "release": 1.42
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.29,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 0.94,
+     "tension": 0.44
+    },
+    {
+     "x": 0.51,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.06,
+     "tension": 0.55
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Cloud",
+   "value": 52.0
+  },
+  {
+   "name": "Bloom",
+   "value": 35.0
+  },
+  {
+   "name": "Clear",
+   "value": 27.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 19.0,
+   "params": {
+    "kParamRate": 0.23,
+    "kParamDepth": 4.1,
+    "kParamDelay": 5.5,
+    "kParamFeedback": 5.0,
+    "kParamFilt": 3900.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 58.0,
+    "kParamDelay": 27.0,
+    "kParamWidth": 82.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.pan",
+   "amount": -10.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator2.pan",
+   "amount": 14.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator2.volume",
+   "amount": 32.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.volume",
+   "amount": -8.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "env0.attack",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "filter0.cutoff",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx0.wet",
+   "amount": -9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

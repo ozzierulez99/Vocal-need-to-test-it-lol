@@ -1,0 +1,37 @@
+Preset: Offset Loom
+Description: A held note turns sustained audio into three unequal accents per cycle. Play repeated single notes and dyads around MIDI 55–77. Accents restart on each note so they can be phrased against any tempo.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.32  pan=+0  sample=/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav  warp=fm(0.00)  loop=forward(8-92%)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.52  resonance=21%  drive=4%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=5.0ms  hold=10.0ms  decay=0.20s  sustain=0.90  release=0.18s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=2  mode=Retrig
+LFO 2: rate=0  mode=Free
+
+Macro 1 "Cut": 78%
+Macro 2 "Thread": 54%
+Macro 3 "Phase": 28%
+
+FX chain:
+  - FXPhaser (wet=11%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.volume: -29%
+  - lfo1 -> filter0.cutoff: +11%, bipolar
+  - velocity -> filter0.resonance: +9%
+  - macro1 -> oscillator0.volume: +24%, bipolar
+  - macro2 -> fx0.wet: +26%
+  - macro2 -> filter0.wet: -15%
+
+Global: master_volume=0.46  mono=off  poly=5

@@ -1,0 +1,114 @@
+{
+ "name": "Halo on the Edges",
+ "description": "A warm center surrounded by a narrow band of icy, moving grain.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 93.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 112.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -3.0,
+   "volume": 0.16,
+   "pan": -39.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 100.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.15,
+   "pan": 39.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "volume": 0.065,
+   "pan": 0.0
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.52,
+   "resonance": 19.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.17,
+   "hold": 0.0,
+   "decay": 0.71,
+   "sustain": 0.77,
+   "release": 0.48
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXSplitMS",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamModuleCount1": 0.0,
+    "kParamModuleCount2": 2.0
+   }
+  },
+  {
+   "type": "FXPhaser",
+   "rack": 0,
+   "wet": 31.0,
+   "params": {
+    "kParamRate": 0.17,
+    "kParamDepth": 48.0,
+    "kParamFeedback": 12.0,
+    "kParamFreq": 1380.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamMode": "kDownsample",
+    "kParamDrive": 19.0
+   }
+  }
+ ],
+ "mod_routes": [],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.39,
+  "portamento_time": 0.0
+ }
+}

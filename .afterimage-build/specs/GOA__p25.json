@@ -1,0 +1,115 @@
+{
+ "name": "Tin Rim",
+ "description": "A fixed dry tick picks up a short metallic ring on accented hits.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 4.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 3.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 5.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.44,
+   "resonance": 12.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.018
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.018,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.057,
+   "sustain": 0.0,
+   "release": 0.016
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 46.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator0.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_source": "velocity",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_source": "velocity",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.44,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "name": "Signal Lantern - Free-Time Pulse",
+ "description": "This version plays eight pulses per cycle at one pitch and a free rate.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 91.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.008,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "fold",
+   "warp_amount": 0.22,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.45,
+   "resonance": 16.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.13,
+   "sustain": 0.9,
+   "release": 0.052
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Retrig",
+   "beat_sync": false,
+   "rate": 0.5,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.008125,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.03375,
+     "y": 0.3268,
+     "tension": 0.5
+    },
+    {
+     "x": 0.06,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.11125,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.133125,
+     "y": 0.53,
+     "tension": 0.5
+    },
+    {
+     "x": 0.15875,
+     "y": 0.4028,
+     "tension": 0.5
+    },
+    {
+     "x": 0.185,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.23625,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.258125,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.28375,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.31,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.36125,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.383125,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.40875,
+     "y": 0.3268,
+     "tension": 0.5
+    },
+    {
+     "x": 0.435,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.48625,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.508125,
+     "y": 0.46,
+     "tension": 0.5
+    },
+    {
+     "x": 0.53375,
+     "y": 0.3496,
+     "tension": 0.5
+    },
+    {
+     "x": 0.56,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.61125,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.633125,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65875,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.685,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.73625,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.758125,
+     "y": 0.44,
+     "tension": 0.5
+    },
+    {
+     "x": 0.78375,
+     "y": 0.3344,
+     "tension": 0.5
+    },
+    {
+     "x": 0.81,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.86125,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.883125,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.90875,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.935,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.98625,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 34,
+    "kParamDelay": 18,
+    "kParamWidth": 69
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": 68.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.35,
+  "portamento_time": 0.0
+ },
+ "arp": {
+  "enabled": false
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "name": "Whiteout Clocked",
+ "description": "Host-synced uplifter \u00b7 Accent. Soft eighth-note pulses rise through a brighter filter as the gate continues. The pulses stay on the musical grid at different session tempos, with a held root below them.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.27,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 78.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.048,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.038,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.46,
+   "resonance": 13.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.1,
+   "hold": 0.0,
+   "decay": 0.64,
+   "sustain": 0.87,
+   "release": 0.055
+  },
+  {
+   "attack": 1.1,
+   "hold": 0.0,
+   "decay": 0.46,
+   "sustain": 0.78,
+   "release": 0.06
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 10.66,
+   "mode": "Retrig",
+   "beat_sync": true,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.047,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.2,
+     "y": 0.58,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 60.0
+  },
+  {
+   "name": "Wash",
+   "value": 16.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 18.0,
+   "params": {
+    "kParamRate": 0.52,
+    "kParamDepth": 7.0,
+    "kParamDelay": 7.0,
+    "kParamFeedback": 7.0,
+    "kParamFilt": 8700.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 43.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 78.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 49.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.34,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

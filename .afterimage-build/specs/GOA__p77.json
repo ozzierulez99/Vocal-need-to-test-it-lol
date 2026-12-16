@@ -1,0 +1,158 @@
+{
+ "name": "Mirror Frost",
+ "description": "A whole chord bends out of focus and settles back into tune in slow waves.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.43,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 86.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 2.0,
+   "volume": 0.37,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 11.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.44,
+   "hold": 0.0,
+   "decay": 1.8,
+   "sustain": 0.85,
+   "release": 1.08
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.22,
+   "mono": true,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.18,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.51,
+     "y": 0.91,
+     "tension": 0.62
+    },
+    {
+     "x": 0.64,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.94,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Drift",
+   "value": 75.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 39,
+    "kParamDelay": 17,
+    "kParamWidth": 73
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.fine",
+   "amount": -27.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 43.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.37,
+  "portamento_time": 0.0
+ }
+}

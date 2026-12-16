@@ -1,0 +1,169 @@
+{
+ "name": "Air Handler over Tiles",
+ "description": "Drone / Room Tone. Filtered brown airflow and a faint pair of electrical-like harmonics share a steady room. Its job is to make a long pause feel occupied.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.25,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 2.0,
+   "volume": 0.092,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.04,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.44,
+   "resonance": 7.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 1.28,
+   "hold": 0.0,
+   "decay": 2.4,
+   "sustain": 0.88,
+   "release": 1.55
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.17,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": true,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.14,
+     "y": 0.6,
+     "tension": 0.5
+    },
+    {
+     "x": 0.29,
+     "y": 0.54,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.67,
+     "y": 0.33,
+     "tension": 0.5
+    },
+    {
+     "x": 0.82,
+     "y": 0.41,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Airflow",
+   "value": 33.0
+  },
+  {
+   "name": "Distance",
+   "value": 26.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 57.0,
+    "kParamDelay": 99.0,
+    "kParamWidth": 76.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 7.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator3.volume",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.3,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

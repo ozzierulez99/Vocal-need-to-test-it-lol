@@ -1,0 +1,145 @@
+{
+ "name": "Perc - Tinted Tail Lights Rain Drop",
+ "description": "Pitched rubber answer. A clean falling pop, a brighter bent chirp that clears first, and the velvet snare\u2019s small room. It responds from slightly left of the center.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 4.0,
+   "fine": 18.0,
+   "volume": 0.0,
+   "pan": -11.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.34
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.64,
+   "resonance": 12.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.185,
+   "sustain": 0.0,
+   "release": 0.047
+  },
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.076,
+   "sustain": 0.0,
+   "release": 0.016
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.06,
+   "sustain": 0.0,
+   "release": 0.015
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 43.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 21.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 440.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 2580.0,
+    "kParamGain2": 1.2
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 19.0,
+    "kParamDelay": 13.0,
+    "kParamWidth": 66.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 36.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

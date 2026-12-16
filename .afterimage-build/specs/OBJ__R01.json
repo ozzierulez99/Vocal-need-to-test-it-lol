@@ -1,0 +1,314 @@
+{
+ "name": "Last Car Enters",
+ "description": "Synthesized brake squeal transition. A grainy lower wheel tone sets up a narrow squeal. Two slightly different high modes bend and break away at different times, with dry rushing noise underneath.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 0.0,
+   "fine": -19.0,
+   "volume": 0.0,
+   "pan": -7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.2
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 3.0,
+   "fine": 24.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.22
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 5.0,
+   "fine": 9.0,
+   "volume": 0.24,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.33
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.17,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.6,
+   "resonance": 31.0,
+   "drive": 7.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.023,
+   "hold": 0.0,
+   "decay": 1.78,
+   "sustain": 0.17,
+   "release": 0.22
+  },
+  {
+   "attack": 0.16,
+   "hold": 0.0,
+   "decay": 0.89,
+   "sustain": 0.13,
+   "release": 0.14
+  },
+  {
+   "attack": 0.31,
+   "hold": 0.0,
+   "decay": 0.66,
+   "sustain": 0.03,
+   "release": 0.14
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 3.8,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "rate": 6.2,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Bite",
+   "value": 37.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 54.0,
+   "params": {
+    "kParamMode": "kDiode1",
+    "kParamDrive": 41.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 2250.0,
+    "kParamGain1": -2.8,
+    "kParamFreq2": 4650.0,
+    "kParamGain2": -3.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 72.0,
+   "params": {
+    "kParamThresh": 0.42,
+    "kParamRatio": 4.0,
+    "kParamAttack": 5.0,
+    "kParamRelease": 92.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 30.0,
+    "kParamDelay": 23.0,
+    "kParamWidth": 73.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 61.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": -41.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 42.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.pitch",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.fine",
+   "amount": 18.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator1.fine",
+   "amount": 22.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.warp_amount",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

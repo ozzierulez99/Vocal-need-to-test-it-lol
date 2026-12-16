@@ -1,0 +1,144 @@
+{
+ "name": "No Dry Glass",
+ "description": "Effect first. Chorus at 100% wet, Depth 23 and Delay 16. The moving delay voices are the lead.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.63,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 4.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.28
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.58,
+   "resonance": 9.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.02,
+   "hold": 0.0,
+   "decay": 0.39,
+   "sustain": 0.72,
+   "release": 0.16
+  },
+  {
+   "attack": 0.018,
+   "hold": 0.0,
+   "decay": 0.15,
+   "sustain": 0.0,
+   "release": 0.06
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Center",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamRate": 0.37,
+    "kParamDepth": 23.0,
+    "kParamDelay": 16.0,
+    "kParamFeedback": 17.0,
+    "kParamFilt": 6100.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 360.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 4300.0,
+    "kParamGain2": -2.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 36.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 17.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

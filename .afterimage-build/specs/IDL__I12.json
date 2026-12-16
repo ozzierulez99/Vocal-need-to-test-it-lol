@@ -1,0 +1,181 @@
+{
+ "name": "Bars Without Picture",
+ "description": "Poly Keys / Organ. An almost still organ with clean lower intervals and a slowly wavering higher rank. It ties the foreground melody to a cue that could play indefinitely.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.42,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.16,
+   "pan": -6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": -2.0,
+   "volume": 0.075,
+   "pan": 6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 7.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.037,
+   "hold": 0.0,
+   "decay": 0.68,
+   "sustain": 0.86,
+   "release": 0.29
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.41,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Drawbar",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 19.0,
+    "kParamDelay": 10.0,
+    "kParamWidth": 33.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 4.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator2.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.34,
+  "mono": false,
+  "poly_count": 10.0,
+  "portamento_time": 0.0
+ }
+}

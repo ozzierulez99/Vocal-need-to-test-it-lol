@@ -1,0 +1,29 @@
+Preset: Spinning Coin
+Description: A held pluck trembles faster as it dies, like a coin about to fall flat.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.55  pan=+0  wavetable=digital_fm  table_pos=97.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.62  resonance=24%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=3.0ms  decay=1.10s  sustain=0.00  release=0.17s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Envelope
+
+Macro 1 "Spin": 60%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.pan: +24%, bipolar
+  - lfo0 -> oscillator0.volume: +27%, bipolar
+
+Global: master_volume=0.45  mono=off  poly=8

@@ -1,0 +1,133 @@
+{
+ "name": "808 - No Return Slide 808",
+ "description": "Sliding 808. Dry main root and a quieter upper harmonic for audible motion. Mono plus always-portamento carries detached glides.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.8,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.16,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.19
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.55,
+   "resonance": 15.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.005,
+   "hold": 0.0,
+   "decay": 0.68,
+   "sustain": 0.3,
+   "release": 0.054
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.031,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 61.0,
+   "params": {
+    "kParamMode": "kDiode1",
+    "kParamDrive": 46.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 320.0,
+    "kParamGain1": -2.3,
+    "kParamFreq2": 2930.0,
+    "kParamGain2": -2.1
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 62.0,
+   "params": {
+    "kParamThresh": 0.47,
+    "kParamRatio": 2.6,
+    "kParamAttack": 13.0,
+    "kParamRelease": 85.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.076,
+  "porta_always": true
+ }
+}

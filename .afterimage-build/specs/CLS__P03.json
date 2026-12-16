@@ -1,0 +1,142 @@
+{
+ "name": "Glass Rail",
+ "description": "Hollow digital poly pad. A quiet sine center and fine-spaced digital overtone sustain under an independent short upper strike. It supplies the imprint of a chord with a long, restrained hold.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.41,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 84.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 7.0,
+   "volume": 0.23,
+   "pan": 12.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -8.0,
+   "volume": 0.0,
+   "pan": -12.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.55,
+   "resonance": 13.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.032,
+   "hold": 0.0,
+   "decay": 0.55,
+   "sustain": 0.69,
+   "release": 0.29
+  },
+  {
+   "attack": 0.021,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.0,
+   "release": 0.1
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Distance",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 360.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 3650.0,
+    "kParamGain2": -1.4
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 34.0,
+    "kParamDelay": 25.0,
+    "kParamWidth": 79.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator2.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": false,
+  "poly_count": 9.0,
+  "portamento_time": 0.0
+ }
+}

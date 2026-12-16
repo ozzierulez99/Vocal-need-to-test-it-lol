@@ -1,0 +1,36 @@
+Preset: Tear Line
+Description: Metallic downlifter · Accent. An upper-band scrape disintegrates through a short flange and a little folding. The start is a brief hard edge followed by a wider upper tail.
+Author: serum-mcp
+
+Osc A: ON   octave=+1  volume=0.34  pan=-9  wavetable=digital_fm  table_pos=134.0  warp=fm(0.00)
+Osc B: ON   octave=+2  volume=0.00  pan=+9  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.19  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.39  resonance=10%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=5.0ms  decay=0.62s  sustain=0.12  release=0.10s
+Env 2: attack=2.0ms  decay=0.09s  sustain=0.00  release=0.04s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Envelope
+
+Macro 1 "Edge": 50%
+Macro 2 "Wash": 15%
+
+FX chain:
+  - FXDistortion (wet=14%)
+  - FXFlanger (wet=26%)
+  - FXReverb (wet=9%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.pitch: +44%
+  - lfo0 -> filter0.cutoff: +23%
+  - env1 -> oscillator1.volume: +19%
+  - macro0 -> fx0.wet: +33%
+  - macro1 -> fx2.wet: +27%
+
+Global: master_volume=0.35  mono=off  poly=4

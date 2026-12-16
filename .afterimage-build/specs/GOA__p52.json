@@ -1,0 +1,127 @@
+{
+ "name": "Undertow Bass",
+ "description": "A warm root and a thin octave voice trade emphasis under a steady bass note.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.59,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 130.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.012,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.43,
+   "resonance": 14.0,
+   "drive": 4.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.88,
+   "release": 0.11
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "rate": 0.74,
+   "beat_sync": false,
+   "mono": true,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.07,
+     "tension": 0.5
+    },
+    {
+     "x": 0.18,
+     "y": 0.28,
+     "tension": 0.5
+    },
+    {
+     "x": 0.47,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.66,
+     "y": 0.78,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.07,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Undertow",
+   "value": 60.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": -29.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 42.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.44,
+  "portamento_time": 0.0
+ }
+}

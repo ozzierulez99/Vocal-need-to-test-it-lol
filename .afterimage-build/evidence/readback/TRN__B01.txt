@@ -1,0 +1,30 @@
+Preset: Beyond the Last Word
+Description: Atonal wash-out · Underlay. A soft breath enters after the line and falls away in a dim hall. Its noise-only source can carry the handoff between unrelated chords.
+Author: serum-mcp
+
+Osc A: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.26  pan=+0  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=67.0ms  decay=0.66s  sustain=0.14  release=0.24s
+Env 2: attack=2.0ms  decay=0.41s  sustain=0.00  release=0.13s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Wash": 33%
+Macro 2 "Muffle": 24%
+
+FX chain:
+  - FXReverb (wet=16%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +18%
+  - macro0 -> fx0.wet: +41%
+  - macro1 -> filter0.cutoff: -13%
+
+Global: master_volume=0.26  mono=off  poly=4

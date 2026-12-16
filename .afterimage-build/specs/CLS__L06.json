@@ -1,0 +1,127 @@
+{
+ "name": "Second Register",
+ "description": "Quiet upper-octave double. Two soft sine-derived voices play an octave above the input, one quieter and a little wide. A brief harmonic crest gives the otherwise steady line enough presence at a very low mix level.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.49,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 8.0,
+   "volume": 0.15,
+   "pan": 13.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.24
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.63,
+   "resonance": 10.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.023,
+   "hold": 0.0,
+   "decay": 0.4,
+   "sustain": 0.69,
+   "release": 0.137
+  },
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.13,
+   "sustain": 0.0,
+   "release": 0.04
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Trace",
+   "value": 25.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 565.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 5260.0,
+    "kParamGain2": -1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 30.0,
+    "kParamDelay": 26.0,
+    "kParamWidth": 79.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.warp_amount",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

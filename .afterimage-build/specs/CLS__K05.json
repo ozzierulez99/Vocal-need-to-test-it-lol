@@ -1,0 +1,150 @@
+{
+ "name": "Garage Keybed",
+ "description": "Gated organ stab. A tonewheel-style midrange root with a briefly stronger octave and a hollow square undertone. The rhythm comes from the short amp envelope and note-off.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.43,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.0,
+   "pan": 4.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.23
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "square",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.23,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 13.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.21,
+   "release": 0.083
+  },
+  {
+   "attack": 0.0017,
+   "hold": 0.0,
+   "decay": 0.093,
+   "sustain": 0.0,
+   "release": 0.018
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Room",
+   "value": 27.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 52.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 25.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 275.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 3010.0,
+    "kParamGain2": 1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 19.0,
+    "kParamDelay": 11.0,
+    "kParamWidth": 72.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 9.0,
+  "portamento_time": 0.0
+ }
+}

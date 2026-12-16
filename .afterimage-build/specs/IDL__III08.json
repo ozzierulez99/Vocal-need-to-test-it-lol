@@ -1,0 +1,182 @@
+{
+ "name": "Aquarium Screensaver",
+ "description": "Pad / Air Bed. An upper wash with recorded-air-like movement from filtered noise, a soft flute color and tonal anchor. The sources change balance while the environment feels still.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 148.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.41,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.053,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 132.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.14,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.018,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.3,
+   "resonance": 6.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 1.25,
+   "hold": 0.0,
+   "decay": 2.0,
+   "sustain": 0.83,
+   "release": 1.73
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.24,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": true,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.59,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 0.78,
+     "y": 0.35,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Halo",
+   "value": 28.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 19.0,
+   "params": {
+    "kParamRate": 0.24,
+    "kParamDepth": 7.0,
+    "kParamDelay": 10.0,
+    "kParamFeedback": 5.0,
+    "kParamFilt": 10800.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 18.0,
+   "params": {
+    "kParamType": "kAbyss",
+    "kParamSize": 68.0,
+    "kParamDelay": 94.0,
+    "kParamWidth": 90.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 8.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 3.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.3,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

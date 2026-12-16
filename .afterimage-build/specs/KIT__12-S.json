@@ -1,0 +1,166 @@
+{
+ "name": "Snare - Tinted Tail Lights Velvet Wire",
+ "description": "Melodic trap snare. Two damped head tones support a short filtered pink wire. The backbeat stays dry through its first contact and trails into a modest close room.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 1.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 9.0,
+   "fine": -16.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.34,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.59,
+   "resonance": 15.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.124,
+   "sustain": 0.0,
+   "release": 0.025
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.069,
+   "sustain": 0.0,
+   "release": 0.016
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.035,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 46.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 25.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 64.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 2.7,
+    "kParamAttack": 9.0,
+    "kParamRelease": 61.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 470.0,
+    "kParamGain1": -1.7,
+    "kParamFreq2": 3450.0,
+    "kParamGain2": 1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 19.0,
+    "kParamDelay": 13.0,
+    "kParamWidth": 66.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 43.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 6.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.51,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

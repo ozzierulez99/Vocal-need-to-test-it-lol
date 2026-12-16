@@ -1,0 +1,36 @@
+Preset: Exit Sign
+Description: Flickering ballast-inspired tone. An almost stationary low hum has an upper electrical overtone and irregular light fizz. The attraction is the rhythm of the interruptions around a nearly steady pitch.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.39  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+2  wavetable=analog_basic  table_pos=0.0  warp=fold(0.27)
+Osc C: ON   octave=+1  volume=0.18  pan=+9  wavetable=analog_basic  table_pos=0.0  warp=bend(0.22)
+Osc Noise: ON   octave=+0  volume=0.04  pan=-8  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.45  resonance=21%  drive=5%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=38.0ms  decay=1.10s  sustain=0.71  release=0.12s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Retrig
+LFO 2: rate=5  mode=Free
+
+Macro 1 "Flicker": 51%
+
+FX chain:
+  - FXDistortion (wet=46%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=10%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator1.volume: +54%
+  - lfo0 -> oscillator3.volume: +39%
+  - lfo1 -> oscillator2.fine: +12%, bipolar
+  - lfo0 -> filter0.cutoff: +16%
+  - macro0 -> oscillator1.warp_amount: +19%
+
+Global: master_volume=0.43  mono=off  poly=4

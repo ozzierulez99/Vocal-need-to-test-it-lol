@@ -1,0 +1,127 @@
+{
+ "name": "Kick - Tinted Tail Lights Dash Kick",
+ "description": "Short felt kick. A rounded moving pitch body and a separately damped upper strike. The shorter decay makes room for the following 808.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.76,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 3.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.23
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 10.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0024,
+   "hold": 0.0,
+   "decay": 0.109,
+   "sustain": 0.0,
+   "release": 0.018
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.029,
+   "sustain": 0.0,
+   "release": 0.008
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.019,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 53.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 27.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 302.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 3580.0,
+    "kParamGain2": -1.4
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.52,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

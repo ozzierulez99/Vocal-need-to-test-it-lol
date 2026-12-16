@@ -1,0 +1,103 @@
+{
+ "name": "Phone Shadow",
+ "description": "Midrange bass double. A single narrow, lightly overdriven saw voice concentrates on harmonics above the sub. It makes an existing 808 pattern audible on smaller speakers.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "saw",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.56,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.48,
+   "resonance": 22.0,
+   "drive": 7.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.46,
+   "sustain": 0.61,
+   "release": 0.068
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Detail",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 44.0,
+   "params": {
+    "kParamMode": "kOverdrive",
+    "kParamDrive": 31.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 180.0,
+    "kParamGain1": -4.2,
+    "kParamFreq2": 2500.0,
+    "kParamGain2": -2.1
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.drive",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

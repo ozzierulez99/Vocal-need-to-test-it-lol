@@ -1,0 +1,116 @@
+{
+ "name": "Lullaby in Two Syllables",
+ "description": "Short notes stay rounded. Held notes open from an oo-like tone into an ah-like tone.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 109.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.55,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.34,
+   "resonance": 39.0,
+   "drive": 5.0,
+   "wet": 73.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.014,
+   "hold": 0.0,
+   "decay": 0.35,
+   "sustain": 0.83,
+   "release": 0.11
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Envelope",
+   "rate": 1.1,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.04,
+     "tension": 0.5
+    },
+    {
+     "x": 0.27,
+     "y": 0.04,
+     "tension": 0.5
+    },
+    {
+     "x": 0.48,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.7,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.74,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Mouth",
+   "value": 30.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

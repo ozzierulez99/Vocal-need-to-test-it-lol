@@ -1,0 +1,149 @@
+{
+ "name": "Kick - Copper Procession Stomp",
+ "description": "Metal-edged kick. A short, solid low kick under a smaller metal flash and an understated dark room.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.72,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 7.0,
+   "fine": 19.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.31
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.51,
+   "resonance": 23.0,
+   "drive": 10.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0027,
+   "hold": 0.0,
+   "decay": 0.145,
+   "sustain": 0.0,
+   "release": 0.026
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.042,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.065,
+   "sustain": 0.0,
+   "release": 0.016
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 54.0,
+   "params": {
+    "kParamMode": "kOverdrive",
+    "kParamDrive": 42.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 335.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 3300.0,
+    "kParamGain2": -1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 6.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 26.0,
+    "kParamDelay": 20.0,
+    "kParamWidth": 64.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.49,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

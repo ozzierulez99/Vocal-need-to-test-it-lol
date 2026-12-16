@@ -1,0 +1,27 @@
+Preset: Zip Wire
+Description: A quick upward flick locks onto the played pitch.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.69  pan=+0  wavetable=analog_mini  table_pos=118.0  warp=soft_clip(0.11)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.57  resonance=12%  drive=4%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=3.0ms  hold=15.0ms  decay=0.24s  sustain=0.00  release=0.07s
+Env 2: attack=1.0ms  hold=6.0ms  decay=0.05s  sustain=0.00  release=0.02s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Wire": 66%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator0.pitch: -23%
+  - env1 -> filter0.cutoff: +12%
+
+Global: master_volume=0.43  mono=off  poly=8

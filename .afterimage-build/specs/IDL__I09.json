@@ -1,0 +1,138 @@
+{
+ "name": "Before the Station ID",
+ "description": "Chime / Ident. A compact two-stage ident with an initial clear bell and a lower body that stays on after the overtones die. Play your own notes for the station melody.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 4.0,
+   "fine": 9.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 45.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.53,
+   "resonance": 11.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.62,
+   "sustain": 0.19,
+   "release": 0.21
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.068,
+   "sustain": 0.0,
+   "release": 0.03
+  },
+  {
+   "attack": 0.05,
+   "hold": 0.0,
+   "decay": 0.28,
+   "sustain": 0.0,
+   "release": 0.08
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Room",
+   "value": 28.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 28.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 40.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.36,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "name": "Clap - Arcade Carpet Side Clap",
+ "description": "Additive clap layer. Thin three-part upper noise on a short tail with a predelayed stereo reflection. Its level is set for a layer over Thumb Snap.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.09,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.69,
+   "resonance": 18.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0027,
+   "hold": 0.0,
+   "decay": 0.104,
+   "sustain": 0.0,
+   "release": 0.028
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 20.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.09,
+     "y": 0.45,
+     "tension": 0.5
+    },
+    {
+     "x": 0.15,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.23,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.27,
+     "y": 0.65,
+     "tension": 0.5
+    },
+    {
+     "x": 0.36,
+     "y": 0.23,
+     "tension": 0.5
+    },
+    {
+     "x": 0.42,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.53,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.58,
+     "y": 0.58,
+     "tension": 0.5
+    },
+    {
+     "x": 0.77,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 42.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 850.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 5700.0,
+    "kParamGain2": 0.9
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 22.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 90.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 49.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.38,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

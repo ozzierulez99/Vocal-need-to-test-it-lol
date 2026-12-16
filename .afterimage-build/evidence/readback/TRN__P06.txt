@@ -1,0 +1,31 @@
+Preset: Vacuum Seal
+Description: Hard-stop pickup · Accent. A larger intake builds through two timbral stages and cuts to a dry gap. A stable upper tone supports the final rush of air.
+Author: serum-mcp
+
+Osc A: ON   octave=+1  volume=0.28  pan=+0  wavetable=digital_fm  table_pos=66.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.29  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.47  resonance=18%  drive=1%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=720.0ms  decay=0.45s  sustain=0.94  release=0.01s
+Env 2: attack=360.0ms  decay=0.16s  sustain=0.65  release=0.01s
+Env 3: attack=780.0ms  decay=0.17s  sustain=0.86  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Edge": 35%
+Macro 2 "Tone": 21%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +15%
+  - env2 -> filter0.cutoff: +18%
+  - env2 -> oscillator3.volume: +25%
+  - macro0 -> filter0.resonance: +19%
+  - macro1 -> oscillator0.volume: +17%
+
+Global: master_volume=0.39  mono=off  poly=4

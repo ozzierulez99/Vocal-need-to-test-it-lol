@@ -1,0 +1,151 @@
+{
+ "name": "Waterline Contact Harmonic Table",
+ "description": "Pluck / Droplet. A generated three-frame table moves from a bright ring to an almost pure sine. This changes the color of the cavity as the pitch falls.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "table_position": 223.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.55,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "custom_harmonics": [
+    [
+     1,
+     0.13,
+     0.38,
+     0.03,
+     0.16,
+     0.02,
+     0.06
+    ],
+    [
+     1,
+     0.08,
+     0.16,
+     0.02,
+     0.045
+    ],
+    [
+     1,
+     0.026,
+     0.026
+    ]
+   ],
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 22.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.25,
+   "sustain": 0.05,
+   "release": 0.12
+  },
+  {
+   "attack": 0.0017,
+   "hold": 0.0,
+   "decay": 0.076,
+   "sustain": 0.0,
+   "release": 0.034
+  },
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.036
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Ripple",
+   "value": 42.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 49.0,
+    "kParamDelay": 48.0,
+    "kParamWidth": 78.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.table_position",
+   "amount": -74.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.38,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

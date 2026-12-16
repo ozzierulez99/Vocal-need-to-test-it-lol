@@ -1,0 +1,106 @@
+{
+ "name": "Salt Fuse",
+ "description": "The pitch burns off first, leaving a short, unpitched scrape.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "acid",
+   "table_position": 80.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.32,
+   "resonance": 13.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0025,
+   "hold": 0.09,
+   "decay": 0.3,
+   "sustain": 0.0,
+   "release": 0.057
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.011,
+   "decay": 0.083,
+   "sustain": 0.0,
+   "release": 0.032
+  },
+  {
+   "attack": 0.102,
+   "hold": 0.014,
+   "decay": 0.123,
+   "sustain": 0.0,
+   "release": 0.039
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Scrape",
+   "value": 68.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 70.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.4,
+  "portamento_time": 0.0
+ }
+}

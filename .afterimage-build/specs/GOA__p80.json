@@ -1,0 +1,101 @@
+{
+ "name": "Gravel Organ",
+ "description": "A rasp tears off the onset of a held chord, exposing a steady organ tone.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 84.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.09,
+   "warp_mode": "fold",
+   "warp_amount": 0.37,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "round_rect",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_24",
+   "cutoff": 0.53,
+   "resonance": 15.0,
+   "drive": 9.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.04,
+   "hold": 0.0,
+   "decay": 1.4,
+   "sustain": 0.84,
+   "release": 0.28
+  },
+  {
+   "attack": 0.009,
+   "hold": 0.062,
+   "decay": 0.64,
+   "sustain": 0.0,
+   "release": 0.12
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Gravel",
+   "value": 76.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 61.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.39,
+  "portamento_time": 0.0
+ }
+}

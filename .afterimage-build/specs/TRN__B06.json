@@ -1,0 +1,186 @@
+{
+ "name": "Tape Gravity",
+ "description": "Pitched tape-stop illusion \u00b7 Accent. A solid tone slows in two descending stages as the filter closes. The sense of transport drag comes from pitch and tone together.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 107.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.43,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -2.0,
+   "volume": 0.23,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.63,
+   "resonance": 12.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.83,
+   "sustain": 0.53,
+   "release": 0.035
+  },
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.31,
+   "sustain": 0.11,
+   "release": 0.047
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 1.15,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.17,
+     "y": 0.03,
+     "tension": 0.5
+    },
+    {
+     "x": 0.41,
+     "y": 0.29,
+     "tension": 0.5
+    },
+    {
+     "x": 0.52,
+     "y": 0.44,
+     "tension": 0.5
+    },
+    {
+     "x": 0.71,
+     "y": 0.49,
+     "tension": 0.5
+    },
+    {
+     "x": 0.91,
+     "y": 0.92,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 1.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 64.0
+  },
+  {
+   "name": "Edge",
+   "value": 36.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 26.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 38.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.pitch",
+   "amount": -68.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.pitch",
+   "amount": -68.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": -29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.42,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

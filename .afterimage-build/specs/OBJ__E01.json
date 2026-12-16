@@ -1,0 +1,428 @@
+{
+ "name": "Copper Wobble",
+ "description": "Spinning coin decay. Separated metallic ticks crowd together and finally become a short rattle. Two ringing bands slip upward as the coin settles, with a last dry contact.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 9.0,
+   "fine": 21.0,
+   "volume": 0.0,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.2
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": -20.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 5.0,
+   "fine": 7.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.01,
+   "pan": 1.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.63,
+   "resonance": 23.0,
+   "drive": 7.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.87,
+   "sustain": 0.24,
+   "release": 0.085
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.46,
+   "sustain": 0.0,
+   "release": 0.048
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 1.5,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.035,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.132,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.151,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.174,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.258,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.277,
+     "y": 0.84,
+     "tension": 0.5
+    },
+    {
+     "x": 0.296,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.367,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.382,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.399,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.457,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.47,
+     "y": 0.73,
+     "tension": 0.5
+    },
+    {
+     "x": 0.489,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.534,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.546,
+     "y": 0.72,
+     "tension": 0.5
+    },
+    {
+     "x": 0.561,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.601,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.612,
+     "y": 0.64,
+     "tension": 0.5
+    },
+    {
+     "x": 0.628,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.659,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.67,
+     "y": 0.57,
+     "tension": 0.5
+    },
+    {
+     "x": 0.683,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.711,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.55,
+     "tension": 0.5
+    },
+    {
+     "x": 0.733,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.756,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.765,
+     "y": 0.49,
+     "tension": 0.5
+    },
+    {
+     "x": 0.776,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.798,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.806,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.816,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.833,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.84,
+     "y": 0.42,
+     "tension": 0.5
+    },
+    {
+     "x": 0.855,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.87,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.877,
+     "y": 0.35,
+     "tension": 0.5
+    },
+    {
+     "x": 0.897,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "rate": 1.5,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.904,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.924,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.955,
+     "y": 0.32,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Rebound",
+   "value": 38.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 44.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 26.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 2300.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 5700.0,
+    "kParamGain2": -1.7
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 15.0,
+    "kParamDelay": 11.0,
+    "kParamWidth": 67.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": -28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": -18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": 57.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 45.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator2.volume",
+   "amount": 43.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

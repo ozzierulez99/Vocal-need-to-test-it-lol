@@ -1,0 +1,133 @@
+{
+ "name": "Bypass Chord",
+ "description": "Jungle Stab. A compact, chorused minor-ninth stab with tight note-off. The bright upper layer is trimmed with an amp decay and sits above the break's low end.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 128.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.045,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 133.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -5.0,
+   "volume": 0.22,
+   "pan": -10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.34,
+   "resonance": 8.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.26,
+   "sustain": 0.17,
+   "release": 0.089
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.105,
+   "sustain": 0.0,
+   "release": 0.032
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Tail",
+   "value": 17.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 27.0,
+   "params": {
+    "kParamRate": 0.78,
+    "kParamDepth": 6.0,
+    "kParamDelay": 6.0,
+    "kParamFeedback": 8.0,
+    "kParamFilt": 9000.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 42.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 71.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.table_position",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.3,
+  "mono": false,
+  "poly_count": 10.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "name": "Vacuum Seal",
+ "description": "Hard-stop pickup \u00b7 Accent. A larger intake builds through two timbral stages and cuts to a dry gap. A stable upper tone supports the final rush of air.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 66.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.28,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.29,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.47,
+   "resonance": 18.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.72,
+   "hold": 0.0,
+   "decay": 0.45,
+   "sustain": 0.94,
+   "release": 0.008
+  },
+  {
+   "attack": 0.36,
+   "hold": 0.0,
+   "decay": 0.16,
+   "sustain": 0.65,
+   "release": 0.006
+  },
+  {
+   "attack": 0.78,
+   "hold": 0.0,
+   "decay": 0.17,
+   "sustain": 0.86,
+   "release": 0.007
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 35.0
+  },
+  {
+   "name": "Tone",
+   "value": 21.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "filter0.cutoff",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator0.volume",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

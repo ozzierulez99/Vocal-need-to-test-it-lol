@@ -1,0 +1,28 @@
+Preset: Cursor Step
+Description: UI / Percussion. One dry navigation click with a tuned body beneath a short, bright ping. It can mark rhythm at sixteenth-note speeds.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.44  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.00  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.35  resonance=5%  drive=1%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1.5ms  decay=0.08s  sustain=0.00  release=0.04s
+Env 2: attack=1.0ms  decay=0.02s  sustain=0.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Tick": 52%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +19%
+  - env1 -> oscillator3.volume: +16%
+  - velocity -> oscillator0.volume: +15%
+
+Global: master_volume=0.35  mono=off  poly=4

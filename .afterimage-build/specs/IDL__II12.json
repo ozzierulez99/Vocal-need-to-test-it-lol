@@ -1,0 +1,169 @@
+{
+ "name": "Drive Bay Pending",
+ "description": "Sweep / Ident. A single held note starts as a stable tone, then adds an upper cue and a cold wash. It suggests an interface state change while leaving the melody to the player.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.5,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 93.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.49,
+   "resonance": 11.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.09,
+   "hold": 0.0,
+   "decay": 0.71,
+   "sustain": 0.67,
+   "release": 0.42
+  },
+  {
+   "attack": 0.41,
+   "hold": 0.0,
+   "decay": 0.74,
+   "sustain": 0.2,
+   "release": 0.26
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.52,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.14,
+     "y": 0.06,
+     "tension": 0.5
+    },
+    {
+     "x": 0.44,
+     "y": 0.38,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 1.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Reflection",
+   "value": 32.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 54.0,
+    "kParamDelay": 26.0,
+    "kParamWidth": 83.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.35,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

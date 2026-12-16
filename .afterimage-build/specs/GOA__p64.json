@@ -1,0 +1,96 @@
+{
+ "name": "The Pool After Closing",
+ "description": "A short chord lands close, followed by the sound of a much larger room in the gap.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 148.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 44.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.12,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.59,
+   "resonance": 12.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.1,
+   "sustain": 0.0,
+   "release": 0.052
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Water",
+   "value": 33.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 17.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 70.0,
+    "kParamDelay": 178.0,
+    "kParamWidth": 82.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 40.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 10.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

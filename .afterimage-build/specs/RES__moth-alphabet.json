@@ -1,0 +1,188 @@
+{
+ "name": "Moth Alphabet",
+ "description": "Slow spectral syllables for upper-middle-register counterlines and narrow chord voicings. Let velocity set the front edge while a lopsided band-pass movement changes the apparent vowel on held material.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "spectral_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.33,
+   "pan": 0.0,
+   "warp_mode": "kSmear",
+   "warp_amount": 0.4,
+   "spectral_warp_freq_lo": 260.0,
+   "spectral_warp_freq_hi": 6900.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_24",
+   "cutoff": 0.5,
+   "resonance": 21.0,
+   "drive": 3.0,
+   "wet": 68.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.071,
+   "hold": 0.064,
+   "decay": 0.63,
+   "sustain": 0.76,
+   "release": 0.47
+  },
+  {
+   "attack": 0.018,
+   "hold": 0.035,
+   "decay": 0.36,
+   "sustain": 0.0,
+   "release": 0.18
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.66,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.34,
+     "tension": 0.5
+    },
+    {
+     "x": 0.18,
+     "y": 0.82,
+     "tension": 0.36
+    },
+    {
+     "x": 0.39,
+     "y": 0.61,
+     "tension": 0.5
+    },
+    {
+     "x": 0.59,
+     "y": 0.96,
+     "tension": 0.64
+    },
+    {
+     "x": 0.83,
+     "y": 0.19,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.34,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Diction",
+   "value": 65.0
+  },
+  {
+   "name": "Halo",
+   "value": 28.0
+  },
+  {
+   "name": "Breath",
+   "value": 55.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 17.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 43.0,
+    "kParamDelay": 7.0,
+    "kParamWidth": 72.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 18.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 22.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 16.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.wet",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "filter0.wet",
+   "amount": -25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "oscillator0.volume",
+   "amount": 35.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 4.0,
+  "master_volume": 0.45,
+  "portamento_time": 0.0
+ }
+}

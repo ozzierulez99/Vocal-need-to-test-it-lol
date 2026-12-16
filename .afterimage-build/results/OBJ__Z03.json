@@ -1,0 +1,22 @@
+{
+ "key": "OBJ:Z03",
+ "book": "OBJ",
+ "source_file": "Things-You-Can-Play-Object-Sounds-Serum-MCP.md",
+ "anchor": "z03-metal-pull-recording",
+ "lines": "1156-1231",
+ "orig_id": "Z03",
+ "orig_name": "Metal Pull Recording",
+ "parent": "",
+ "bank": "06 Object Instruments & Foley",
+ "folder": "Mechanical Motion",
+ "name": "Metal Pull Recording",
+ "role": "Recorded zipper and tuned end stop",
+ "compat": "Conditional",
+ "transition_use": "",
+ "final_name": "Metal Pull Recording",
+ "planned_path": "06 Object Instruments & Foley/Mechanical Motion/Metal Pull Recording.SerumPreset",
+ "status": "Scrapped",
+ "scrap_reason": "Needs the original CC0 WAV 'Zipper Regular Pull Deep 02' (Freesound #536237; original download requires a Freesound login and freesound.org is not reachable). Scrapped per user: no manual input. Synthesized Z01/Z02 are delivered.",
+ "generation": "Not applicable",
+ "readback": "Not applicable"
+}

@@ -1,0 +1,28 @@
+Preset: Hat - Red Corridor Staple
+Description: Roll hat. Thin white band over one almost instantaneous folded tone. It is compact enough for a rush of short notes.
+Author: serum-mcp
+
+Osc A: ON   octave=+3  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fold(0.36)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.45  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.72  resonance=8%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=0.9ms  decay=0.04s  sustain=0.00  release=0.01s
+Env 2: attack=0.5ms  decay=0.01s  sustain=0.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXDistortion (wet=42%)
+  - FXEQ (wet=100%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator0.volume: +28%
+  - velocity -> oscillator3.volume: +20%
+  - velocity -> filter0.cutoff: +7%
+
+Global: master_volume=0.47  mono=off  poly=8

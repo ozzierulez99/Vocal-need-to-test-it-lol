@@ -1,0 +1,216 @@
+{
+ "name": "Ion Sieve",
+ "description": "A spectral strike whose highs take a second frequency shift while the lower band holds the impact together. Play midrange accents or short upper-register pairs. At full Shear, pitch becomes deliberately ambiguous.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "spectral_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.29,
+   "pan": 0.0,
+   "warp_mode": "kSpectralShift",
+   "warp_amount": 0.38,
+   "spectral_warp_freq_lo": 180.0,
+   "spectral_warp_freq_hi": 8500.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "notch",
+   "cutoff": 0.58,
+   "resonance": 16.0,
+   "drive": 3.0,
+   "wet": 62.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.041,
+   "decay": 0.38,
+   "sustain": 0.26,
+   "release": 0.43
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.019,
+   "decay": 0.22,
+   "sustain": 0.0,
+   "release": 0.12
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 2.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.19,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.63,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.81,
+     "y": 0.31,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Shear",
+   "value": 60.0
+  },
+  {
+   "name": "Charge",
+   "value": 47.0
+  },
+  {
+   "name": "Residue",
+   "value": 27.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXSplit",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq": 850.0,
+    "kParamModuleCount1": 1.0,
+    "kParamModuleCount2": 1.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamThresh": 0.51,
+    "kParamRatio": 2.2,
+    "kParamAttack": 8.0,
+    "kParamRelease": 103.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXBode",
+   "rack": 0,
+   "wet": 34.0,
+   "params": {
+    "kParamShift": 39.0,
+    "kParamRange": 760.0,
+    "kParamFeedback": 12.0,
+    "kParamBlur": 8.0,
+    "kParamDelayTime": 0.028,
+    "kParamOutputWidth": 28.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 170.0,
+    "kParamGain1": -1.8,
+    "kParamReso1": 18.0,
+    "kParamFreq2": 5700.0,
+    "kParamGain2": -2.5,
+    "kParamReso2": 25.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": -16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator2.pan",
+   "amount": 12.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator2.volume",
+   "amount": 32.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "filter0.wet",
+   "amount": -25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "env0.release",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 3.0,
+  "master_volume": 0.39,
+  "portamento_time": 0.0
+ }
+}

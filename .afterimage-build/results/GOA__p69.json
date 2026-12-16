@@ -1,0 +1,36 @@
+{
+ "key": "GOA:p69",
+ "book": "GOA",
+ "source_file": "GOATED-RECIPES.md",
+ "anchor": "page-69",
+ "lines": "4387-4462",
+ "orig_id": "62/80",
+ "orig_name": "Hollow Sun",
+ "parent": "",
+ "bank": "01 Signature Instruments",
+ "folder": "Pads & Atmospheres",
+ "name": "Hollow Sun",
+ "role": "PADS & ATMOSPHERES",
+ "compat": "Conditional",
+ "transition_use": "",
+ "special_notes": [
+  "CUSTOM WAVETABLE: 4 frames x 16 harmonics from recipe page 69"
+ ],
+ "final_name": "Hollow Sun",
+ "planned_path": "01 Signature Instruments/Pads & Atmospheres/Hollow Sun.SerumPreset",
+ "status": "Built",
+ "scrap_reason": "",
+ "compile_notes": [
+  "CUSTOM WAVETABLE: 4 frames x 16 harmonics from recipe page 69"
+ ],
+ "generator_output": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Pads  Atmospheres/Hollow Sun.SerumPreset\nNOTE: this preset depends on 1 local file not embedded in the .SerumPreset itself (same real Serum limitation as a hand-drawn wavetable saved from Serum's own editor) -- bundle these alongside the preset if sharing it with anyone else or on another machine:\n  - /home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Tables/User/serum-mcp/wt_b152237078db6321.wav",
+ "staging_path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Pads  Atmospheres/Hollow Sun.SerumPreset",
+ "dependencies": [
+  "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Tables/User/serum-mcp/wt_b152237078db6321.wav"
+ ],
+ "generation": "Pass",
+ "readback_diffs": [],
+ "wire_type_issues": [],
+ "describe_ok": true,
+ "readback": "Pass"
+}

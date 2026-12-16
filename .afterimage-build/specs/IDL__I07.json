@@ -1,0 +1,119 @@
+{
+ "name": "Coax Low End",
+ "description": "Bass. A slightly nasal saw-style bass with softened peaks. Brief cutoff motion gives it enough articulation to carry a two-note loop.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 116.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.44,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.19,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_24",
+   "cutoff": 0.39,
+   "resonance": 17.0,
+   "drive": 11.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.26,
+   "sustain": 0.67,
+   "release": 0.11
+  },
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.14,
+   "sustain": 0.0,
+   "release": 0.036
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Dull",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 23.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 27.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.cutoff",
+   "amount": -15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

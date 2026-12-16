@@ -1,0 +1,79 @@
+{
+ "name": "Clean Floor",
+ "description": "Supporting sine sub. A plain, close sine bottom with a gentle entrance and small tape harmonics. There is one stable pitch center throughout the hold.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.77,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.013,
+   "hold": 0.0,
+   "decay": 0.84,
+   "sustain": 0.76,
+   "release": 0.075
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 19.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 240.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 1600.0,
+    "kParamGain2": -1.2
+   }
+  }
+ ],
+ "mod_routes": [],
+ "global": {
+  "master_volume": 0.52,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

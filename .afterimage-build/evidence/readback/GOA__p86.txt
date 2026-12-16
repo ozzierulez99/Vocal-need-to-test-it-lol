@@ -1,0 +1,29 @@
+Preset: Half-Speed Bead
+Description: At half speed, a high flicker opens into a lower, rough pitched ornament.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.66  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fold(0.27)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.75  resonance=14%  drive=2%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=2.5ms  hold=12.0ms  decay=0.19s  sustain=0.00  release=0.04s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=20  mode=Free
+
+Macro 1 "Etch": 73%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.warp_amount: +27%
+  - lfo0 -> oscillator0.fine: +9%, bipolar
+
+Global: master_volume=0.41  mono=off  poly=8

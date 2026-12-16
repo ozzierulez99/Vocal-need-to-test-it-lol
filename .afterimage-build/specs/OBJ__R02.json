@@ -1,0 +1,224 @@
+{
+ "name": "Brake Bow",
+ "description": "Playably bent friction lead. A centered tone with a bowed attack has a quiet, detuned and folded shadow that arrives just late enough to suggest friction. Slow independent pitch motion runs under an assured mono glide.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.27
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -17.0,
+   "volume": 0.0,
+   "pan": -12.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.26
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.07,
+   "pan": 7.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.56,
+   "resonance": 18.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.026,
+   "hold": 0.0,
+   "decay": 0.57,
+   "sustain": 0.72,
+   "release": 0.15
+  },
+  {
+   "attack": 0.079,
+   "hold": 0.0,
+   "decay": 0.38,
+   "sustain": 0.39,
+   "release": 0.097
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.0,
+   "mode": "Retrig",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.15,
+   "rise": 0.17,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Friction",
+   "value": 29.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 51.0,
+   "params": {
+    "kParamMode": "kAsym",
+    "kParamDrive": 35.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 340.0,
+    "kParamGain1": -2.4,
+    "kParamFreq2": 3480.0,
+    "kParamGain2": -2.3
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 22.0,
+    "kParamDelay": 18.0,
+    "kParamWidth": 64.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 37.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 22.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.warp_amount",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.097,
+  "porta_always": true
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "name": "Snare - Arcade Carpet Thumb Snap",
+ "description": "Snare center. A low round mode and a narrow upper contact with only a trace of noise. This supplies the clap\u2019s center.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 18.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.6,
+   "resonance": 14.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.092,
+   "sustain": 0.0,
+   "release": 0.019
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.066,
+   "sustain": 0.0,
+   "release": 0.013
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.017,
+   "sustain": 0.0,
+   "release": 0.008
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 54.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 28.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 63.0,
+   "params": {
+    "kParamThresh": 0.43,
+    "kParamRatio": 2.8,
+    "kParamAttack": 7.0,
+    "kParamRelease": 55.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 480.0,
+    "kParamGain1": -1.6,
+    "kParamFreq2": 4700.0,
+    "kParamGain2": -1.5
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 51.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.53,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

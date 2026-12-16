@@ -1,0 +1,144 @@
+{
+ "name": "Bell at the Wrong Frequency",
+ "description": "Effect first. Bode at 100% wet, Shift 78 with Range 480 and Feedback 0. A pair of pitches becomes an inharmonic metal strike.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.52,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": 16.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.53,
+   "resonance": 9.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0025,
+   "hold": 0.0,
+   "decay": 0.3,
+   "sustain": 0.06,
+   "release": 0.09
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.111,
+   "sustain": 0.0,
+   "release": 0.028
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.032,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXBode",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamShift": 78.0,
+    "kParamRange": 480.0,
+    "kParamFeedback": 0.0,
+    "kParamBlur": 8.0,
+    "kParamDelayTime": 0.0,
+    "kParamOutputWidth": 54.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 730.0,
+    "kParamGain1": -2.9,
+    "kParamFreq2": 4980.0,
+    "kParamGain2": -3.2
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 20.0,
+    "kParamDelay": 13.0,
+    "kParamWidth": 73.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "name": "Soft Clock",
+ "description": "Muted sine pulse. A centered, short sine with a tiny octave tip and a damped touch. Uneven velocities add rhythm without changing the sound\u2019s job.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.49,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 5.0,
+   "volume": 0.0,
+   "pan": 6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 12.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.155,
+   "sustain": 0.07,
+   "release": 0.053
+  },
+  {
+   "attack": 0.0018,
+   "hold": 0.0,
+   "decay": 0.054,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 45.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 18.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 350.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 4930.0,
+    "kParamGain2": -1.3
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 16.0,
+    "kParamDelay": 10.0,
+    "kParamWidth": 66.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

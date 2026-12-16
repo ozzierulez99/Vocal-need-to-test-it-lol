@@ -1,0 +1,86 @@
+{
+ "name": "Last Light Upstairs",
+ "description": "Upstairs The low chord tones clear first on release while the upper notes keep singing.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 62.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.5,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.049,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.16,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 11.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.32,
+   "hold": 0.09,
+   "decay": 1.6,
+   "sustain": 0.78,
+   "release": 0.68
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "key_track",
+   "destination": "env0.release",
+   "amount": 27.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 10.0,
+  "master_volume": 0.34,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+ "analysis": {
+  "duration_seconds": 3.0,
+  "peak_dbfs": -6.0,
+  "rms_dbfs": -9.9,
+  "brightness": "dark",
+  "spectral_centroid_hz": 282.6,
+  "texture": "tonal",
+  "spectral_flatness": 0.0,
+  "zero_crossing_rate": 0.0088,
+  "pitch": "G3-15c",
+  "pitch_hz": 194.3,
+  "pitch_confidence": 0.9,
+  "attack_ms": 720.0,
+  "sustain_ratio": 1.0,
+  "embedded_metadata": {}
+ },
+ "accepted": true
+}

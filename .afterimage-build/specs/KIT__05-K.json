@@ -1,0 +1,132 @@
+{
+ "name": "Kick - UV Steps Floor Kick",
+ "description": "Repeated club kick. Stable-centered sine body with an upper beater that decays before the lower punch.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.79,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 1.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "soft_clip",
+   "warp_amount": 0.23
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0013,
+   "hold": 0.0,
+   "decay": 0.151,
+   "sustain": 0.0,
+   "release": 0.018
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.034,
+   "sustain": 0.0,
+   "release": 0.007
+  },
+  {
+   "attack": 0.0006,
+   "hold": 0.0,
+   "decay": 0.012,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 62.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 37.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 64.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 3.1,
+    "kParamAttack": 10.0,
+    "kParamRelease": 76.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 310.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 3300.0,
+    "kParamGain2": 1.2
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

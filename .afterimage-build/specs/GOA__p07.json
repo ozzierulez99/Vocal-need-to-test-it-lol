@@ -1,0 +1,130 @@
+{
+ "name": "Late Cry",
+ "description": "A legato slide settles before a fragile vibrato arrives on the longer notes.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 144.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 81.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.2,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 18.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.015,
+   "hold": 0.0,
+   "decay": 0.28,
+   "sustain": 0.84,
+   "release": 0.16
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Retrig",
+   "rate": 5.2,
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.35,
+   "rise": 0.43,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 0.99,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.01,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Cry",
+   "value": 54.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.fine",
+   "amount": 24.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 24.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.44,
+  "portamento_time": 0.102,
+  "porta_always": false
+ }
+}

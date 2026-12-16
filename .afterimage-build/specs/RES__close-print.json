@@ -1,0 +1,179 @@
+{
+ "name": "Close Print",
+ "description": "A near-dry polyphonic instrument for playable chops and found-sound keys. Work around MIDI 60\u201384. Soft notes stay rounded, while harder notes bring out the attack without appreciably changing the stereo position.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "sample_playback_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.4,
+   "pan": 0.0,
+   "sample_center_pan": false,
+   "sample_loop": "off",
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.68,
+   "resonance": 9.0,
+   "drive": 3.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.023,
+   "decay": 0.46,
+   "sustain": 0.73,
+   "release": 0.11
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.007,
+   "decay": 0.095,
+   "sustain": 0.0,
+   "release": 0.055
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.8,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.3,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.55,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.82,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Input",
+   "value": 50.0
+  },
+  {
+   "name": "Detail",
+   "value": 30.0
+  },
+  {
+   "name": "Drift",
+   "value": 15.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 135.0,
+    "kParamGain1": -2.0,
+    "kParamReso1": 18.0,
+    "kParamFreq2": 3600.0,
+    "kParamGain2": 0.0,
+    "kParamReso2": 12.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 78.0,
+   "params": {
+    "kParamThresh": 0.51,
+    "kParamRatio": 2.1,
+    "kParamAttack": 13.0,
+    "kParamRelease": 88.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.volume",
+   "amount": 32.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 4.0,
+   "bipolar": true,
+   "aux_source": "macro2",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 7.0,
+  "master_volume": 0.49,
+  "portamento_time": 0.0
+ }
+}

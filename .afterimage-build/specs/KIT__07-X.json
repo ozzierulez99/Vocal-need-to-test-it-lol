@@ -1,0 +1,144 @@
+{
+ "name": "Crash - Service Entrance",
+ "description": "Short kit crash. A dry bright contact and an inharmonic decay with the same close room as the kit.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 3.0,
+   "fine": 21.0,
+   "volume": 0.0,
+   "pan": -11.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.37
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 9.0,
+   "fine": -24.0,
+   "volume": 0.0,
+   "pan": 12.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.26
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.45,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.65,
+   "resonance": 9.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.61,
+   "sustain": 0.0,
+   "release": 0.11
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.103,
+   "sustain": 0.0,
+   "release": 0.029
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.0,
+   "release": 0.043
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 36.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 4150.0,
+    "kParamGain1": -2.4,
+    "kParamFreq2": 9900.0,
+    "kParamGain2": 0.9
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 18.0,
+    "kParamDelay": 8.0,
+    "kParamWidth": 56.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "name": "Community Bulletin",
+ "description": "Keys / Brass. A mellow synth-brass swell for short, jazzy chord pushes. A filter attack lets the chord speak after its onset, then settles into a small speaker.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 104.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.52,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 91.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -4.0,
+   "volume": 0.2,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.38,
+   "resonance": 14.0,
+   "drive": 8.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.027,
+   "hold": 0.0,
+   "decay": 0.36,
+   "sustain": 0.58,
+   "release": 0.17
+  },
+  {
+   "attack": 0.085,
+   "hold": 0.0,
+   "decay": 0.26,
+   "sustain": 0.28,
+   "release": 0.095
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Brass",
+   "value": 22.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 26.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 220.0,
+    "kParamGain1": -1.5,
+    "kParamFreq2": 5900.0,
+    "kParamGain2": -2.5
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.33,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

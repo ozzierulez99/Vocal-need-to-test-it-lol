@@ -1,0 +1,115 @@
+{
+ "name": "Folded Voicing",
+ "description": "The outer notes of a held chord open the figure before the inner voices.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 46.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.62,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "bend",
+   "warp_amount": 0.095,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.52,
+   "resonance": 15.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.01,
+   "decay": 0.18,
+   "sustain": 0.24,
+   "release": 0.047
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.008,
+   "decay": 0.071,
+   "sustain": 0.0,
+   "release": 0.033
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Focus",
+   "value": 32.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 27,
+    "kParamDelay": 13,
+    "kParamWidth": 66
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.4,
+  "portamento_time": 0.0
+ },
+ "arp": {
+  "enabled": true,
+  "shape": "converge",
+  "rate": 0.46,
+  "gate": 57.0,
+  "dotted": false,
+  "triplets": false,
+  "transpose_shift": 0.0,
+  "thru": false
+ }
+}

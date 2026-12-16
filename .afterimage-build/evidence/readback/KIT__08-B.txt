@@ -1,0 +1,26 @@
+Preset: 808 - Copper Procession Foundation
+Description: Slow saturated 808. A low mostly pure note through quiet asymmetric drive, with a fast damping upper harmonic.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.80  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.48  resonance=11%  drive=5%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=16.0ms  decay=0.88s  sustain=0.26  release=0.08s
+Env 2: attack=5.0ms  decay=0.21s  sustain=0.00  release=0.04s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXDistortion (wet=48%)
+  - FXEQ (wet=100%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +20%
+
+Global: master_volume=0.50  mono=on  poly=1

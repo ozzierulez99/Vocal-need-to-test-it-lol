@@ -1,0 +1,86 @@
+{
+ "name": "Double Exposure",
+ "description": "Successive strikes trade a warm voice for a glassy double on the other side.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 97.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.28,
+   "pan": -18.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 136.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.28,
+   "pan": 18.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.58,
+   "resonance": 16.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.22,
+   "sustain": 0.53,
+   "release": 0.1
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "note_on_alt",
+   "destination": "oscillator0.volume",
+   "amount": 35.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "note_on_alt",
+   "destination": "oscillator1.volume",
+   "amount": -35.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

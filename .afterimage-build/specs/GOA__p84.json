@@ -1,0 +1,98 @@
+{
+ "name": "Back Edge",
+ "description": "The forward cutoff becomes a firm reversed hit that unravels into air.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 108.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.61,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "sync",
+   "warp_amount": 0.08,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.14,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.39,
+   "resonance": 16.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.86,
+   "hold": 0.13,
+   "decay": 0.44,
+   "sustain": 0.89,
+   "release": 0.013
+  },
+  {
+   "attack": 0.64,
+   "hold": 0.12,
+   "decay": 0.34,
+   "sustain": 0.89,
+   "release": 0.058
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Grit",
+   "value": 72.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.warp_amount",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.38,
+  "portamento_time": 0.0
+ }
+}

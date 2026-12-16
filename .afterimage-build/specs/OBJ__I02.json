@@ -1,0 +1,182 @@
+{
+ "name": "Lake Mallet",
+ "description": "Playable ice-fracture key. A stable round note makes the patch playable, with two non-octave fragments that fade faster than the body and a tiny noise crack only at the front.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 8.0,
+   "fine": -24.0,
+   "volume": 0.0,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": 29.0,
+   "volume": 0.0,
+   "pan": 11.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.0,
+   "pan": 4.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.65,
+   "resonance": 18.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0026,
+   "hold": 0.0,
+   "decay": 0.585,
+   "sustain": 0.05,
+   "release": 0.15
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.17,
+   "sustain": 0.0,
+   "release": 0.039
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.059,
+   "sustain": 0.0,
+   "release": 0.022
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.025,
+   "sustain": 0.0,
+   "release": 0.012
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Fracture",
+   "value": 44.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 690.0,
+    "kParamGain1": -1.7,
+    "kParamFreq2": 5730.0,
+    "kParamGain2": -1.6
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 31.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 81.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 39.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env3",
+   "destination": "oscillator3.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.pitch",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator2.fine",
+   "amount": 6.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,39 @@
+Preset: Ion Sieve
+Description: A spectral strike whose highs take a second frequency shift while the lower band holds the impact together. Play midrange accents or short upper-register pairs. At full Shear, pitch becomes deliberately ambiguous.
+Author: serum-mcp
+
+Osc A: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: ON   octave=+0  volume=0.29  pan=+0  spectral=/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav  freq=180-8500Hz  warp=kSpectralShift(0.38)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=notch  cutoff=0.58  resonance=16%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=6.0ms  hold=41.0ms  decay=0.38s  sustain=0.26  release=0.43s
+Env 2: attack=2.0ms  hold=19.0ms  decay=0.22s  sustain=0.00  release=0.12s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=2  mode=Free
+
+Macro 1 "Shear": 60%
+Macro 2 "Charge": 47%
+Macro 3 "Residue": 27%
+
+FX chain:
+  - FXSplit (wet=100%)
+  - FXComp (wet=100%)
+  - FXBode (wet=34%)
+  - FXEQ (wet=100%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: -16%
+  - lfo0 -> oscillator2.pan: +12%, bipolar
+  - macro0 -> fx2.wet: +31%
+  - macro1 -> oscillator2.volume: +32%, bipolar
+  - macro2 -> filter0.wet: -25%
+  - macro2 -> env0.release: +9%
+
+Global: master_volume=0.39  mono=off  poly=3

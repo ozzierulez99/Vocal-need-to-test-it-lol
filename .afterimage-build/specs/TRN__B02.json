@@ -1,0 +1,163 @@
+{
+ "name": "Old Key Leaves",
+ "description": "Common-tone bridge \u00b7 Underlay. A quiet stable tone narrows as the higher layer falls away. It can hold a shared note through a switch from one harmony to another.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.29,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 86.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -3.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.55,
+   "resonance": 6.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.17,
+   "hold": 0.0,
+   "decay": 0.93,
+   "sustain": 0.58,
+   "release": 0.27
+  },
+  {
+   "attack": 0.1,
+   "hold": 0.0,
+   "decay": 0.51,
+   "sustain": 0.0,
+   "release": 0.15
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.57,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.23,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.6,
+     "y": 0.3,
+     "tension": 0.5
+    },
+    {
+     "x": 0.85,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 48.0
+  },
+  {
+   "name": "Wash",
+   "value": 14.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 49.0,
+    "kParamDelay": 34.0,
+    "kParamWidth": 73.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.27,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

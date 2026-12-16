@@ -1,0 +1,29 @@
+Preset: Crosswind Glass
+Description: Two timbres trade sides around a centered fundamental.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.23  pan=+0  wavetable=analog_mini  table_pos=100.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.21  pan=+0  wavetable=digital_fm  table_pos=64.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.34  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.62  resonance=9%  drive=2%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=770.0ms  decay=1.60s  sustain=0.82  release=1.10s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free
+
+Macro 1 "Travel": 72%
+
+FX chain: (empty)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.pan: +40%, bipolar
+  - lfo0 -> oscillator1.pan: -40%, bipolar
+
+Global: master_volume=0.37  mono=off  poly=8

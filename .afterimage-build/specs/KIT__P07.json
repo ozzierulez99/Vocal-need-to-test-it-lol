@@ -1,0 +1,151 @@
+{
+ "name": "Game Token",
+ "description": "Arcade percussion. A small hit whose upper spectrum starts folded and resolves to a clear tuned ping. A contrasting lower partial keeps it percussive.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "fold",
+   "warp_amount": 0.17
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 7.0,
+   "fine": -17.0,
+   "volume": 0.0,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 7.0,
+   "fine": 20.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.232,
+   "sustain": 0.0,
+   "release": 0.071
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.052,
+   "sustain": 0.0,
+   "release": 0.015
+  },
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.112,
+   "sustain": 0.0,
+   "release": 0.024
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Trail",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 1900.0,
+    "kParamGain1": -1.6,
+    "kParamFreq2": 6900.0,
+    "kParamGain2": 1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 24.0,
+    "kParamDelay": 20.0,
+    "kParamWidth": 85.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.warp_amount",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

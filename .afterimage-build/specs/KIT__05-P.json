@@ -1,0 +1,106 @@
+{
+ "name": "Perc - UV Steps Lamp",
+ "description": "Tuned accent. A short bright tuned flash that opens as a high partial falls out, then sits in the room shared with the clap.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.37,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 6.0,
+   "fine": 24.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.177,
+   "sustain": 0.0,
+   "release": 0.055
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.063,
+   "sustain": 0.0,
+   "release": 0.016
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 2600.0,
+    "kParamGain1": -1.5,
+    "kParamFreq2": 6100.0,
+    "kParamGain2": 0.9
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 28.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 88.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

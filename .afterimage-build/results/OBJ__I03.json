@@ -1,0 +1,22 @@
+{
+ "key": "OBJ:I03",
+ "book": "OBJ",
+ "source_file": "Things-You-Can-Play-Object-Sounds-Serum-MCP.md",
+ "anchor": "i03-recorded-fracture",
+ "lines": "404-472",
+ "orig_id": "I03",
+ "orig_name": "Recorded Fracture",
+ "parent": "",
+ "bank": "06 Object Instruments & Foley",
+ "folder": "Storms & Ice",
+ "name": "Recorded Fracture",
+ "role": "Recorded ice crack with synthesized lake resonance",
+ "compat": "Conditional",
+ "transition_use": "",
+ "final_name": "Recorded Fracture",
+ "planned_path": "06 Object Instruments & Foley/Storms & Ice/Recorded Fracture.SerumPreset",
+ "status": "Scrapped",
+ "scrap_reason": "Needs the original CC0 WAV 'Cracking ice #1' (BigSoundBank #2205); bigsoundbank.com is not reachable from the build environment. Scrapped per user: no manual input. Factory sound-alike I01 is delivered.",
+ "generation": "Not applicable",
+ "readback": "Not applicable"
+}

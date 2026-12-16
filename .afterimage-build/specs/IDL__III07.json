@@ -1,0 +1,213 @@
+{
+ "name": "Skybridge Horizon",
+ "description": "Pad. A wide, slow PWM chord with a clear middle and a smooth higher layer that opens later. Designed for spread voicings with a visible top note.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 98.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.39,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.062,
+   "warp_mode": "pwm",
+   "warp_amount": 0.17,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 116.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 4.0,
+   "volume": 0.0,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.22,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.22,
+   "resonance": 5.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.83,
+   "hold": 0.0,
+   "decay": 1.7,
+   "sustain": 0.78,
+   "release": 1.52
+  },
+  {
+   "attack": 1.6,
+   "hold": 0.0,
+   "decay": 2.0,
+   "sustain": 0.55,
+   "release": 0.91
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.31,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.85,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Skylight",
+   "value": 22.0
+  },
+  {
+   "name": "Atrium",
+   "value": 26.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 27.0,
+   "params": {
+    "kParamRate": 0.29,
+    "kParamDepth": 10.0,
+    "kParamDelay": 11.0,
+    "kParamFeedback": 7.0,
+    "kParamFilt": 12500.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 77.0,
+    "kParamDelay": 99.0,
+    "kParamWidth": 93.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 11.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.volume",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.29,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "name": "Wooden Notes",
+ "description": "Small melodic wood mallet. A strong pitched tone has a short first upper partial and a tiny detuned top tap. Timbre changes mainly from damping and velocity.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 12.0,
+   "volume": 0.0,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": -21.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.66,
+   "resonance": 12.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.238,
+   "sustain": 0.01,
+   "release": 0.06
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.071,
+   "sustain": 0.0,
+   "release": 0.015
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.025,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 49.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 18.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 500.0,
+    "kParamGain1": -1.7,
+    "kParamFreq2": 3800.0,
+    "kParamGain2": -1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 16.0,
+    "kParamDelay": 9.0,
+    "kParamWidth": 61.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": false,
+  "poly_count": 9.0,
+  "portamento_time": 0.0
+ }
+}

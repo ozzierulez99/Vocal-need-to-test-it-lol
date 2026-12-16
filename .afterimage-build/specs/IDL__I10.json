@@ -1,0 +1,141 @@
+{
+ "name": "Cabinet Hum",
+ "description": "Drone / Texture. A low electrical fundamental and second harmonic underneath a dusty air layer. Designed as a held cue with no chord voicing.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.35,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.19,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.018,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.37,
+   "resonance": 5.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.33,
+   "hold": 0.0,
+   "decay": 1.6,
+   "sustain": 0.88,
+   "release": 0.62
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.24,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": true,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.59,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 0.78,
+     "y": 0.35,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Coil",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 3.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.32,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

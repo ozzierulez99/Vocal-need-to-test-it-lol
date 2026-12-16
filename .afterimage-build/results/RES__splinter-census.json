@@ -1,0 +1,34 @@
+{
+ "key": "RES:splinter-census",
+ "book": "RES",
+ "source_file": "Serum_2_Resampling_Recipes.md",
+ "anchor": "splinter-census",
+ "lines": "847-931",
+ "orig_id": "splinter-census",
+ "orig_name": "Splinter Census",
+ "parent": "",
+ "bank": "08 Resampling Tools",
+ "folder": "Granular",
+ "name": "Splinter Census",
+ "role": "Scattered percussion and noise gestures",
+ "compat": "Conditional",
+ "transition_use": "",
+ "dropin": "A \u00b7 Granular",
+ "final_name": "Splinter Census",
+ "planned_path": "08 Resampling Tools/Granular/Splinter Census.SerumPreset",
+ "status": "Built",
+ "scrap_reason": "",
+ "compile_notes": [
+  "granular_source=SOURCE_WAV resolved to verified seed fixture /home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav"
+ ],
+ "generator_output": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/08 Resampling Tools/Granular/Splinter Census.SerumPreset\nNOTE: this preset depends on 1 local file not embedded in the .SerumPreset itself (same real Serum limitation as a hand-drawn wavetable saved from Serum's own editor) -- bundle these alongside the preset if sharing it with anyone else or on another machine:\n  - /home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav",
+ "staging_path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/08 Resampling Tools/Granular/Splinter Census.SerumPreset",
+ "dependencies": [
+  "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav"
+ ],
+ "generation": "Pass",
+ "readback_diffs": [],
+ "wire_type_issues": [],
+ "describe_ok": true,
+ "readback": "Pass"
+}

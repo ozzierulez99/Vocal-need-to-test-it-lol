@@ -1,0 +1,29 @@
+Preset: Picked Floor
+Description: Picked synth-bass for guitar arrangements. A solid triangle and saw bass voice with a small high pick transient. Soft accents retain the pitch, and harder accents add a bit of amp-like edge.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.25  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=bend(0.15)
+Osc B: ON   octave=+1  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fold(0.22)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.58  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.59  resonance=12%  drive=4%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=8.0ms  decay=0.45s  sustain=0.55  release=0.06s
+Env 2: attack=1.6ms  decay=0.08s  sustain=0.00  release=0.02s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXDistortion (wet=43%)
+  - FXEQ (wet=100%)
+  - FXComp (wet=59%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +32%
+  - velocity -> filter0.cutoff: +15%
+  - velocity -> oscillator4.volume: +12%
+
+Global: master_volume=0.46  mono=on  poly=1

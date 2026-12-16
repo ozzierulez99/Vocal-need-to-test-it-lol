@@ -1,0 +1,122 @@
+{
+ "name": "Empty Hit",
+ "description": "Distant midrange entry \u00b7 Underlay. A narrow little knock sits low in the mix, followed by a wider delayed reflection. The room makes a sectional entry feel larger.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 98.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.34,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.16,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.04,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.52,
+   "resonance": 16.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.0,
+   "decay": 0.18,
+   "sustain": 0.06,
+   "release": 0.077
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 20.0
+  },
+  {
+   "name": "Wash",
+   "value": 28.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 17.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 54.0,
+    "kParamDelay": 70.0,
+    "kParamWidth": 87.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "macro0",
+   "destination": "filter0.cutoff",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.26,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

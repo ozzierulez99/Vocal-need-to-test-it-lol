@@ -1,0 +1,189 @@
+{
+ "name": "Copper Reed",
+ "description": "An articulated lead that reads a sample as a wavetable and adds a short hard-sync flare. Play above MIDI 60 with overlapping notes for glide, then lift between notes to hear the opening edge.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "table_position": 60.0,
+   "warp_mode": "sync",
+   "warp_amount": 0.15,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_12",
+   "cutoff": 0.53,
+   "resonance": 16.0,
+   "drive": 8.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.012,
+   "hold": 0.015,
+   "decay": 0.28,
+   "sustain": 0.74,
+   "release": 0.125
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.016,
+   "decay": 0.13,
+   "sustain": 0.0,
+   "release": 0.065
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 5.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.22,
+     "y": 1.0,
+     "tension": 0.42
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.0,
+     "tension": 0.48
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Tongue",
+   "value": 36.0
+  },
+  {
+   "name": "Vibrato",
+   "value": 14.0
+  },
+  {
+   "name": "Source",
+   "value": 50.0
+  },
+  {
+   "name": "Brass",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 250.0,
+    "kParamGain1": -2.5,
+    "kParamReso1": 24.0,
+    "kParamFreq2": 4700.0,
+    "kParamGain2": -1.5,
+    "kParamReso2": 22.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.warp_amount",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": true
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.warp_amount",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.fine",
+   "amount": 6.0,
+   "bipolar": true,
+   "aux_source": "macro1",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "oscillator1.volume",
+   "amount": 30.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro3",
+   "destination": "filter0.drive",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro3",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.51,
+  "portamento_time": 0.055
+ }
+}

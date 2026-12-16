@@ -1,0 +1,95 @@
+{
+ "name": "Breathe-In Halo",
+ "description": "A soft chord enters clearly, then a large halo comes up around it in the gap.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 101.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.38,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.061
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 91.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.19,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.53,
+   "resonance": 16.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.019,
+   "hold": 0.0,
+   "decay": 0.31,
+   "sustain": 0.36,
+   "release": 0.26
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 47.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 69.0,
+    "kParamDelay": 31.0,
+    "kParamWidth": 91.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamThresh": 0.37,
+    "kParamRatio": 3.2,
+    "kParamAttack": 22.0,
+    "kParamRelease": 238.0,
+    "kParamMakeup": 1.13
+   }
+  }
+ ],
+ "mod_routes": [],
+ "global": {
+  "mono": false,
+  "poly_count": 10.0,
+  "master_volume": 0.42,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "name": "Parallel Dots Clocked",
+ "description": "Host-synced tuned roll \u00b7 Underlay. A soft bead repeats on a held note with a drawn eighth-note pulse. The gate determines how many pulses are heard.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 91.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.59,
+   "resonance": 7.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.23,
+   "sustain": 0.9,
+   "release": 0.019
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 10.66,
+   "mode": "Retrig",
+   "beat_sync": true,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.026,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.14,
+     "y": 0.58,
+     "tension": 0.5
+    },
+    {
+     "x": 0.35,
+     "y": 0.09,
+     "tension": 0.5
+    },
+    {
+     "x": 0.52,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 41.0
+  },
+  {
+   "name": "Wash",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 0.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 18.0,
+    "kParamDelay": 9.0,
+    "kParamWidth": 48.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": 47.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.3,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

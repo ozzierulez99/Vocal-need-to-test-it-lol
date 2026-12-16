@@ -1,0 +1,94 @@
+{
+ "name": "Zip Wire",
+ "description": "A quick upward flick locks onto the played pitch.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 118.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.69,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "soft_clip",
+   "warp_amount": 0.11,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 12.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.015,
+   "decay": 0.24,
+   "sustain": 0.0,
+   "release": 0.065
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.006,
+   "decay": 0.05,
+   "sustain": 0.0,
+   "release": 0.024
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Wire",
+   "value": 66.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": -23.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

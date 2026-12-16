@@ -1,0 +1,141 @@
+{
+ "name": "Wide with a Spine",
+ "description": "Effect first. Utility Width 500. The quiet side input is built in at the oscillator level so the high width setting has a defined center to work around.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.44,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -8.0,
+   "volume": 0.075,
+   "pan": -24.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.2
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 9.0,
+   "volume": 0.075,
+   "pan": 24.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.2
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.12,
+   "hold": 0.0,
+   "decay": 0.67,
+   "sustain": 0.69,
+   "release": 0.25
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edges",
+   "value": 18.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXUtils",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamWidth": 500.0,
+    "kParamHPF": 145.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 345.0,
+    "kParamGain1": -2.9,
+    "kParamFreq2": 4530.0,
+    "kParamGain2": -1.6
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 20.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 74.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.volume",
+   "amount": 5.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator2.volume",
+   "amount": 5.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.33,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

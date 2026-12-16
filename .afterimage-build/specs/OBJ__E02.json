@@ -1,0 +1,322 @@
+{
+ "name": "Exit Sign",
+ "description": "Flickering ballast-inspired tone. An almost stationary low hum has an upper electrical overtone and irregular light fizz. The attraction is the rhythm of the interruptions around a nearly steady pitch.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.39,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 4.0,
+   "volume": 0.0,
+   "pan": 2.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.27
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": -13.0,
+   "volume": 0.18,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.22
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.04,
+   "pan": -8.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.45,
+   "resonance": 21.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.038,
+   "hold": 0.0,
+   "decay": 1.1,
+   "sustain": 0.71,
+   "release": 0.12
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.82,
+   "mode": "Retrig",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.13,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.93,
+     "tension": 0.5
+    },
+    {
+     "x": 0.22,
+     "y": 0.87,
+     "tension": 0.5
+    },
+    {
+     "x": 0.245,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.4,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.43,
+     "y": 0.53,
+     "tension": 0.5
+    },
+    {
+     "x": 0.47,
+     "y": 0.29,
+     "tension": 0.5
+    },
+    {
+     "x": 0.51,
+     "y": 0.02,
+     "tension": 0.5
+    },
+    {
+     "x": 0.63,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.66,
+     "y": 0.82,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.59,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.8,
+     "tension": 0.5
+    },
+    {
+     "x": 0.79,
+     "y": 0.04,
+     "tension": 0.5
+    },
+    {
+     "x": 0.93,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "rate": 5.0,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Flicker",
+   "value": 51.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 46.0,
+   "params": {
+    "kParamMode": "kAsym",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 210.0,
+    "kParamGain1": -1.9,
+    "kParamFreq2": 4050.0,
+    "kParamGain2": -1.6
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 21.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 59.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 54.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 39.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator2.fine",
+   "amount": 12.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.warp_amount",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

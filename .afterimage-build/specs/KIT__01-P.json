@@ -1,0 +1,118 @@
+{
+ "name": "Perc - Snow Glass Key",
+ "description": "Pitched glass accent. A stable tuned note and a much shorter uneven partial. Its audible room starts after the dry contact.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 3.0,
+   "fine": 21.0,
+   "volume": 0.0,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.31,
+   "sustain": 0.0,
+   "release": 0.086
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.056,
+   "sustain": 0.0,
+   "release": 0.014
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Halo",
+   "value": 18.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 2350.0,
+    "kParamGain1": -1.5,
+    "kParamFreq2": 6900.0,
+    "kParamGain2": 0.9
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 28.0,
+    "kParamDelay": 22.0,
+    "kParamWidth": 78.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

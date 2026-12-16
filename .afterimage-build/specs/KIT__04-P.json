@@ -1,0 +1,113 @@
+{
+ "name": "Perc - Static Organ Relay",
+ "description": "Digital relay percussion. A quick quantized tone, a briefly delayed smaller high mode, and a short reflective edge.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 9.0,
+   "fine": 17.0,
+   "volume": 0.41,
+   "pan": -7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "quantize",
+   "warp_amount": 0.31
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 4.0,
+   "fine": -24.0,
+   "volume": 0.0,
+   "pan": 10.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.068,
+   "sustain": 0.0,
+   "release": 0.019
+  },
+  {
+   "attack": 0.014,
+   "hold": 0.0,
+   "decay": 0.022,
+   "sustain": 0.0,
+   "release": 0.011
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 37.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 28.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 15.0,
+    "kParamDelay": 15.0,
+    "kParamWidth": 74.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.warp_amount",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

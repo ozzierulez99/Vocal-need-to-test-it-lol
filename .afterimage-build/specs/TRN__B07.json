@@ -1,0 +1,205 @@
+{
+ "name": "Tear Line",
+ "description": "Metallic downlifter \u00b7 Accent. An upper-band scrape disintegrates through a short flange and a little folding. The start is a brief hard edge followed by a wider upper tail.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 134.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.34,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 6.0,
+   "fine": -16.0,
+   "volume": 0.0,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.19,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.39,
+   "resonance": 10.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.005,
+   "hold": 0.0,
+   "decay": 0.62,
+   "sustain": 0.12,
+   "release": 0.095
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.042
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 1.4,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.08,
+     "y": 0.89,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 0.64,
+     "tension": 0.5
+    },
+    {
+     "x": 0.43,
+     "y": 0.69,
+     "tension": 0.5
+    },
+    {
+     "x": 0.7,
+     "y": 0.29,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 50.0
+  },
+  {
+   "name": "Wash",
+   "value": 15.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamMode": "kLinFold",
+    "kParamDrive": 38.0
+   }
+  },
+  {
+   "type": "FXFlanger",
+   "rack": 0,
+   "wet": 26.0,
+   "params": {
+    "kParamRate": 0.46,
+    "kParamDepth": 41.0,
+    "kParamFeedback": 22.0,
+    "kParamWidth": 148.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 42.0,
+    "kParamDelay": 22.0,
+    "kParamWidth": 76.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.pitch",
+   "amount": 44.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx2.wet",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.35,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "name": "Cloth Landing",
+ "description": "High-passed entry hit \u00b7 Underlay. A padded snap puts a soft rim around the first note of a section. A trace of tuned pitch sits beneath the cloth-like noise.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.36,
+   "resonance": 5.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.013,
+   "hold": 0.0,
+   "decay": 0.18,
+   "sustain": 0.05,
+   "release": 0.06
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.061,
+   "sustain": 0.0,
+   "release": 0.041
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 51.0
+  },
+  {
+   "name": "Wash",
+   "value": 13.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 19.0,
+    "kParamDelay": 8.0,
+    "kParamWidth": 49.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.28,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

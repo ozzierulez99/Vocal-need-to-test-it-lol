@@ -1,0 +1,181 @@
+{
+ "name": "Snare - Service Entrance Skin",
+ "description": "Dry room snare. Three independently decaying shell tones under a changing noise wire. The dry center survives fast ghosts and flams.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 2.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 10.0,
+   "fine": 24.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 5.0,
+   "fine": -17.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.35,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.6,
+   "resonance": 16.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0013,
+   "hold": 0.0,
+   "decay": 0.158,
+   "sustain": 0.0,
+   "release": 0.032
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.083,
+   "sustain": 0.0,
+   "release": 0.017
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.049,
+   "sustain": 0.0,
+   "release": 0.014
+  },
+  {
+   "attack": 0.0006,
+   "hold": 0.0,
+   "decay": 0.023,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 72.0,
+   "params": {
+    "kParamThresh": 0.43,
+    "kParamRatio": 3.2,
+    "kParamAttack": 9.0,
+    "kParamRelease": 70.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 600.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 3380.0,
+    "kParamGain2": 1.5
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 18.0,
+    "kParamDelay": 8.0,
+    "kParamWidth": 56.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env3",
+   "destination": "oscillator2.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "name": "Slush Tread",
+ "description": "Synthetic footstep. A soft heel thump meets a double pink-noise crust. Subtle pan variation gives repeated steps some movement.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 4.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.09,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.49,
+   "resonance": 22.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.37,
+   "sustain": 0.0,
+   "release": 0.05
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.094,
+   "sustain": 0.0,
+   "release": 0.022
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.16,
+     "tension": 0.5
+    },
+    {
+     "x": 0.055,
+     "y": 0.82,
+     "tension": 0.5
+    },
+    {
+     "x": 0.17,
+     "y": 0.24,
+     "tension": 0.5
+    },
+    {
+     "x": 0.26,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.4,
+     "y": 0.15,
+     "tension": 0.5
+    },
+    {
+     "x": 0.45,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.59,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.62,
+     "tension": 0.5
+    },
+    {
+     "x": 0.91,
+     "y": 0.11,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 48.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 33.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 185.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 2900.0,
+    "kParamGain2": 1.4
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 20.0,
+    "kParamDelay": 7.0,
+    "kParamWidth": 60.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 48.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 58.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator3.pan",
+   "amount": 14.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

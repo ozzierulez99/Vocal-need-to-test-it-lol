@@ -1,0 +1,28 @@
+Preset: Signal Lantern - Free-Time Pulse
+Description: This version plays eight pulses per cycle at one pitch and a free rate.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.01  pan=+0  wavetable=pwm  table_pos=91.0  warp=fold(0.22)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.45  resonance=16%  drive=5%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=8.0ms  decay=0.13s  sustain=0.90  release=0.05s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Retrig
+
+FX chain:
+  - FXReverb (wet=13%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.volume: +68%
+  - lfo0 -> filter0.cutoff: +34%
+
+Global: master_volume=0.35  mono=off  poly=8

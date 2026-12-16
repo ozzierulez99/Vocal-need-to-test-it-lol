@@ -1,0 +1,111 @@
+{
+ "name": "Perc - Afterhours Platform Rail",
+ "description": "Rim and ghost percussion. A dry small knock with a higher click and a softer low partial. Useful at the displaced subdivision before a stronger note.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 9.0,
+   "fine": -11.0,
+   "volume": 0.35,
+   "pan": 6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 2.0,
+   "fine": 21.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0014,
+   "hold": 0.0,
+   "decay": 0.068,
+   "sustain": 0.0,
+   "release": 0.016
+  },
+  {
+   "attack": 0.0006,
+   "hold": 0.0,
+   "decay": 0.025,
+   "sustain": 0.0,
+   "release": 0.008
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 20.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 710.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 3100.0,
+    "kParamGain2": 0.9
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

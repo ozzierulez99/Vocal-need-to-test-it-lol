@@ -1,0 +1,132 @@
+{
+ "name": "Broken Edges",
+ "description": "Effect first. Mid/Side split with a dry Mid branch. Side gets 100% wet Asym distortion at Drive 77, then chorus at 91% wet.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.51,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": -9.0,
+   "volume": 0.16,
+   "pan": -23.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.25
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 10.0,
+   "volume": 0.145,
+   "pan": 23.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.25
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.035,
+   "hold": 0.0,
+   "decay": 0.52,
+   "sustain": 0.66,
+   "release": 0.148
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXSplitMS",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamModuleCount1": 0.0,
+    "kParamModuleCount2": 2.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kAsym",
+    "kParamDrive": 77.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 91.0,
+   "params": {
+    "kParamRate": 0.36,
+    "kParamDepth": 15.0,
+    "kParamDelay": 12.0,
+    "kParamFeedback": 13.0,
+    "kParamFilt": 4600.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 470.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 4400.0,
+    "kParamGain2": -3.1
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.35,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "name": "Room Under the Room",
+ "description": "Low-mid room tone \u00b7 Underlay. Brown noise suggests faint air through a wall. Its slow movement supplies a background during a drumless breakdown.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.26,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.42,
+   "resonance": 13.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.66,
+   "hold": 0.0,
+   "decay": 1.18,
+   "sustain": 0.82,
+   "release": 0.79
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.25,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": true,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.59,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 0.78,
+     "y": 0.35,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 27.0
+  },
+  {
+   "name": "Wash",
+   "value": 24.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 38.0,
+    "kParamDelay": 22.0,
+    "kParamWidth": 72.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 8.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 6.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx0.wet",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.25,
+  "mono": false,
+  "poly_count": 2.0,
+  "portamento_time": 0.0
+ }
+}

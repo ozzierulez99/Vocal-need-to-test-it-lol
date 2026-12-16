@@ -1,0 +1,138 @@
+{
+ "name": "Perc - Tinted Tail Lights Latch Rim",
+ "description": "Dry woody pickup. Two short, closely panned tones define a woody rim with very little pink noise. Its middle register and dry attack separate it from the higher, wetter response.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 5.0,
+   "fine": -11.0,
+   "volume": 0.37,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 3.0,
+   "fine": 16.0,
+   "volume": 0.0,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.17
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 4.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.62,
+   "resonance": 17.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0011,
+   "hold": 0.0,
+   "decay": 0.066,
+   "sustain": 0.0,
+   "release": 0.017
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.018,
+   "sustain": 0.0,
+   "release": 0.007
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.024,
+   "sustain": 0.0,
+   "release": 0.01
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 21.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 690.0,
+    "kParamGain1": -1.5,
+    "kParamFreq2": 3100.0,
+    "kParamGain2": 1.1
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

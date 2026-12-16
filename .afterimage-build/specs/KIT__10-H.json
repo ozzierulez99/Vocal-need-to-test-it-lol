@@ -1,0 +1,114 @@
+{
+ "name": "Hat - No Return Wiretick",
+ "description": "Thin rapid hat. A white hiss with a pinched pitch mode that lasts only the first part of the tick.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 6.0,
+   "fine": 19.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.36
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.45,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.74,
+   "resonance": 8.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.037,
+   "sustain": 0.0,
+   "release": 0.011
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.012,
+   "sustain": 0.0,
+   "release": 0.006
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 44.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 25.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 4070.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 10500.0,
+    "kParamGain2": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

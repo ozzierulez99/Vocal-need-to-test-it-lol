@@ -1,0 +1,169 @@
+{
+ "name": "Hat - Copper Procession Chain",
+ "description": "Metal foley hat. Two individually audible chain details over filtered noise. Dry and slightly softened to carry the rhythm.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 4.0,
+   "fine": -17.0,
+   "volume": 0.0,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.29
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.24,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.69,
+   "resonance": 21.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.076,
+   "sustain": 0.0,
+   "release": 0.019
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.022,
+   "sustain": 0.0,
+   "release": 0.008
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 20.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.8,
+     "tension": 0.5
+    },
+    {
+     "x": 0.13,
+     "y": 0.26,
+     "tension": 0.5
+    },
+    {
+     "x": 0.24,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.37,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.57,
+     "tension": 0.5
+    },
+    {
+     "x": 0.7,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 40.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 23.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 3850.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 9000.0,
+    "kParamGain2": -0.6
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 37.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 7.0,
+  "portamento_time": 0.0
+ }
+}

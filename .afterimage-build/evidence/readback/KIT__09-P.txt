@@ -1,0 +1,31 @@
+Preset: Perc - Blue Sodium Light Glass
+Description: Reverberant glass percussion. A tuned main ring and two unequal short partials. Stereo harmonic motion stays late behind the dry strike.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.36  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=-11  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: ON   octave=+2  volume=0.00  pan=+12  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=3.0ms  decay=0.37s  sustain=0.00  release=0.11s
+Env 2: attack=2.0ms  decay=0.11s  sustain=0.00  release=0.03s
+Env 3: attack=0.8ms  decay=0.05s  sustain=0.00  release=0.02s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Glow": 20%
+
+FX chain:
+  - FXChorus (wet=13%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=16%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +31%
+  - env2 -> oscillator2.volume: +24%
+  - macro0 -> fx2.wet: +24%
+
+Global: master_volume=0.45  mono=off  poly=4

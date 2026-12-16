@@ -1,0 +1,19 @@
+{
+ "pack": "/home/user/Vocal-need-to-test-it-lol/Afterimage - Serum 2 Mega Pack",
+ "targets": 322,
+ "delivered": 318,
+ "readback_pass": 318,
+ "packaged_readback_pass": 318,
+ "final_path_failures": {},
+ "scrapped": [
+  "GOA:p87",
+  "OBJ:I03",
+  "OBJ:Z03",
+  "GOA:p63:dotted8"
+ ],
+ "custom_assets": [
+  "Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav",
+  "Tables/User/serum-mcp/wt_b152237078db6321.wav",
+  "Tables/User/serum-mcp/wt_c61c775cd883c337.wav"
+ ]
+}

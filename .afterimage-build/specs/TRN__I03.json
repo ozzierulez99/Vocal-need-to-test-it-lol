@@ -1,0 +1,129 @@
+{
+ "name": "Wide Hush",
+ "description": "Stereo upper splash \u00b7 Underlay. A thin cap of silvery debris spreads over the new chord. A short pink-noise center keeps the cue present at low level.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 107.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.15,
+   "pan": -22.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "dying_sine",
+   "table_position": 104.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 6.0,
+   "volume": 0.13,
+   "pan": 22.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.17,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.4,
+   "resonance": 6.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.16,
+   "sustain": 0.09,
+   "release": 0.11
+  },
+  {
+   "attack": 0.02,
+   "hold": 0.0,
+   "decay": 0.15,
+   "sustain": 0.0,
+   "release": 0.055
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Wash",
+   "value": 23.0
+  },
+  {
+   "name": "Edge",
+   "value": 13.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 41.0,
+    "kParamDelay": 24.0,
+    "kParamWidth": 90.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.table_position",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.27,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

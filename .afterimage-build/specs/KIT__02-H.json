@@ -1,0 +1,114 @@
+{
+ "name": "Hat - Arcade Carpet Pin",
+ "description": "Fast closed hat. Bright narrow-tick noise with a short folded upper contact. Velocity lifts the noise more than the metal.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 8.0,
+   "fine": 19.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.24
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.51,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.72,
+   "resonance": 8.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.034,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.011,
+   "sustain": 0.0,
+   "release": 0.006
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 4800.0,
+    "kParamGain1": -2.4,
+    "kParamFreq2": 10000.0,
+    "kParamGain2": 1.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 28.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 18.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.48,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

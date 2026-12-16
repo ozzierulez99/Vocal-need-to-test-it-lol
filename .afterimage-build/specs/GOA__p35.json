@@ -1,0 +1,133 @@
+{
+ "name": "Home Video Snag",
+ "description": "Dry toy keys stay steady on taps and briefly sag like a tape snag on a long note.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 104.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.52,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.54,
+   "resonance": 15.0,
+   "drive": 2.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.7,
+   "release": 0.085
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Envelope",
+   "rate": 0.81,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.37,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.92,
+     "tension": 0.5
+    },
+    {
+     "x": 0.54,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.57,
+     "y": 0.52,
+     "tension": 0.5
+    },
+    {
+     "x": 0.63,
+     "y": 0.77,
+     "tension": 0.5
+    },
+    {
+     "x": 0.77,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Snag",
+   "value": 57.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.fine",
+   "amount": -36.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": -15.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

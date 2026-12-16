@@ -1,0 +1,251 @@
+{
+ "name": "Impossible Stamp",
+ "description": "A sample-derived wavetable with independent slow frame travel and fast folding accents. Play sustained single notes around MIDI 48\u201372 to expose the two movements, or strike clusters for short, unstable bursts.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "acid",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.33,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.052,
+   "table_position": 118.0,
+   "warp_mode": "fold",
+   "warp_amount": 0.31,
+   "warp_mode2": "filter_lpf",
+   "warp_amount2": 0.39,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.71,
+   "resonance": 10.0,
+   "drive": 3.0,
+   "wet": 86.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.024,
+   "hold": 0.023,
+   "decay": 0.37,
+   "sustain": 0.71,
+   "release": 0.35
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.73,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.51,
+     "tension": 0.5
+    },
+    {
+     "x": 0.14,
+     "y": 0.23,
+     "tension": 0.4
+    },
+    {
+     "x": 0.37,
+     "y": 0.94,
+     "tension": 0.65
+    },
+    {
+     "x": 0.53,
+     "y": 0.44,
+     "tension": 0.5
+    },
+    {
+     "x": 0.74,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.91,
+     "y": 0.78,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.51,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "mode": "Retrig",
+   "beat_sync": false,
+   "rate": 5.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.88,
+     "tension": 0.5
+    },
+    {
+     "x": 0.1,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.21,
+     "y": 0.18,
+     "tension": 0.5
+    },
+    {
+     "x": 0.31,
+     "y": 0.72,
+     "tension": 0.5
+    },
+    {
+     "x": 0.43,
+     "y": 0.22,
+     "tension": 0.5
+    },
+    {
+     "x": 0.64,
+     "y": 0.48,
+     "tension": 0.5
+    },
+    {
+     "x": 0.82,
+     "y": 0.07,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.88,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Traverse",
+   "value": 79.0
+  },
+  {
+   "name": "Anvil",
+   "value": 63.0
+  },
+  {
+   "name": "Contact",
+   "value": 50.0
+  },
+  {
+   "name": "Afterimage",
+   "value": 32.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamType": "kAbyss",
+    "kParamSize": 53.0,
+    "kParamDelay": 19.0,
+    "kParamWidth": 88.0
+   }
+  },
+  {
+   "type": "FXFlanger",
+   "rack": 0,
+   "wet": 17.0,
+   "params": {
+    "kParamRate": 0.43,
+    "kParamDepth": 64.0,
+    "kParamFeedback": 23.0,
+    "kParamWidth": 145.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.table_position",
+   "amount": 37.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator0.warp_amount",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_source": "macro1",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator0.warp_amount2",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "oscillator0.volume",
+   "amount": 31.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro3",
+   "destination": "fx0.wet",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro3",
+   "destination": "env0.release",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 4.0,
+  "master_volume": 0.37,
+  "portamento_time": 0.0
+ }
+}

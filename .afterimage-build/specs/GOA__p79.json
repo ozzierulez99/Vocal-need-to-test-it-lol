@@ -1,0 +1,155 @@
+{
+ "name": "Wire Sleet",
+ "description": "A continuous note frays into a band of folded harmonics and draws back in.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.59,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.105,
+   "warp_mode": "fold",
+   "warp_amount": 0.18,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.09,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.3,
+   "resonance": 14.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.31,
+   "hold": 0.05,
+   "decay": 1.5,
+   "sustain": 0.76,
+   "release": 0.58
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.73,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.1,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.18,
+     "tension": 0.5
+    },
+    {
+     "x": 0.29,
+     "y": 1.0,
+     "tension": 0.36
+    },
+    {
+     "x": 0.52,
+     "y": 0.38,
+     "tension": 0.5
+    },
+    {
+     "x": 0.68,
+     "y": 0.61,
+     "tension": 0.5
+    },
+    {
+     "x": 0.84,
+     "y": 0.2,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.1,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Tear",
+   "value": 32.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXFlanger",
+   "rack": 0,
+   "wet": 19.0,
+   "params": {
+    "kParamRate": 0.24,
+    "kParamDepth": 56,
+    "kParamFeedback": 24,
+    "kParamWidth": 115
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.31,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "name": "Squashed Wire",
+ "description": "Effect first. Hard Clip at Drive 91 and 100% wet. Two notes into the same clipper create the rough chord edge.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 7.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "saw",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.56,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 13.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.189,
+   "sustain": 0.006,
+   "release": 0.056
+  },
+  {
+   "attack": 0.0011,
+   "hold": 0.0,
+   "decay": 0.045,
+   "sustain": 0.0,
+   "release": 0.013
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kHardClip",
+    "kParamDrive": 91.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 290.0,
+    "kParamGain1": -3.4,
+    "kParamFreq2": 4320.0,
+    "kParamGain2": -4.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 43.0,
+   "params": {
+    "kParamThresh": 0.52,
+    "kParamRatio": 2.1,
+    "kParamAttack": 13.0,
+    "kParamRelease": 71.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator4.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.36,
+  "mono": false,
+  "poly_count": 2.0,
+  "portamento_time": 0.0
+ }
+}

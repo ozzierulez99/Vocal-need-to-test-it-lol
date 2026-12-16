@@ -1,0 +1,171 @@
+{
+ "name": "Seam Pluck",
+ "description": "Zipper-inspired rhythmic pluck. A tiny rough unzip on the front turns into a short pitched pulse. Brighter attacks reveal extra zipper friction while the body stays small and playable.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.47,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.18
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 19.0,
+   "volume": 0.0,
+   "pan": 9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "quantize",
+   "warp_amount": 0.28
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": -6.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.64,
+   "resonance": 19.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0034,
+   "hold": 0.0,
+   "decay": 0.152,
+   "sustain": 0.11,
+   "release": 0.055
+  },
+  {
+   "attack": 0.0009,
+   "hold": 0.0,
+   "decay": 0.059,
+   "sustain": 0.0,
+   "release": 0.014
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.083,
+   "sustain": 0.0,
+   "release": 0.022
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Cloth",
+   "value": 53.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 51.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 28.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 760.0,
+    "kParamGain1": -2.0,
+    "kParamFreq2": 5100.0,
+    "kParamGain2": -1.8
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 8.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 14.0,
+    "kParamDelay": 11.0,
+    "kParamWidth": 67.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": -21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "filter0.cutoff",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

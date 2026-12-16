@@ -1,0 +1,101 @@
+{
+ "name": "Low Battery",
+ "description": "The dirty upper register decays while the low fundamental holds steady.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "acid",
+   "table_position": 103.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "fold",
+   "warp_amount": 0.33,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.67,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_24",
+   "cutoff": 0.41,
+   "resonance": 13.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.005,
+   "hold": 0.018,
+   "decay": 0.69,
+   "sustain": 0.86,
+   "release": 0.105
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.027,
+   "decay": 0.42,
+   "sustain": 0.0,
+   "release": 0.065
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Wear",
+   "value": 70.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 57.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.37,
+  "portamento_time": 0.0
+ }
+}

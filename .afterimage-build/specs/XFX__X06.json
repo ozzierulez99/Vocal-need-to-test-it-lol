@@ -1,0 +1,126 @@
+{
+ "name": "Clean Root Broken Top",
+ "description": "Effect first. Split into two bands at 220 Hz. The upper band gets Linear Fold at 100% wet and Drive 89, then a wide, slow chorus.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.68,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 96.0,
+   "octave": 2.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.29,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.64,
+   "resonance": 13.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.0,
+   "decay": 0.49,
+   "sustain": 0.46,
+   "release": 0.075
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXSplit",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq": 220.0,
+    "kParamModuleCount1": 0.0,
+    "kParamModuleCount2": 2.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kLinFold",
+    "kParamDrive": 89.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 76.0,
+   "params": {
+    "kParamRate": 0.31,
+    "kParamDepth": 14.0,
+    "kParamDelay": 12.0,
+    "kParamFeedback": 13.0,
+    "kParamFilt": 4800.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 295.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 3350.0,
+    "kParamGain2": -2.1
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "oscillator1.volume",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.38,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

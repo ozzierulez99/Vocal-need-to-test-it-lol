@@ -1,0 +1,141 @@
+{
+ "name": "Steps out of Tune",
+ "description": "Effect first. Bode Feedback 68, Shift \u221254 and DelayTime 0.137 at 69% wet. Each regeneration is intended to carry an additive frequency offset.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 4.0,
+   "fine": -7.0,
+   "volume": 0.0,
+   "pan": 6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.21
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.61,
+   "resonance": 14.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.095,
+   "sustain": 0.02,
+   "release": 0.043
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.045,
+   "sustain": 0.0,
+   "release": 0.018
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Trail",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXBode",
+   "rack": 0,
+   "wet": 69.0,
+   "params": {
+    "kParamShift": -54.0,
+    "kParamRange": 225.0,
+    "kParamFeedback": 68.0,
+    "kParamBlur": 23.0,
+    "kParamDelayTime": 0.137,
+    "kParamOutputWidth": 78.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 650.0,
+    "kParamGain1": -3.0,
+    "kParamFreq2": 5340.0,
+    "kParamGain2": -3.2
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 64.0,
+   "params": {
+    "kParamThresh": 0.47,
+    "kParamRatio": 3.0,
+    "kParamAttack": 7.0,
+    "kParamRelease": 112.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.36,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

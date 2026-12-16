@@ -1,0 +1,111 @@
+{
+ "name": "Perc - Arcade Carpet Hollow Button",
+ "description": "Wood percussion. Two damped resonances fizz briefly into a hollow tap. It sits lower and lasts longer than the hat.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 7.0,
+   "fine": 9.0,
+   "volume": 0.39,
+   "pan": 8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 4.0,
+   "fine": -32.0,
+   "volume": 0.0,
+   "pan": 6.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.0,
+   "decay": 0.093,
+   "sustain": 0.0,
+   "release": 0.021
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.027,
+   "sustain": 0.0,
+   "release": 0.009
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 47.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 27.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 630.0,
+    "kParamGain1": -1.1,
+    "kParamFreq2": 2600.0,
+    "kParamGain2": 0.8
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.47,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

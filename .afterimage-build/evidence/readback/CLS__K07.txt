@@ -1,0 +1,30 @@
+Preset: Small-Room Grand
+Description: Factory piano for chord support. A factory baby grand with a short synth release and a lightly softened upper note response. This is the clean piano option before full-production layers.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.58  pan=+0  multisample=piano_grand  env(A/D/R)=0.00/0.00/0.00s  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.64  resonance=8%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=2.8ms  decay=0.94s  sustain=0.63  release=0.23s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Room": 23%
+
+FX chain:
+  - FXEQ (wet=100%)
+  - FXComp (wet=42%)
+  - FXReverb (wet=8%)
+
+Mod matrix (recognized routes only):
+  - velocity -> filter0.cutoff: +12%
+  - macro0 -> fx2.wet: +14%
+
+Global: master_volume=0.44  mono=off  poly=12

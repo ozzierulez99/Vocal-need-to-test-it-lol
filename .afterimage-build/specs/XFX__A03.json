@@ -1,0 +1,142 @@
+{
+ "name": "Filter Pressure",
+ "description": "Effect first. FX Filter at 100% wet, Resonance 78 and Drive 66. The stock insert\u2019s initialized type supplies the contour.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.4,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "bend",
+   "warp_amount": 0.29
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 8.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.27,
+   "sustain": 0.07,
+   "release": 0.087
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.081,
+   "sustain": 0.0,
+   "release": 0.021
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Pressure",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXFilter",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq": 0.38,
+    "kParamReso": 78.0,
+    "kParamDrive": 66.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 430.0,
+    "kParamGain1": -2.4,
+    "kParamFreq2": 3380.0,
+    "kParamGain2": -2.8
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 67.0,
+   "params": {
+    "kParamThresh": 0.43,
+    "kParamRatio": 3.3,
+    "kParamAttack": 3.5,
+    "kParamRelease": 89.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.37,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

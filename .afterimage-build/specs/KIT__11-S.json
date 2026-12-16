@@ -1,0 +1,179 @@
+{
+ "name": "Snare - Fault Line Split Snare",
+ "description": "Breakbeat snare and ghosts. A synthetic head with two fast shell modes and a narrow noisy wire. Velocity brings in the wire at stronger backbeats.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 3.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 5.0,
+   "fine": -13.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 3.0,
+   "fine": 21.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.31,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.63,
+   "resonance": 17.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0012,
+   "hold": 0.0,
+   "decay": 0.108,
+   "sustain": 0.0,
+   "release": 0.022
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.065,
+   "sustain": 0.0,
+   "release": 0.014
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.035,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.016,
+   "sustain": 0.0,
+   "release": 0.006
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 52.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 36.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 68.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 3.2,
+    "kParamAttack": 8.0,
+    "kParamRelease": 59.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 610.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 3460.0,
+    "kParamGain2": 1.4
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env3",
+   "destination": "oscillator2.volume",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.51,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

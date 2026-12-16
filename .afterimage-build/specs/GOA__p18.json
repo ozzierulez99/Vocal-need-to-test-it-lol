@@ -1,0 +1,116 @@
+{
+ "name": "Window Bead",
+ "description": "A clear central pitch carries a thin, higher ring.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.59,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.034,
+   "warp_mode": "fold",
+   "warp_amount": 0.33,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.68,
+   "resonance": 14.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0035,
+   "hold": 0.018,
+   "decay": 0.34,
+   "sustain": 0.08,
+   "release": 0.108
+  },
+  {
+   "attack": 0.01,
+   "hold": 0.025,
+   "decay": 0.128,
+   "sustain": 0.0,
+   "release": 0.039
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Rim",
+   "value": 57.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 38,
+    "kParamDelay": 25,
+    "kParamWidth": 68
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 9.0,
+  "master_volume": 0.41,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "name": "Crash - UV Steps Chrome Lift",
+ "description": "Section-entry crash. Broad noise and two upper metallic pitches provide a wide burst after a short warm-up.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 1.0,
+   "fine": 26.0,
+   "volume": 0.0,
+   "pan": -15.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.38
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 3.0,
+   "semitone": 9.0,
+   "fine": -19.0,
+   "volume": 0.0,
+   "pan": 15.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.29
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.42,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.65,
+   "resonance": 9.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.013,
+   "hold": 0.0,
+   "decay": 0.69,
+   "sustain": 0.0,
+   "release": 0.125
+  },
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.245,
+   "sustain": 0.0,
+   "release": 0.04
+  },
+  {
+   "attack": 0.005,
+   "hold": 0.0,
+   "decay": 0.345,
+   "sustain": 0.0,
+   "release": 0.06
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 37.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 23.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 3890.0,
+    "kParamGain1": -2.5,
+    "kParamFreq2": 9700.0,
+    "kParamGain2": 0.7
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 42.0,
+    "kParamDelay": 24.0,
+    "kParamWidth": 91.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.volume",
+   "amount": 36.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 29.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 7.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.42,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

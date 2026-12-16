@@ -1,0 +1,185 @@
+{
+ "name": "Loose Teeth",
+ "description": "Accelerating glitch fill \u00b7 Accent. Four uneven pulses of hard digital color gather at the end of a short held note. It leaves a cold interruption between otherwise smooth sections.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 91.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "quantize",
+   "warp_amount": 0.19,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.56,
+   "resonance": 16.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.8,
+   "sustain": 0.78,
+   "release": 0.025
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 1.32,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.04,
+     "y": 0.53,
+     "tension": 0.5
+    },
+    {
+     "x": 0.13,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.3,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.73,
+     "tension": 0.5
+    },
+    {
+     "x": 0.41,
+     "y": 0.11,
+     "tension": 0.5
+    },
+    {
+     "x": 0.55,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.58,
+     "y": 0.84,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 0.74,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.77,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.83,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 0.91,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 42.0
+  },
+  {
+   "name": "Grain",
+   "value": 31.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": 49.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator0.warp_amount",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.4,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "name": "Seafloor Brass",
+ "description": "A solid bass with an upper-mid vowel from a resonant Moog-style low-pass.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 166.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.63,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_24",
+   "cutoff": 0.34,
+   "resonance": 39.0,
+   "drive": 9.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.31,
+   "sustain": 0.86,
+   "release": 0.086
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Brass",
+   "value": 25.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 26.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.resonance",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.45,
+  "portamento_time": 0.0
+ }
+}

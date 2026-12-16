@@ -1,0 +1,146 @@
+{
+ "name": "Breath Line",
+ "description": "Soft flute double. A close flute form with a short pink-noise breath and a faint sine center. Notes start softly, and the breath responds through its own damping envelope.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 142.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.13,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 6.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.58,
+   "resonance": 13.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.026,
+   "hold": 0.0,
+   "decay": 0.47,
+   "sustain": 0.73,
+   "release": 0.156
+  },
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.089,
+   "sustain": 0.0,
+   "release": 0.026
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Breath",
+   "value": 46.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 16.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 300.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 4400.0,
+    "kParamGain2": -1.25
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 21.0,
+    "kParamDelay": 17.0,
+    "kParamWidth": 70.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator0.fine",
+   "amount": 5.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

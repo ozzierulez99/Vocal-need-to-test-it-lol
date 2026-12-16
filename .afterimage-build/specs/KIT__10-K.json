@@ -1,0 +1,118 @@
+{
+ "name": "Kick - No Return Knock",
+ "description": "Upper-punch kick. Pitch bends rapidly into a compact higher bass-drum body with a small transient for sparse placement.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.76,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 8.0,
+   "fine": 3.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0013,
+   "hold": 0.0,
+   "decay": 0.068,
+   "sustain": 0.0,
+   "release": 0.013
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.022,
+   "sustain": 0.0,
+   "release": 0.007
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.011,
+   "sustain": 0.0,
+   "release": 0.007
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 57.0,
+   "params": {
+    "kParamMode": "kHardClip",
+    "kParamDrive": 44.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 231.0,
+    "kParamGain1": -2.3,
+    "kParamFreq2": 3020.0,
+    "kParamGain2": -1.2
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

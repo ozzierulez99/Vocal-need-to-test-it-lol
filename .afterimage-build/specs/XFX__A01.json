@@ -1,0 +1,146 @@
+{
+ "name": "After the Squeeze",
+ "description": "Effect first. Compressor at 25:1, 0.8 ms attack, 178 ms release and 100% wet. A short bright burst pushes the gain down so the tail can rise as the compressor recovers.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 5.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.21
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.62,
+   "resonance": 16.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0018,
+   "hold": 0.0,
+   "decay": 0.42,
+   "sustain": 0.37,
+   "release": 0.11
+  },
+  {
+   "attack": 0.0007,
+   "hold": 0.0,
+   "decay": 0.087,
+   "sustain": 0.0,
+   "release": 0.023
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Transient",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamThresh": 0.27,
+    "kParamRatio": 25.0,
+    "kParamAttack": 0.8,
+    "kParamRelease": 178.0,
+    "kParamMakeup": 1.35
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 335.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 4090.0,
+    "kParamGain2": -1.7
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 44.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -28.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.39,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "name": "Perc - Blue Sodium Light Glass",
+ "description": "Reverberant glass percussion. A tuned main ring and two unequal short partials. Stereo harmonic motion stays late behind the dry strike.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.36,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 27.0,
+   "volume": 0.0,
+   "pan": -11.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 7.0,
+   "fine": -31.0,
+   "volume": 0.0,
+   "pan": 12.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.37,
+   "sustain": 0.0,
+   "release": 0.107
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.108,
+   "sustain": 0.0,
+   "release": 0.032
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.047,
+   "sustain": 0.0,
+   "release": 0.016
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Glow",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamRate": 0.36,
+    "kParamDepth": 3.3,
+    "kParamDelay": 6.7,
+    "kParamFeedback": 6.0,
+    "kParamFilt": 6700.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 2120.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 6300.0,
+    "kParamGain2": 1.1
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 38.0,
+    "kParamDelay": 25.0,
+    "kParamWidth": 87.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator2.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

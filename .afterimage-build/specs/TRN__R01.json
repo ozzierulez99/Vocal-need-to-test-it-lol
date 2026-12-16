@@ -1,0 +1,137 @@
+{
+ "name": "Dim Halo",
+ "description": "Tuned swell \u00b7 Underlay. A soft high flute color fades in behind a steady root. The upper octave shimmers at the edge of a sung line.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 142.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.3,
+   "pan": 10.0,
+   "unison": 2.0,
+   "detune": 0.024,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.32,
+   "resonance": 4.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.62,
+   "hold": 0.0,
+   "decay": 0.66,
+   "sustain": 0.76,
+   "release": 0.17
+  },
+  {
+   "attack": 0.8,
+   "hold": 0.0,
+   "decay": 0.4,
+   "sustain": 0.75,
+   "release": 0.11
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Length",
+   "value": 10.0
+  },
+  {
+   "name": "Wash",
+   "value": 15.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamRate": 0.34,
+    "kParamDepth": 6.0,
+    "kParamDelay": 8.0,
+    "kParamFeedback": 4.0,
+    "kParamFilt": 7400.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 46.0,
+    "kParamDelay": 38.0,
+    "kParamWidth": 78.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "env0.attack",
+   "amount": 2.5,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.26,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

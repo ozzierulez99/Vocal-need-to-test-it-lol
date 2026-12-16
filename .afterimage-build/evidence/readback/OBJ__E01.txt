@@ -1,0 +1,37 @@
+Preset: Copper Wobble
+Description: Spinning coin decay. Separated metallic ticks crowd together and finally become a short rattle. Two ringing bands slip upward as the coin settles, with a last dry contact.
+Author: serum-mcp
+
+Osc A: ON   octave=+1  volume=0.00  pan=-9  wavetable=analog_basic  table_pos=0.0  warp=bend(0.20)
+Osc B: ON   octave=+2  volume=0.00  pan=+10  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: ON   octave=+0  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.01  pan=+1  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.63  resonance=23%  drive=7%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=0.9ms  decay=0.87s  sustain=0.24  release=0.09s
+Env 2: attack=1.0ms  decay=0.46s  sustain=0.00  release=0.05s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=2  mode=Envelope
+LFO 2: rate=2  mode=Envelope
+
+Macro 1 "Rebound": 38%
+
+FX chain:
+  - FXDistortion (wet=44%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=10%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator0.pitch: -28%
+  - env1 -> oscillator1.pitch: -18%
+  - lfo0 -> oscillator0.volume: +57%
+  - lfo0 -> oscillator1.volume: +45%
+  - lfo0 -> oscillator3.volume: +33%
+  - lfo1 -> oscillator2.volume: +43%
+
+Global: master_volume=0.44  mono=off  poly=5

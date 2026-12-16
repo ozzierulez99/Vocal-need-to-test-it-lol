@@ -1,0 +1,195 @@
+{
+ "name": "Hollow Sun",
+ "description": "A deep center and slowly drifting high light with relatively little harmonic energy in between.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "custom_harmonics": [
+    [
+     1,
+     0.067,
+     0.027,
+     0.01,
+     0,
+     0,
+     0,
+     0.036,
+     0.16,
+     0.255,
+     0.115,
+     0.033,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0.059,
+     0.025,
+     0.008,
+     0,
+     0,
+     0,
+     0,
+     0.039,
+     0.145,
+     0.247,
+     0.127,
+     0.045,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0.05,
+     0.022,
+     0.007,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.028,
+     0.092,
+     0.221,
+     0.171,
+     0.063,
+     0.024,
+     0
+    ],
+    [
+     1,
+     0.055,
+     0.021,
+     0.007,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.031,
+     0.098,
+     0.193,
+     0.205,
+     0.098,
+     0.025
+    ]
+   ],
+   "table_position": 110.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.52,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.76,
+   "resonance": 10.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.29,
+   "hold": 0.0,
+   "decay": 1.28,
+   "sustain": 0.84,
+   "release": 0.83
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "rate": 0.17,
+   "beat_sync": false,
+   "mono": true,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.09,
+     "tension": 0.5
+    },
+    {
+     "x": 0.26,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.54,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.79,
+     "y": 0.62,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.09,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Orbit",
+   "value": 75.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamRate": 0.18,
+    "kParamDepth": 3.0,
+    "kParamDelay": 8.0,
+    "kParamFeedback": 0.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.table_position",
+   "amount": 40.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.36,
+  "portamento_time": 0.0
+ }
+}

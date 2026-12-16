@@ -1,0 +1,148 @@
+{
+ "name": "Kick - Fault Line Fast Beater",
+ "description": "Short break kick. A fast kick body and midrange beater with a deliberately short tail for doubles.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.73,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": 11.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.53,
+   "resonance": 16.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0016,
+   "hold": 0.0,
+   "decay": 0.076,
+   "sustain": 0.0,
+   "release": 0.013
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.022,
+   "sustain": 0.0,
+   "release": 0.008
+  },
+  {
+   "attack": 0.0006,
+   "hold": 0.0,
+   "decay": 0.015,
+   "sustain": 0.0,
+   "release": 0.006
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 59.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 36.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 56.0,
+   "params": {
+    "kParamThresh": 0.44,
+    "kParamRatio": 2.7,
+    "kParamAttack": 8.0,
+    "kParamRelease": 50.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 295.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 2750.0,
+    "kParamGain2": 0.9
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

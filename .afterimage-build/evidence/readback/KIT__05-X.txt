@@ -1,0 +1,29 @@
+Preset: Crash - UV Steps Chrome Lift
+Description: Section-entry crash. Broad noise and two upper metallic pitches provide a wide burst after a short warm-up.
+Author: serum-mcp
+
+Osc A: ON   octave=+3  volume=0.00  pan=-15  wavetable=analog_basic  table_pos=0.0  warp=fold(0.38)
+Osc B: ON   octave=+3  volume=0.00  pan=+15  wavetable=analog_basic  table_pos=0.0  warp=fold(0.29)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.42  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.65  resonance=9%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=13.0ms  decay=0.69s  sustain=0.00  release=0.12s
+Env 2: attack=4.0ms  decay=0.24s  sustain=0.00  release=0.04s
+Env 3: attack=5.0ms  decay=0.34s  sustain=0.00  release=0.06s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXDistortion (wet=37%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=15%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator0.volume: +36%
+  - env2 -> oscillator1.volume: +29%
+  - env1 -> filter0.cutoff: +7%
+
+Global: master_volume=0.42  mono=off  poly=4

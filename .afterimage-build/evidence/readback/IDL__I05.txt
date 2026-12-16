@@ -1,0 +1,30 @@
+Preset: Community Bulletin
+Description: Keys / Brass. A mellow synth-brass swell for short, jazzy chord pushes. A filter attack lets the chord speak after its onset, then settles into a small speaker.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.52  pan=+0  wavetable=analog_mini  table_pos=104.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.20  pan=+0  wavetable=analog_warm  table_pos=91.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_24  cutoff=0.38  resonance=14%  drive=8%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=27.0ms  decay=0.36s  sustain=0.58  release=0.17s
+Env 2: attack=85.0ms  decay=0.26s  sustain=0.28  release=0.10s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Brass": 22%
+
+FX chain:
+  - FXDistortion (wet=13%)
+  - FXEQ (wet=100%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +30%
+  - velocity -> filter0.cutoff: +12%
+  - macro0 -> fx0.wet: +25%
+
+Global: master_volume=0.33  mono=off  poly=8

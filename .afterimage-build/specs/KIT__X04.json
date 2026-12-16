@@ -1,0 +1,232 @@
+{
+ "name": "Signal Debris",
+ "description": "Fractured static accent. A narrow-band pink-noise burst opens in steps while a quiet digital pitch starts low and flicks upward.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 5.0,
+   "fine": 12.0,
+   "volume": 0.0,
+   "pan": -8.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "quantize",
+   "warp_amount": 0.4
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.15,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.53,
+   "resonance": 28.0,
+   "drive": 10.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.325,
+   "sustain": 0.0,
+   "release": 0.053
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.0,
+   "decay": 0.095,
+   "sustain": 0.0,
+   "release": 0.026
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.151,
+   "sustain": 0.0,
+   "release": 0.041
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.57,
+     "tension": 0.5
+    },
+    {
+     "x": 0.062,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.17,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.19,
+     "y": 0.7,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 0.33,
+     "tension": 0.5
+    },
+    {
+     "x": 0.32,
+     "y": 0.33,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 0.94,
+     "tension": 0.5
+    },
+    {
+     "x": 0.41,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.55,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.58,
+     "y": 0.62,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.25,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Fragments",
+   "value": 80.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 57.0,
+   "params": {
+    "kParamMode": "kAsym",
+    "kParamDrive": 52.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 3300.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 8800.0,
+    "kParamGain2": -1.7
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 14.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 32.0,
+    "kParamDelay": 23.0,
+    "kParamWidth": 87.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": -30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator0.volume",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 47.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "random1",
+   "destination": "oscillator3.pan",
+   "amount": 10.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.46,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

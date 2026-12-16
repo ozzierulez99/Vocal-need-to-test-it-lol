@@ -1,0 +1,27 @@
+Preset: Side Door Organ
+Description: Effect first. Dimension Size 100 and Dimension Wet 97. Hyper runs with one voice and shallow detune.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.43  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.29  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.21  pan=+0  sub_shape=square
+
+Filter 1: ON   type=lowpass_12  cutoff=0.59  resonance=14%  drive=4%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=5.0ms  decay=0.26s  sustain=0.17  release=0.08s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXHyperD (wet=64%)
+  - FXEQ (wet=100%)
+  - FXDistortion (wet=43%)
+
+Mod matrix (recognized routes only):
+  - velocity -> filter0.cutoff: +15%
+
+Global: master_volume=0.41  mono=off  poly=8

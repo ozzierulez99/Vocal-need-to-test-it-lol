@@ -1,0 +1,246 @@
+{
+ "name": "Whiteout",
+ "description": "Accelerating uplifter \u00b7 Accent. A rising pitched current with increasingly close accents. The sustained center carries the key as the faster pulses gather across the sides.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 76.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 3.0,
+   "detune": 0.057,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.044,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.44,
+   "resonance": 14.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.21,
+   "hold": 0.0,
+   "decay": 0.53,
+   "sustain": 0.83,
+   "release": 0.064
+  },
+  {
+   "attack": 1.52,
+   "hold": 0.0,
+   "decay": 0.24,
+   "sustain": 0.8,
+   "release": 0.06
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.5,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "rise": 0.0,
+   "delay": 0.0,
+   "smooth": 0.0,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.12,
+     "y": 0.16,
+     "tension": 0.5
+    },
+    {
+     "x": 0.24,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.35,
+     "y": 0.37,
+     "tension": 0.5
+    },
+    {
+     "x": 0.46,
+     "y": 0.03,
+     "tension": 0.5
+    },
+    {
+     "x": 0.54,
+     "y": 0.53,
+     "tension": 0.5
+    },
+    {
+     "x": 0.626,
+     "y": 0.05,
+     "tension": 0.5
+    },
+    {
+     "x": 0.69,
+     "y": 0.67,
+     "tension": 0.5
+    },
+    {
+     "x": 0.747,
+     "y": 0.06,
+     "tension": 0.5
+    },
+    {
+     "x": 0.793,
+     "y": 0.78,
+     "tension": 0.5
+    },
+    {
+     "x": 0.837,
+     "y": 0.1,
+     "tension": 0.5
+    },
+    {
+     "x": 0.876,
+     "y": 0.92,
+     "tension": 0.5
+    },
+    {
+     "x": 0.911,
+     "y": 0.17,
+     "tension": 0.5
+    },
+    {
+     "x": 0.941,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.964,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 0.985,
+     "y": 0.74,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Arc",
+   "value": 63.0
+  },
+  {
+   "name": "Wash",
+   "value": 19.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 20.0,
+   "params": {
+    "kParamRate": 0.63,
+    "kParamDepth": 8.0,
+    "kParamDelay": 8.0,
+    "kParamFeedback": 6.0,
+    "kParamFilt": 9400.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 49.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 83.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 58.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 27.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.34,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

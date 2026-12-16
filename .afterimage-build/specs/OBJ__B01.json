@@ -1,0 +1,296 @@
+{
+ "name": "Hive at the Mic",
+ "description": "Swarm fly-by transition. A centered hum leads two slightly spread, wavering wings and quieter rushing air. Slow pan and color motion suggest a grouped pass with several insects inside it.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": -27.0,
+   "volume": 0.24,
+   "pan": -19.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "fold",
+   "warp_amount": 0.29
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 31.0,
+   "volume": 0.26,
+   "pan": 20.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.43
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.07,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "sub_shape": "pulse",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.31,
+   "pan": 0.0,
+   "filter_routing": "master"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.44,
+   "resonance": 23.0,
+   "drive": 7.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.22,
+   "hold": 0.0,
+   "decay": 0.98,
+   "sustain": 0.65,
+   "release": 0.24
+  },
+  {
+   "attack": 0.46,
+   "hold": 0.0,
+   "decay": 0.81,
+   "sustain": 0.37,
+   "release": 0.19
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.49,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.125,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.375,
+     "y": 0.854,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.625,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.875,
+     "y": 0.146,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "rate": 2.0,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.25,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.75,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Swarm",
+   "value": 44.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 51.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 32.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 320.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 3300.0,
+    "kParamGain2": -2.6
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 17.0,
+   "params": {
+    "kParamRate": 0.48,
+    "kParamDepth": 2.9,
+    "kParamDelay": 7.0,
+    "kParamFeedback": 5.0,
+    "kParamFilt": 4100.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 24.0,
+    "kParamDelay": 14.0,
+    "kParamWidth": 69.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.pan",
+   "amount": 19.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.pan",
+   "amount": -16.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 14.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator0.fine",
+   "amount": 28.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator1.fine",
+   "amount": -25.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.41,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

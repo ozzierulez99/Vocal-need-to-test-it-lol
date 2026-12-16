@@ -1,0 +1,32 @@
+Preset: Aquarium Screensaver
+Description: Pad / Air Bed. An upper wash with recorded-air-like movement from filtered noise, a soft flute color and tonal anchor. The sources change balance while the environment feels still.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.41  pan=+0  wavetable=flute  table_pos=148.0  warp=fm(0.00)  unison=2  detune=0.05
+Osc B: ON   octave=+1  volume=0.24  pan=-9  wavetable=harmonic_smooth  table_pos=132.0  warp=fm(0.00)
+Osc C: ON   octave=+0  volume=0.14  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.02  pan=+0  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.30  resonance=6%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1250.0ms  decay=2.00s  sustain=0.83  release=1.73s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free  mono
+
+Macro 1 "Halo": 28%
+
+FX chain:
+  - FXChorus (wet=19%)
+  - FXReverb (wet=18%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator1.volume: +8%, bipolar
+  - lfo0 -> oscillator3.volume: +3%, bipolar
+  - macro0 -> fx1.wet: +27%
+
+Global: master_volume=0.30  mono=off  poly=7

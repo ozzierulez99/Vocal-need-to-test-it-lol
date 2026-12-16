@@ -1,0 +1,268 @@
+{
+ "name": "Splinter Census",
+ "description": "Short grains and Geiger noise make a scattered percussion instrument. Play one note for isolated ticks or clusters of MIDI 53\u201384 for bursts. Two unsynced point LFOs vary the breakup and the noise edge.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "granular_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.31,
+   "pan": 0.0,
+   "granular_density": 7.8,
+   "granular_grain_length": 23.0,
+   "granular_random_pitch": 4.8,
+   "granular_random_pan": 55.0,
+   "granular_random_grain_length": 32.0,
+   "granular_random_offset": 48.0,
+   "granular_loop": true,
+   "filter_balance": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Geiger",
+   "volume": 0.048,
+   "pan": 0.0,
+   "filter_balance": 100.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.6,
+   "resonance": 24.0,
+   "drive": 9.0,
+   "wet": 75.0
+  },
+  {
+   "enabled": true,
+   "type": "highpass_24",
+   "cutoff": 0.49,
+   "resonance": 12.0,
+   "drive": 4.0,
+   "wet": 100.0
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.006,
+   "hold": 0.042,
+   "decay": 0.46,
+   "sustain": 0.42,
+   "release": 0.34
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 10.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.9,
+     "tension": 0.5
+    },
+    {
+     "x": 0.07,
+     "y": 0.9,
+     "tension": 0.5
+    },
+    {
+     "x": 0.12,
+     "y": 0.06,
+     "tension": 0.5
+    },
+    {
+     "x": 0.44,
+     "y": 0.06,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.58,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.94,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.9,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 2.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.59,
+     "tension": 0.5
+    },
+    {
+     "x": 0.18,
+     "y": 0.88,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.27,
+     "tension": 0.5
+    },
+    {
+     "x": 0.72,
+     "y": 0.42,
+     "tension": 0.5
+    },
+    {
+     "x": 0.88,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.59,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Fuse",
+   "value": 39.0
+  },
+  {
+   "name": "Fracture",
+   "value": 28.0
+  },
+  {
+   "name": "Trail",
+   "value": 41.0
+  },
+  {
+   "name": "Grain In",
+   "value": 49.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDelay",
+   "rack": 0,
+   "wet": 19.0,
+   "params": {
+    "kParamTimeL": 0.047,
+    "kParamTimeR": 0.079,
+    "kParamBeatSync": false,
+    "kParamFeedback": 34.0,
+    "kParamFreq": 5400.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 22.0,
+   "params": {
+    "kParamMode": "kRectify",
+    "kParamDrive": 28.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": -23.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": true
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.volume",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "filter1.cutoff",
+   "amount": 22.0,
+   "bipolar": true,
+   "aux_source": "macro1",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator3.volume",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx0.wet",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "env0.release",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro3",
+   "destination": "oscillator0.volume",
+   "amount": 26.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "random2",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": true,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 3.0,
+  "master_volume": 0.41,
+  "portamento_time": 0.0
+ }
+}

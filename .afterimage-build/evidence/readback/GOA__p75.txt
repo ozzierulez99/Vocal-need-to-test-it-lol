@@ -1,0 +1,26 @@
+Preset: Halo on the Edges
+Description: A warm center surrounded by a narrow band of icy, moving grain.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.36  pan=+0  wavetable=analog_warm  table_pos=93.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.16  pan=-39  wavetable=pwm  table_pos=112.0  warp=fm(0.00)
+Osc C: ON   octave=+0  volume=0.15  pan=+39  wavetable=harmonic_smooth  table_pos=100.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.07  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.52  resonance=19%  drive=0%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=170.0ms  decay=0.71s  sustain=0.77  release=0.48s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXSplitMS (wet=100%)
+  - FXPhaser (wet=31%)
+  - FXDistortion (wet=13%)
+
+Mod matrix: (no recognized routes)
+
+Global: master_volume=0.39  mono=off  poly=8

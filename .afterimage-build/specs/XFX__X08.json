@@ -1,0 +1,154 @@
+{
+ "name": "Three Floors",
+ "description": "Effect first. Split at 260 Hz and 2500 Hz. The mids use Sine Fold at 100% wet and Drive 78. The highs use Hall at 100% wet.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 4.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "sub_shape": "saw",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.38,
+   "pan": 0.0,
+   "filter_routing": "master"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.58,
+   "resonance": 8.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.34,
+   "sustain": 0.29,
+   "release": 0.126
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.123,
+   "sustain": 0.0,
+   "release": 0.033
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXSplit3",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq": 260.0,
+    "kParamFreq2": 2500.0,
+    "kParamModuleCount1": 1.0,
+    "kParamModuleCount2": 1.0,
+    "kParamModuleCount3": 1.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 58.0,
+   "params": {
+    "kParamThresh": 0.48,
+    "kParamRatio": 2.1,
+    "kParamAttack": 12.0,
+    "kParamRelease": 84.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kSinFold",
+    "kParamDrive": 78.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 55.0,
+    "kParamDelay": 31.0,
+    "kParamWidth": 93.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 310.0,
+    "kParamGain1": -2.5,
+    "kParamFreq2": 4120.0,
+    "kParamGain2": -2.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": 31.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator4.volume",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.34,
+  "mono": false,
+  "poly_count": 6.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "name": "Offbeat Current",
+ "description": "Club offbeat bass. A saw plus sine body with a softened front. The bass takes a short time to fill its filter range and leaves gaps for four-on-the-floor kicks.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.38,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "saw",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.49,
+   "resonance": 17.0,
+   "drive": 5.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.025,
+   "hold": 0.0,
+   "decay": 0.33,
+   "sustain": 0.42,
+   "release": 0.048
+  },
+  {
+   "attack": 0.046,
+   "hold": 0.0,
+   "decay": 0.33,
+   "sustain": 0.19,
+   "release": 0.069
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Current",
+   "value": 30.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 52.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 26.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 276.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 2030.0,
+    "kParamGain2": -1.1
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 54.0,
+   "params": {
+    "kParamThresh": 0.48,
+    "kParamRatio": 2.5,
+    "kParamAttack": 13.0,
+    "kParamRelease": 69.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 21.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 9.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.drive",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.49,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

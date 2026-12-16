@@ -1,0 +1,119 @@
+{
+ "name": "Kick - Red Corridor Skin Kick",
+ "description": "Optional kick for paired hook. Very short pitched body and a band-limited front. Acts as the stronger replacement transient when the 808\u2019s Impact is lowered.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.71,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.6,
+   "resonance": 14.0,
+   "drive": 7.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0012,
+   "hold": 0.0,
+   "decay": 0.07,
+   "sustain": 0.0,
+   "release": 0.013
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.023,
+   "sustain": 0.0,
+   "release": 0.007
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.01,
+   "sustain": 0.0,
+   "release": 0.007
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 61.0,
+   "params": {
+    "kParamMode": "kHardClip",
+    "kParamDrive": 48.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 205.0,
+    "kParamGain1": -2.7,
+    "kParamFreq2": 3600.0,
+    "kParamGain2": -1.8
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator3.volume",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.48,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

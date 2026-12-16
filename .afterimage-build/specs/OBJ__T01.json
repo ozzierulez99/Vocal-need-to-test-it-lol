@@ -1,0 +1,289 @@
+{
+ "name": "First Flash",
+ "description": "Flash and rolling thunder transition. A short crack leads a partly pitched low impact. Several uneven rolls travel through a darkening noise tail while the first boom clears.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.18,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 7.0,
+   "fine": -24.0,
+   "volume": 0.0,
+   "pan": 3.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.28,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.34,
+   "resonance": 14.0,
+   "drive": 8.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0012,
+   "hold": 0.0,
+   "decay": 2.85,
+   "sustain": 0.11,
+   "release": 0.43
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.15,
+   "sustain": 0.0,
+   "release": 0.031
+  },
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.28,
+   "sustain": 0.0,
+   "release": 0.095
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.36,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.34,
+     "tension": 0.5
+    },
+    {
+     "x": 0.039,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.085,
+     "y": 0.39,
+     "tension": 0.5
+    },
+    {
+     "x": 0.128,
+     "y": 0.17,
+     "tension": 0.5
+    },
+    {
+     "x": 0.168,
+     "y": 0.69,
+     "tension": 0.5
+    },
+    {
+     "x": 0.231,
+     "y": 0.28,
+     "tension": 0.5
+    },
+    {
+     "x": 0.291,
+     "y": 0.44,
+     "tension": 0.5
+    },
+    {
+     "x": 0.358,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.437,
+     "y": 0.54,
+     "tension": 0.5
+    },
+    {
+     "x": 0.522,
+     "y": 0.24,
+     "tension": 0.5
+    },
+    {
+     "x": 0.568,
+     "y": 0.31,
+     "tension": 0.5
+    },
+    {
+     "x": 0.648,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 0.751,
+     "y": 0.21,
+     "tension": 0.5
+    },
+    {
+     "x": 0.85,
+     "y": 0.07,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Distance",
+   "value": 27.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 56.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 40.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 310.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 3100.0,
+    "kParamGain2": -2.5
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 55.0,
+   "params": {
+    "kParamThresh": 0.43,
+    "kParamRatio": 3.1,
+    "kParamAttack": 11.0,
+    "kParamRelease": 125.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 42.0,
+    "kParamDelay": 31.0,
+    "kParamWidth": 86.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 46.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator4.volume",
+   "amount": 43.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 34.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "filter0.cutoff",
+   "amount": -17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx3.wet",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.42,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

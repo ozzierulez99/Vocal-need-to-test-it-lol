@@ -1,0 +1,32 @@
+Preset: Red Snow
+Description: Only the harder notes in a chord develop a bright tremor.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.00  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fold(0.13)  unison=2  detune=0.07
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.65  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.58  resonance=15%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=260.0ms  decay=1.65s  sustain=0.80  release=0.67s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=5  mode=Free
+
+Macro 1 "Shiver": 78%
+
+FX chain:
+  - FXReverb (wet=14%)
+
+Mod matrix (recognized routes only):
+  - velocity -> oscillator0.volume: +43%
+  - velocity -> oscillator4.volume: -37%
+  - velocity -> oscillator0.warp_amount: +13%
+  - lfo0 -> oscillator0.warp_amount: +31%
+
+Global: master_volume=0.36  mono=off  poly=9

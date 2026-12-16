@@ -1,0 +1,201 @@
+{
+ "name": "Passing Headlights",
+ "description": "Two regions of brightness sweep past at different speeds.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.33,
+   "pan": -15.0,
+   "unison": 2.0,
+   "detune": 0.068,
+   "warp_mode": "fold",
+   "warp_amount": 0.1,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 107.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": 15.0,
+   "unison": 2.0,
+   "detune": 0.054,
+   "warp_mode": "filter_lpf",
+   "warp_amount": 0.41,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.22,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.66,
+   "resonance": 10.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.66,
+   "hold": 0.1,
+   "decay": 2.15,
+   "sustain": 0.78,
+   "release": 0.94
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "rate": 0.23,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.08,
+     "tension": 0.5
+    },
+    {
+     "x": 0.2,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.38,
+     "y": 1.0,
+     "tension": 0.6
+    },
+    {
+     "x": 0.54,
+     "y": 0.62,
+     "tension": 0.5
+    },
+    {
+     "x": 0.8,
+     "y": 0.11,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.08,
+     "tension": 0.5
+    }
+   ]
+  },
+  {
+   "mode": "Free",
+   "rate": 0.37,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.15,
+     "y": 0.22,
+     "tension": 0.5
+    },
+    {
+     "x": 0.43,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.65,
+     "y": 0.74,
+     "tension": 0.47
+    },
+    {
+     "x": 0.76,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.93,
+     "y": 0.72,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Sweep",
+   "value": 76.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 16.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 48,
+    "kParamDelay": 23,
+    "kParamWidth": 86
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.warp_amount",
+   "amount": 36.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo1",
+   "destination": "oscillator1.warp_amount",
+   "amount": 31.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.34,
+  "portamento_time": 0.0
+ }
+}

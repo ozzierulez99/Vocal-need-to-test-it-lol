@@ -1,0 +1,107 @@
+{
+ "name": "Afterimage Choir",
+ "description": "A high fifth slowly appears above the held notes and hangs in the reverb.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.56,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 72.0,
+   "octave": 1.0,
+   "semitone": 7.0,
+   "fine": 3.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 5.0,
+   "detune": 0.092,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.64,
+   "resonance": 12.0,
+   "drive": 2.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.48,
+   "hold": 0.0,
+   "decay": 1.85,
+   "sustain": 0.74,
+   "release": 1.2
+  },
+  {
+   "attack": 2.7,
+   "hold": 0.18,
+   "decay": 1.25,
+   "sustain": 0.88,
+   "release": 1.5
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Choir",
+   "value": 68.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 32.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 76,
+    "kParamDelay": 38,
+    "kParamWidth": 93
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 57.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.35,
+  "portamento_time": 0.0
+ }
+}

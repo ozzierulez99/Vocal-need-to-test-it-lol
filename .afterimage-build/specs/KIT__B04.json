@@ -1,0 +1,139 @@
+{
+ "name": "Redline Floor",
+ "description": "Hard clipped rage 808. Dense bass with a longer harmonic edge fed by a folded octave layer. A stable root carries the weight.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.81,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.22,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "fold",
+   "warp_amount": 0.33
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.83,
+   "sustain": 0.2,
+   "release": 0.084
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.047,
+   "sustain": 0.0,
+   "release": 0.012
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.135,
+   "sustain": 0.0,
+   "release": 0.02
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 67.0,
+   "params": {
+    "kParamMode": "kHardClip",
+    "kParamDrive": 64.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 335.0,
+    "kParamGain1": -2.1,
+    "kParamFreq2": 2950.0,
+    "kParamGain2": -1.8
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 60.0,
+   "params": {
+    "kParamThresh": 0.47,
+    "kParamRatio": 2.7,
+    "kParamAttack": 19.0,
+    "kParamRelease": 90.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 23.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator1.pitch",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.warp_amount",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.41,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

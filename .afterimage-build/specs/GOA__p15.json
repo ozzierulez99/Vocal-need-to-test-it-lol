@@ -1,0 +1,120 @@
+{
+ "name": "Neon Hum",
+ "description": "A narrow, half-human hum with a steady pitch inside the moving vowel.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 130.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.4,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "dying_sine",
+   "table_position": 78.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.13,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "formant",
+   "cutoff": 0.44,
+   "resonance": 31.0,
+   "drive": 0.0,
+   "wet": 61.0,
+   "var": 24.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.024,
+   "hold": 0.0,
+   "decay": 0.42,
+   "sustain": 0.74,
+   "release": 0.18
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "rate": 0.23,
+   "beat_sync": false,
+   "mono": true,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.24,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.5,
+     "y": 0.54,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Vowel",
+   "value": 52.0
+  }
+ ],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 13.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

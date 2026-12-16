@@ -1,0 +1,206 @@
+{
+ "name": "Null Elevator",
+ "description": "A bowed-sounding low texture built from reversed grains with a dark noise undercurrent. Hold one note or a wide dyad around MIDI 43\u201364. The audio rises into a rough edge, then falls back into the noise.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "granular_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": -1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.22,
+   "pan": 0.0,
+   "granular_density": 11.0,
+   "granular_grain_length": 61.0,
+   "granular_random_pitch": 1.6,
+   "granular_random_pan": 21.0,
+   "granular_random_grain_length": 24.0,
+   "granular_random_offset": 29.0,
+   "granular_loop": true,
+   "granular_reverse": true,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.057,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "moog_lowpass_24",
+   "cutoff": 0.49,
+   "resonance": 17.0,
+   "drive": 10.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.24,
+   "hold": 0.11,
+   "decay": 0.97,
+   "sustain": 0.68,
+   "release": 0.94
+  },
+  {
+   "attack": 0.5,
+   "hold": 0.09,
+   "decay": 1.11,
+   "sustain": 0.19,
+   "release": 0.5
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Free",
+   "beat_sync": false,
+   "rate": 0.41,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.28,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.44,
+     "y": 0.83,
+     "tension": 0.67
+    },
+    {
+     "x": 0.64,
+     "y": 0.91,
+     "tension": 0.5
+    },
+    {
+     "x": 0.84,
+     "y": 0.37,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.28,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Winch",
+   "value": 66.0
+  },
+  {
+   "name": "Grain",
+   "value": 56.0
+  },
+  {
+   "name": "Scrape",
+   "value": 41.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 74.0,
+   "params": {
+    "kParamThresh": 0.48,
+    "kParamRatio": 2.8,
+    "kParamAttack": 7.0,
+    "kParamRelease": 125.0,
+    "kParamMakeup": 1.0
+   }
+  },
+  {
+   "type": "FXFlanger",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamRate": 0.21,
+    "kParamDepth": 52.0,
+    "kParamFeedback": 21.0,
+    "kParamWidth": 86.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "oscillator3.volume",
+   "amount": -5.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 17.0,
+   "bipolar": true,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "oscillator3.volume",
+   "amount": -4.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "filter0.drive",
+   "amount": 19.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx1.wet",
+   "amount": 20.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 3.0,
+  "master_volume": 0.42,
+  "portamento_time": 0.0
+ }
+}

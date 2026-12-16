@@ -1,0 +1,31 @@
+Preset: Borrowed Reel
+Description: A sustained chord breaks into a repeating burst, double cut and gap over a continuous undertone.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.03  pan=+0  wavetable=analog_warm  table_pos=96.0  warp=fm(0.00)  unison=3  detune=0.07
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.16  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=lowpass_12  cutoff=0.43  resonance=18%  drive=7%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=55.0ms  decay=1.10s  sustain=0.80  release=0.24s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Retrig
+
+Macro 1 "Fill": 12%
+
+FX chain:
+  - FXReverb (wet=12%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.volume: +60%
+  - lfo0 -> filter0.cutoff: +18%
+  - macro0 -> oscillator0.volume: +20%
+
+Global: master_volume=0.38  mono=off  poly=8

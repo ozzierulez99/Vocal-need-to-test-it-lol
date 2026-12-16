@@ -1,0 +1,32 @@
+Preset: Folding Keychain
+Description: Metal object rattle. Filtered white noise and two folded metal tones. Three irregular contacts with widening gaps make one hit suggest loose metal.
+Author: serum-mcp
+
+Osc A: ON   octave=+2  volume=0.00  pan=-11  wavetable=analog_basic  table_pos=0.0  warp=fold(0.35)
+Osc B: ON   octave=+3  volume=0.00  pan=+13  wavetable=analog_basic  table_pos=0.0  warp=fold(0.42)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.07  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=bandpass_12  cutoff=0.69  resonance=23%  drive=7%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1.0ms  decay=0.25s  sustain=0.00  release=0.04s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=5  mode=Envelope
+
+FX chain:
+  - FXFlanger (wet=26%)
+  - FXDistortion (wet=46%)
+  - FXEQ (wet=100%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.volume: +40%
+  - lfo0 -> oscillator1.volume: +32%
+  - lfo0 -> oscillator3.volume: +37%
+  - random1 -> oscillator1.pan: +9%, bipolar
+
+Global: master_volume=0.47  mono=off  poly=4

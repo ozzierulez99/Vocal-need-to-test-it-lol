@@ -1,0 +1,147 @@
+{
+ "name": "808 - Red Corridor Hammer 808",
+ "description": "808 that supplies the kick. A hard pitch strike and a folding octave over a steady root. Impact scales the pitch transient and the separately enveloped upper layer.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.83,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master",
+   "warp_mode": "fold",
+   "warp_amount": 0.3
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.72,
+   "sustain": 0.26,
+   "release": 0.056
+  },
+  {
+   "attack": 0.0005,
+   "hold": 0.0,
+   "decay": 0.042,
+   "sustain": 0.0,
+   "release": 0.01
+  },
+  {
+   "attack": 0.0008,
+   "hold": 0.0,
+   "decay": 0.106,
+   "sustain": 0.0,
+   "release": 0.018
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Impact",
+   "value": 75.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 67.0,
+   "params": {
+    "kParamMode": "kHardClip",
+    "kParamDrive": 65.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 335.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 3100.0,
+    "kParamGain2": -2.0
+   }
+  },
+  {
+   "type": "FXComp",
+   "rack": 0,
+   "wet": 66.0,
+   "params": {
+    "kParamThresh": 0.47,
+    "kParamRatio": 3.1,
+    "kParamAttack": 13.0,
+    "kParamRelease": 81.0,
+    "kParamMakeup": 1.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator0.pitch",
+   "amount": 40.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.volume",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator1.warp_amount",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.43,
+  "mono": true,
+  "poly_count": 1.0,
+  "portamento_time": 0.0
+ }
+}

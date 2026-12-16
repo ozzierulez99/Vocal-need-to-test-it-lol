@@ -1,0 +1,31 @@
+Preset: Amp Trace
+Description: Narrow saw melody double. A held saw with a short bright onset and a little separate analog shadow. The small midrange peak keeps a quiet layer audible in loud instrumentals.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.18  pan=+6  wavetable=analog_warm  table_pos=87.0  warp=fm(0.00)
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.48  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_24  cutoff=0.55  resonance=18%  drive=5%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=9.0ms  decay=0.32s  sustain=0.66  release=0.09s
+Env 2: attack=3.0ms  decay=0.15s  sustain=0.00  release=0.04s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Amp": 25%
+
+FX chain:
+  - FXDistortion (wet=43%)
+  - FXEQ (wet=100%)
+  - FXComp (wet=43%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +12%
+  - velocity -> filter0.cutoff: +9%
+  - macro0 -> filter0.drive: +13%
+
+Global: master_volume=0.43  mono=on  poly=1

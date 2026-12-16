@@ -1,0 +1,39 @@
+Preset: Soft Relay
+Description: A quiet pitched wavetable layer carries the chord while the drop-in audio supplies its surface. Play three- or four-note voicings around MIDI 53–76 and hold into the grain cloud.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.16  pan=-7  wavetable=harmonic_smooth  table_pos=30.0  warp=fm(0.00)  unison=3  detune=0.04
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: ON   octave=+0  volume=0.28  pan=+7  granular=/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav  density=13.0Hz  grain_len=185.0ms  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.63  resonance=10%  drive=2%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=230.0ms  hold=60.0ms  decay=1.30s  sustain=0.78  release=1.42s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free
+
+Macro 1 "Cloud": 52%
+Macro 2 "Bloom": 35%
+Macro 3 "Clear": 27%
+
+FX chain:
+  - FXChorus (wet=19%)
+  - FXReverb (wet=14%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.pan: -10%, bipolar
+  - lfo0 -> oscillator2.pan: +14%, bipolar
+  - macro0 -> oscillator2.volume: +32%, bipolar
+  - macro0 -> oscillator0.volume: -8%, bipolar
+  - macro1 -> env0.attack: +16%
+  - macro1 -> fx1.wet: +20%
+  - macro2 -> filter0.cutoff: +17%
+  - macro2 -> fx0.wet: -9%
+
+Global: master_volume=0.43  mono=off  poly=6

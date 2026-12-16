@@ -1,0 +1,188 @@
+{
+ "name": "Kick Veneer",
+ "description": "A short triangle-sub thump with a replaceable upper attack for low-register finger drumming. MIDI 36\u201348 tunes the body. A transient-light source can still add color over the pitched hit.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sample_playback_source": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/seed/Afterimage Seed - Harmonic 9-18-27.wav",
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.21,
+   "pan": 0.0,
+   "sample_center_pan": false,
+   "sample_loop": "off",
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "volume": 0.08,
+   "pan": 0.0,
+   "filter_routing": "master"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.37,
+   "resonance": 7.0,
+   "drive": 2.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0015,
+   "hold": 0.013,
+   "decay": 0.24,
+   "sustain": 0.0,
+   "release": 0.063
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.008,
+   "decay": 0.108,
+   "sustain": 0.0,
+   "release": 0.04
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Envelope",
+   "beat_sync": false,
+   "rate": 5.0,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 0.065,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.22,
+     "y": 0.66,
+     "tension": 0.5
+    },
+    {
+     "x": 0.56,
+     "y": 0.12,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Overlay",
+   "value": 33.0
+  },
+  {
+   "name": "Weight",
+   "value": 22.0
+  },
+  {
+   "name": "Knock",
+   "value": 20.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 17.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator4.volume",
+   "amount": 24.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator1.volume",
+   "amount": 18.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator1.volume",
+   "amount": 33.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator4.volume",
+   "amount": -8.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "env1.decay",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator1.volume",
+   "amount": 7.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "filter0.cutoff",
+   "amount": -14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro2",
+   "destination": "fx0.wet",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.52,
+  "portamento_time": 0.0
+ }
+}

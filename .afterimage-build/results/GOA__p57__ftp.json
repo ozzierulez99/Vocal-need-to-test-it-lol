@@ -1,0 +1,34 @@
+{
+ "key": "GOA:p57:ftp",
+ "book": "GOA",
+ "source_file": "GOATED-RECIPES.md",
+ "anchor": "page-57",
+ "lines": "3610-3736",
+ "orig_id": "51/80 variant",
+ "orig_name": "Signal Lantern - Free-Time Pulse",
+ "parent": "GOA:p57",
+ "bank": "01 Signature Instruments",
+ "folder": "Rhythm & Echoes",
+ "name": "Signal Lantern - Free-Time Pulse",
+ "role": "RHYTHM & ECHOES",
+ "compat": "Conditional",
+ "transition_use": "",
+ "special_notes": [
+  "Free-time fallback: parent oscillators/Filter 1/FX/Global; arp.enabled=false; A volume=0.008; envelopes, matrix and LFO replaced from the fallback section; macros none"
+ ],
+ "final_name": "Signal Lantern - Free-Time Pulse",
+ "planned_path": "01 Signature Instruments/Rhythm & Echoes/Signal Lantern - Free-Time Pulse.SerumPreset",
+ "status": "Built",
+ "scrap_reason": "",
+ "compile_notes": [
+  "Free-time fallback: parent oscillators/Filter 1/FX/Global; arp.enabled=false; A volume=0.008; envelopes, matrix and LFO replaced from the fallback section; macros none"
+ ],
+ "generator_output": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Rhythm  Echoes/Signal Lantern - Free-Time Pulse.SerumPreset",
+ "staging_path": "/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Presets/User/01 Signature Instruments/Rhythm  Echoes/Signal Lantern - Free-Time Pulse.SerumPreset",
+ "dependencies": [],
+ "generation": "Pass",
+ "readback_diffs": [],
+ "wire_type_issues": [],
+ "describe_ok": true,
+ "readback": "Pass"
+}

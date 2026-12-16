@@ -1,0 +1,40 @@
+Preset: Impossible Stamp
+Description: A sample-derived wavetable with independent slow frame travel and fast folding accents. Play sustained single notes around MIDI 48–72 to expose the two movements, or strike clusters for short, unstable bursts.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.33  pan=+0  wavetable=acid  table_pos=118.0  warp=fold(0.31)  warp2=filter_lpf(0.39)  unison=3  detune=0.05
+Osc B: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_24  cutoff=0.71  resonance=10%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=24.0ms  hold=23.0ms  decay=0.37s  sustain=0.71  release=0.35s
+Env 2: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Free
+LFO 2: rate=5  mode=Retrig
+
+Macro 1 "Traverse": 79%
+Macro 2 "Anvil": 63%
+Macro 3 "Contact": 50%
+Macro 4 "Afterimage": 32%
+
+FX chain:
+  - FXReverb (wet=15%)
+  - FXFlanger (wet=17%)
+
+Mod matrix (recognized routes only):
+  - lfo0 -> oscillator0.table_position: +37%, bipolar
+  - lfo1 -> oscillator0.warp_amount: +35%
+  - macro1 -> oscillator0.warp_amount2: +21%
+  - macro1 -> fx1.wet: +15%
+  - macro2 -> oscillator0.volume: +31%, bipolar
+  - macro3 -> fx0.wet: +28%
+  - macro3 -> env0.release: +15%
+
+Global: master_volume=0.37  mono=off  poly=4

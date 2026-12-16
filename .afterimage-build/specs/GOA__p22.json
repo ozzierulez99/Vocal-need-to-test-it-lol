@@ -1,0 +1,163 @@
+{
+ "name": "Wind-Up Sprite",
+ "description": "Two quick ticks, a hesitation, then a last small flick of the same pitch.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 156.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.01,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.63,
+   "resonance": 17.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.16,
+   "sustain": 1.0,
+   "release": 0.065
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Envelope",
+   "rate": 1.25,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.016,
+     "y": 0.95,
+     "tension": 0.5
+    },
+    {
+     "x": 0.045,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.071,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.091,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.105,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.133,
+     "y": 0.47,
+     "tension": 0.5
+    },
+    {
+     "x": 0.164,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.434,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.445,
+     "y": 0.52,
+     "tension": 0.5
+    },
+    {
+     "x": 0.477,
+     "y": 0.33,
+     "tension": 0.5
+    },
+    {
+     "x": 0.52,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 22.0,
+    "kParamDelay": 6.0,
+    "kParamWidth": 57.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator0.volume",
+   "amount": 52.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 11.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.48,
+  "portamento_time": 0.0
+ }
+}

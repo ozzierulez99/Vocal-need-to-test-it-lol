@@ -1,0 +1,144 @@
+{
+ "name": "Memory Card Glass",
+ "description": "Keys. A bell-tipped electric key with a compact, clean body. A high sine overtone contributes a hard edge for a few frames of the note.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "fm_piano",
+   "table_position": 120.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.49,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 4.0,
+   "fine": -7.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.17,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.7,
+   "resonance": 5.0,
+   "drive": 1.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.59,
+   "sustain": 0.24,
+   "release": 0.145
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.0,
+   "decay": 0.059,
+   "sustain": 0.0,
+   "release": 0.031
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Glass",
+   "value": 49.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamRate": 0.72,
+    "kParamDepth": 4.0,
+    "kParamDelay": 6.0,
+    "kParamFeedback": 7.0,
+    "kParamFilt": 9200.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 10.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 29.0,
+    "kParamDelay": 11.0,
+    "kParamWidth": 62.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.35,
+  "mono": false,
+  "poly_count": 10.0,
+  "portamento_time": 0.0
+ }
+}

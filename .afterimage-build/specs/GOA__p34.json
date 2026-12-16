@@ -1,0 +1,109 @@
+{
+ "name": "Loose Carbon",
+ "description": "Two pitches rub at the onset and gradually settle to a near-unison.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.48,
+   "pan": -7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 3.0,
+   "volume": 0.34,
+   "pan": 7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "bend",
+   "warp_amount": 0.14,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 8.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.016,
+   "hold": 0.0,
+   "decay": 0.9,
+   "sustain": 0.51,
+   "release": 0.22
+  },
+  {
+   "attack": 0.003,
+   "hold": 0.036,
+   "decay": 0.64,
+   "sustain": 0.0,
+   "release": 0.2
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Slip",
+   "value": 63.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 27,
+    "kParamDelay": 16,
+    "kParamWidth": 64
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.fine",
+   "amount": -34.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.4,
+  "portamento_time": 0.0
+ }
+}

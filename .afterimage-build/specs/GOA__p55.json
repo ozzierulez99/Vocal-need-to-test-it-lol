@@ -1,0 +1,499 @@
+{
+ "name": "Wrong Staircase",
+ "description": "An eight-note contour has a five-step accent that crosses the bar line.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "digital_fm",
+   "table_position": 41.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.63,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "warp_mode": "bend",
+   "warp_amount": 0.08,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.49,
+   "resonance": 19.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0035,
+   "hold": 0.014,
+   "decay": 0.18,
+   "sustain": 0.19,
+   "release": 0.06
+  },
+  {
+   "attack": 0.002,
+   "hold": 0.009,
+   "decay": 0.075,
+   "sustain": 0.0,
+   "release": 0.035
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 16.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "key_track",
+   "destination": "filter0.cutoff",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.37,
+  "portamento_time": 0.0
+ },
+ "arp": {
+  "enabled": true,
+  "shape": "pattern",
+  "rate": 0.5,
+  "gate": 100.0,
+  "dotted": false,
+  "triplets": false,
+  "pattern_step_beats": 0.25,
+  "pattern": [
+   {
+    "step": 0,
+    "note_offset": 12,
+    "length_steps": 0.88
+   },
+   {
+    "step": 1,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 2,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 3,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 4,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 5,
+    "note_offset": 12,
+    "length_steps": 0.88
+   },
+   {
+    "step": 6,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 7,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 8,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 9,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 10,
+    "note_offset": 14,
+    "length_steps": 0.88
+   },
+   {
+    "step": 11,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 12,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 13,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 14,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 15,
+    "note_offset": 14,
+    "length_steps": 0.88
+   },
+   {
+    "step": 16,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 17,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 18,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 19,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 20,
+    "note_offset": 19,
+    "length_steps": 0.88
+   },
+   {
+    "step": 21,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 22,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 23,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 24,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 25,
+    "note_offset": 19,
+    "length_steps": 0.88
+   },
+   {
+    "step": 26,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 27,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 28,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 29,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 30,
+    "note_offset": 21,
+    "length_steps": 0.88
+   },
+   {
+    "step": 31,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 32,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 33,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 34,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 35,
+    "note_offset": 24,
+    "length_steps": 0.88
+   },
+   {
+    "step": 36,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 37,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 38,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 39,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 40,
+    "note_offset": 12,
+    "length_steps": 0.88
+   },
+   {
+    "step": 41,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 42,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 43,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 44,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 45,
+    "note_offset": 12,
+    "length_steps": 0.88
+   },
+   {
+    "step": 46,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 47,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 48,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 49,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 50,
+    "note_offset": 14,
+    "length_steps": 0.88
+   },
+   {
+    "step": 51,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 52,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 53,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 54,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 55,
+    "note_offset": 14,
+    "length_steps": 0.88
+   },
+   {
+    "step": 56,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 57,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 58,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 59,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 60,
+    "note_offset": 19,
+    "length_steps": 0.88
+   },
+   {
+    "step": 61,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 62,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 63,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 64,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 65,
+    "note_offset": 19,
+    "length_steps": 0.88
+   },
+   {
+    "step": 66,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 67,
+    "note_offset": 12,
+    "length_steps": 0.41
+   },
+   {
+    "step": 68,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 69,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 70,
+    "note_offset": 21,
+    "length_steps": 0.88
+   },
+   {
+    "step": 71,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 72,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 73,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 74,
+    "note_offset": 2,
+    "length_steps": 0.41
+   },
+   {
+    "step": 75,
+    "note_offset": 24,
+    "length_steps": 0.88
+   },
+   {
+    "step": 76,
+    "note_offset": 7,
+    "length_steps": 0.41
+   },
+   {
+    "step": 77,
+    "note_offset": 0,
+    "length_steps": 0.41
+   },
+   {
+    "step": 78,
+    "note_offset": 9,
+    "length_steps": 0.41
+   },
+   {
+    "step": 79,
+    "note_offset": 2,
+    "length_steps": 1.0
+   }
+  ]
+ }
+}

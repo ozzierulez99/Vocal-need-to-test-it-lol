@@ -1,0 +1,25 @@
+{
+ "key": "GOA:p63:dotted8",
+ "book": "GOA",
+ "source_file": "GOATED-RECIPES.md",
+ "anchor": "page-63",
+ "lines": "4017-4083",
+ "orig_id": "56/80 variant",
+ "orig_name": "Two Open Windows - Dotted Eighth",
+ "parent": "GOA:p63",
+ "bank": "01 Signature Instruments",
+ "folder": "Rhythm & Echoes",
+ "name": "Two Open Windows - Dotted Eighth",
+ "role": "RHYTHM & ECHOES",
+ "compat": "Core",
+ "transition_use": "",
+ "special_notes": [
+  "Tempo-synced dotted-eighth variation"
+ ],
+ "final_name": "Two Open Windows - Dotted Eighth",
+ "planned_path": "01 Signature Instruments/Rhythm & Echoes/Two Open Windows - Dotted Eighth.SerumPreset",
+ "status": "Scrapped",
+ "scrap_reason": "Defining setting (BPM-synced dotted-1/8 Delay division) has no documented encoding in the installed parameter map; the recipe requires resolving it in the Serum UI. Scrapped per user: no manual input. Parent Two Open Windows is delivered.",
+ "generation": "Not applicable",
+ "readback": "Not applicable"
+}

@@ -1,0 +1,38 @@
+Preset: Kick Veneer
+Description: A short triangle-sub thump with a replaceable upper attack for low-register finger drumming. MIDI 36–48 tunes the body. A transient-light source can still add color over the pitched hit.
+Author: serum-mcp
+
+Osc A: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.21  pan=+0  sample=/home/user/Vocal-need-to-test-it-lol/.afterimage-build/serum_root/Samples/User/serum-mcp/smp_398d4811ea2a2fc5.wav  warp=fm(0.00)  loop=off (one-shot)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.08  pan=+0  sub_shape=triangle
+
+Filter 1: ON   type=highpass_12  cutoff=0.37  resonance=7%  drive=2%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=1.5ms  hold=13.0ms  decay=0.24s  sustain=0.00  release=0.06s
+Env 2: attack=1.0ms  hold=8.0ms  decay=0.11s  sustain=0.00  release=0.04s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=5  mode=Envelope
+
+Macro 1 "Overlay": 33%
+Macro 2 "Weight": 22%
+Macro 3 "Knock": 20%
+
+FX chain:
+  - FXDistortion (wet=9%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator4.volume: +24%
+  - lfo0 -> oscillator1.volume: +18%
+  - macro0 -> oscillator1.volume: +33%
+  - macro0 -> oscillator4.volume: -8%
+  - macro1 -> env1.decay: +14%
+  - velocity -> oscillator1.volume: +7%
+  - macro2 -> filter0.cutoff: -14%
+  - macro2 -> fx0.wet: +13%
+
+Global: master_volume=0.52  mono=on  poly=1

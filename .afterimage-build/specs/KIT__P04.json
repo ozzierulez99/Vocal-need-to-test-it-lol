@@ -1,0 +1,180 @@
+{
+ "name": "Paper Tear",
+ "description": "Scraped foley backbeat. An onset, a gathering scrape and a small tuck at the end. Filter motion makes one pink-noise source suggest changing pressure on paper.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.18,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.48,
+   "resonance": 28.0,
+   "drive": 8.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.385,
+   "sustain": 0.0,
+   "release": 0.048
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 5.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.05,
+     "y": 0.18,
+     "tension": 0.5
+    },
+    {
+     "x": 0.13,
+     "y": 0.47,
+     "tension": 0.5
+    },
+    {
+     "x": 0.19,
+     "y": 0.29,
+     "tension": 0.5
+    },
+    {
+     "x": 0.31,
+     "y": 0.68,
+     "tension": 0.5
+    },
+    {
+     "x": 0.38,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.83,
+     "tension": 0.5
+    },
+    {
+     "x": 0.55,
+     "y": 0.58,
+     "tension": 0.5
+    },
+    {
+     "x": 0.62,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.76,
+     "y": 0.46,
+     "tension": 0.5
+    },
+    {
+     "x": 0.8,
+     "y": 0.54,
+     "tension": 0.5
+    },
+    {
+     "x": 0.89,
+     "y": 0.14,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 60.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 41.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 3100.0,
+    "kParamGain1": -2.2,
+    "kParamFreq2": 8500.0,
+    "kParamGain2": -1.1
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 58.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator3.volume",
+   "amount": 12.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.48,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

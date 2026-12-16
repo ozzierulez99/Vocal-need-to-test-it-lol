@@ -1,0 +1,32 @@
+Preset: Drive Bay Pending
+Description: Sweep / Ident. A single held note starts as a stable tone, then adds an upper cue and a cold wash. It suggests an interface state change while leaving the melody to the player.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.50  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc B: ON   octave=+1  volume=0.00  pan=+10  wavetable=harmonic_smooth  table_pos=93.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.00  pan=+0  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.49  resonance=11%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=90.0ms  decay=0.71s  sustain=0.67  release=0.42s
+Env 2: attack=410.0ms  decay=0.74s  sustain=0.20  release=0.26s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=1  mode=Envelope
+
+Macro 1 "Reflection": 32%
+
+FX chain:
+  - FXReverb (wet=16%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +33%
+  - lfo0 -> filter0.cutoff: +26%
+  - env1 -> oscillator3.volume: +13%
+  - macro0 -> fx0.wet: +21%
+
+Global: master_volume=0.35  mono=off  poly=6

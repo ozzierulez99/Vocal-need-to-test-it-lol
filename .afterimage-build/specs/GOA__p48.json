@@ -1,0 +1,114 @@
+{
+ "name": "Black Ice",
+ "description": "A fast two-part pitch scoop reads like a kick before the bass locks to pitch.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "round_rect",
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.68,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.43,
+   "resonance": 12.0,
+   "drive": 8.0,
+   "stereo": 50.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0025,
+   "hold": 0.028,
+   "decay": 0.4,
+   "sustain": 0.84,
+   "release": 0.098
+  },
+  {
+   "attack": 0.001,
+   "hold": 0.004,
+   "decay": 0.04,
+   "sustain": 0.0,
+   "release": 0.024
+  },
+  {
+   "attack": 0.021,
+   "hold": 0.009,
+   "decay": 0.092,
+   "sustain": 0.0,
+   "release": 0.044
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Skid",
+   "value": 66.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 21
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator4.pitch",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env2",
+   "destination": "oscillator4.pitch",
+   "amount": -15.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "env1",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.39,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "name": "Monolith to Mist",
+ "description": "A centered note grows into a glossy mist only when you hold it out.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "dying_sine",
+   "table_position": 71.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.41,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 96.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.17,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.56,
+   "resonance": 13.0,
+   "drive": 2.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.008,
+   "hold": 0.0,
+   "decay": 0.34,
+   "sustain": 0.82,
+   "release": 0.24
+  }
+ ],
+ "lfos": [
+  {
+   "mode": "Envelope",
+   "rate": 0.75,
+   "beat_sync": false,
+   "mono": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.15,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.41,
+     "y": 0.34,
+     "tension": 0.5
+    },
+    {
+     "x": 0.74,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 1.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Mist",
+   "value": 68.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXHyperD",
+   "rack": 0,
+   "wet": 2.0,
+   "params": {
+    "kParamRate": 25.0,
+    "kParamDetune": 18.0,
+    "kParamUnison": 4.0,
+    "kParamDimESize": 30.0,
+    "kParamDimEWet": 32.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 5.0,
+   "params": {
+    "kParamType": "kSpace",
+    "kParamSize": 59.0,
+    "kParamDelay": 16.0,
+    "kParamWidth": 91.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "fx0.wet",
+   "amount": 45.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "fx1.wet",
+   "amount": 40.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.44,
+  "portamento_time": 0.0
+ }
+}

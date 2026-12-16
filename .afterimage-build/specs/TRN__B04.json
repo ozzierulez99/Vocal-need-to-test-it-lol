@@ -1,0 +1,141 @@
+{
+ "name": "Glass Dilute",
+ "description": "Harmonic tail \u00b7 Underlay. A soft upper chord loses definition as its bright stroke falls away. A long, late return gives the outgoing harmony a distant afterimage.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "flute",
+   "table_position": 144.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.24,
+   "pan": 0.0,
+   "unison": 2.0,
+   "detune": 0.039,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "harmonic_smooth",
+   "table_position": 119.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": -13.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.09,
+   "pan": 11.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "highpass_12",
+   "cutoff": 0.34,
+   "resonance": 5.0,
+   "drive": 0.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "output_routing": "parallel"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.13,
+   "hold": 0.0,
+   "decay": 0.98,
+   "sustain": 0.35,
+   "release": 0.37
+  },
+  {
+   "attack": 0.09,
+   "hold": 0.0,
+   "decay": 0.48,
+   "sustain": 0.0,
+   "release": 0.14
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Edge",
+   "value": 30.0
+  },
+  {
+   "name": "Wash",
+   "value": 35.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 13.0,
+   "params": {
+    "kParamRate": 0.3,
+    "kParamDepth": 7.0,
+    "kParamDelay": 10.0,
+    "kParamFeedback": 4.0,
+    "kParamFilt": 10500.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 15.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 65.0,
+    "kParamDelay": 86.0,
+    "kParamWidth": 92.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 28.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "macro1",
+   "destination": "fx1.wet",
+   "amount": 35.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.24,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

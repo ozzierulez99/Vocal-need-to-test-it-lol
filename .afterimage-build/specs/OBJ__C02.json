@@ -1,0 +1,294 @@
+{
+ "name": "Clock Hands",
+ "description": "Pitched dry ostinato with ticking tail. A clean small resonator plays the note. Three faint paired ticks keep moving around its edge when held, like a clock continuing inside a little music-box body.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.5,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 6.0,
+   "volume": 0.0,
+   "pan": 7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 2.0,
+   "semitone": 5.0,
+   "fine": -15.0,
+   "volume": 0.0,
+   "pan": -9.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "noise_type": "Pink",
+   "volume": 0.0,
+   "pan": 4.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.68,
+   "resonance": 17.0,
+   "drive": 4.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.003,
+   "hold": 0.0,
+   "decay": 0.285,
+   "sustain": 0.32,
+   "release": 0.094
+  },
+  {
+   "attack": 0.0018,
+   "hold": 0.0,
+   "decay": 0.09,
+   "sustain": 0.0,
+   "release": 0.023
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 2.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.117,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.135,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.21,
+     "tension": 0.5
+    },
+    {
+     "x": 0.181,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.218,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.236,
+     "y": 0.43,
+     "tension": 0.5
+    },
+    {
+     "x": 0.258,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.435,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.448,
+     "y": 0.76,
+     "tension": 0.5
+    },
+    {
+     "x": 0.467,
+     "y": 0.23,
+     "tension": 0.5
+    },
+    {
+     "x": 0.49,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.52,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.535,
+     "y": 0.36,
+     "tension": 0.5
+    },
+    {
+     "x": 0.558,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.748,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.766,
+     "y": 0.61,
+     "tension": 0.5
+    },
+    {
+     "x": 0.791,
+     "y": 0.13,
+     "tension": 0.5
+    },
+    {
+     "x": 0.82,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.845,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.859,
+     "y": 0.25,
+     "tension": 0.5
+    },
+    {
+     "x": 0.88,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Mechanism",
+   "value": 46.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 42.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 21.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 552.0,
+    "kParamGain1": -1.7,
+    "kParamFreq2": 5600.0,
+    "kParamGain2": -1.5
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 17.0,
+    "kParamDelay": 14.0,
+    "kParamWidth": 66.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 30.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator2.volume",
+   "amount": 44.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 38.0,
+   "bipolar": false,
+   "aux_source": "macro0",
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 14.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.44,
+  "mono": false,
+  "poly_count": 8.0,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,34 @@
+Preset: Isobars After Midnight
+Description: Pad. A softly bowed weather-map bed. Two close, slightly offset voices open slowly, then drift together like one tape transport.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.44  pan=-8  wavetable=analog_warm  table_pos=76.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.24  pan=+8  wavetable=pwm  table_pos=96.0  warp=fm(0.00)  unison=2  detune=0.04
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: ON   octave=+0  volume=0.01  pan=+0  noise_type=Pink
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=lowpass_12  cutoff=0.43  resonance=10%  drive=7%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=950.0ms  decay=1.80s  sustain=0.77  release=1.45s
+Env 2: attack=1420.0ms  decay=2.40s  sustain=0.35  release=0.78s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+LFO 1: rate=0  mode=Free  mono
+
+Macro 1 "Tracking": 36%
+Macro 2 "Hiss": 12%
+
+FX chain:
+  - FXDistortion (wet=22%)
+  - FXReverb (wet=13%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +12%
+  - lfo0 -> oscillator0.fine: +5%, bipolar
+  - lfo0 -> oscillator1.fine: +5%, bipolar
+  - macro1 -> oscillator3.volume: +8%
+
+Global: master_volume=0.32  mono=off  poly=8

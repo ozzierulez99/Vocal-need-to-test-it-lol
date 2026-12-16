@@ -1,0 +1,211 @@
+{
+ "name": "Distant Front",
+ "description": "Playable storm-toned pedal. A soft centered tone appears through a slower, wavering brown-noise bed. A quiet upper anchor gives the rumble a note you can follow.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": -1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.49,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "master"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 5.0,
+   "volume": 0.0,
+   "pan": 7.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter",
+   "warp_mode": "bend",
+   "warp_amount": 0.21
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "Brown",
+   "volume": 0.12,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.4,
+   "resonance": 16.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.134,
+   "hold": 0.0,
+   "decay": 1.04,
+   "sustain": 0.59,
+   "release": 0.43
+  },
+  {
+   "attack": 0.42,
+   "hold": 0.0,
+   "decay": 0.73,
+   "sustain": 0.52,
+   "release": 0.29
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 0.57,
+   "mode": "Free",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "dotted": false,
+   "triplets": false,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "tension": 0.5
+    },
+    {
+     "x": 0.16,
+     "y": 0.9,
+     "tension": 0.5
+    },
+    {
+     "x": 0.29,
+     "y": 0.47,
+     "tension": 0.5
+    },
+    {
+     "x": 0.43,
+     "y": 0.6,
+     "tension": 0.5
+    },
+    {
+     "x": 0.62,
+     "y": 0.16,
+     "tension": 0.5
+    },
+    {
+     "x": 0.83,
+     "y": 0.38,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.5,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Storm",
+   "value": 26.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 45.0,
+   "params": {
+    "kParamMode": "kTapeSat",
+    "kParamDrive": 24.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 235.0,
+    "kParamGain1": -2.4,
+    "kParamFreq2": 1850.0,
+    "kParamGain2": -1.5
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 11.0,
+   "params": {
+    "kParamType": "kVintage",
+    "kParamSize": 29.0,
+    "kParamDelay": 20.0,
+    "kParamWidth": 68.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 32.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 22.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "lfo0",
+   "destination": "filter0.cutoff",
+   "amount": 10.0,
+   "bipolar": true,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator3.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 15.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.45,
+  "mono": false,
+  "poly_count": 5.0,
+  "portamento_time": 0.0
+ }
+}

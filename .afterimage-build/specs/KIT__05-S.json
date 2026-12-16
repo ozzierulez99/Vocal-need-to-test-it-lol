@@ -1,0 +1,184 @@
+{
+ "name": "Clap - UV Steps White Hall Clap",
+ "description": "Club clap. A three-contact noise attack over a lower noise bed and bright but short stereo room.",
+ "oscillators": [
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "noise_type": "White",
+   "volume": 0.14,
+   "pan": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "bandpass_12",
+   "cutoff": 0.65,
+   "resonance": 19.0,
+   "drive": 6.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.0013,
+   "hold": 0.0,
+   "decay": 0.132,
+   "sustain": 0.0,
+   "release": 0.031
+  }
+ ],
+ "lfos": [
+  {
+   "rate": 10.0,
+   "mode": "Envelope",
+   "beat_sync": false,
+   "mono": false,
+   "delay": 0.0,
+   "rise": 0.0,
+   "smooth": 0.0,
+   "rate10x": false,
+   "curve": [
+    {
+     "x": 0.0,
+     "y": 0.88,
+     "tension": 0.5
+    },
+    {
+     "x": 0.06,
+     "y": 0.55,
+     "tension": 0.5
+    },
+    {
+     "x": 0.095,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.145,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.169,
+     "y": 0.78,
+     "tension": 0.5
+    },
+    {
+     "x": 0.23,
+     "y": 0.36,
+     "tension": 0.5
+    },
+    {
+     "x": 0.27,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.31,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.34,
+     "y": 1.0,
+     "tension": 0.5
+    },
+    {
+     "x": 0.44,
+     "y": 0.52,
+     "tension": 0.5
+    },
+    {
+     "x": 0.55,
+     "y": 0.0,
+     "tension": 0.5
+    },
+    {
+     "x": 1.0,
+     "y": 0.0,
+     "tension": 0.5
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "name": "Room",
+   "value": 28.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 60.0,
+   "params": {
+    "kParamMode": "kSoftSat",
+    "kParamDrive": 32.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 610.0,
+    "kParamGain1": -1.8,
+    "kParamFreq2": 4100.0,
+    "kParamGain2": 1.8
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 12.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 28.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 88.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "lfo0",
+   "destination": "oscillator3.volume",
+   "amount": 52.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx2.wet",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.5,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

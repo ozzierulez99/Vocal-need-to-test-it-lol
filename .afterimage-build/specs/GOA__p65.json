@@ -1,0 +1,109 @@
+{
+ "name": "Melted Tail",
+ "description": "A firm little note with dark echoes whose edges keep drifting.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "pwm",
+   "table_position": 91.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.33,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": true,
+   "wavetable": "dying_sine",
+   "table_position": 58.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 4.0,
+   "volume": 0.22,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.56,
+   "resonance": 15.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.004,
+   "hold": 0.0,
+   "decay": 0.22,
+   "sustain": 0.12,
+   "release": 0.095
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Melt",
+   "value": 39.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDelay",
+   "rack": 0,
+   "wet": 33.0,
+   "params": {
+    "kParamTimeL": 0.187,
+    "kParamTimeR": 0.214,
+    "kParamBeatSync": false,
+    "kParamFeedback": 33.0,
+    "kParamFreq": 3100.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 7.0,
+   "params": {
+    "kParamRate": 0.23,
+    "kParamDepth": 7.4,
+    "kParamDelay": 12.0,
+    "kParamFeedback": 0.0,
+    "kParamFilt": 3500.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "macro0",
+   "destination": "fx1.wet",
+   "amount": 25.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": true,
+  "poly_count": 1.0,
+  "master_volume": 0.43,
+  "portamento_time": 0.0
+ }
+}

@@ -1,0 +1,28 @@
+Preset: Painted Strings
+Description: Short analog string stab. A saw stroke, a shorter wide analog shadow and a quick high-pass color form an immediate classic chord stab.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.32  pan=-12  wavetable=analog_warm  table_pos=88.0  warp=fm(0.00)  unison=3  detune=0.05
+Osc B: ON   octave=+1  volume=0.00  pan=+12  wavetable=analog_warm  table_pos=88.0  warp=fm(0.00)  unison=3  detune=0.04
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: ON   octave=+0  volume=0.31  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=highpass_12  cutoff=0.39  resonance=9%  drive=3%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=14.0ms  decay=0.26s  sustain=0.20  release=0.09s
+Env 2: attack=8.0ms  decay=0.08s  sustain=0.00  release=0.03s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+FX chain:
+  - FXDistortion (wet=48%)
+  - FXEQ (wet=100%)
+  - FXReverb (wet=11%)
+
+Mod matrix (recognized routes only):
+  - env1 -> oscillator1.volume: +37%
+  - velocity -> oscillator4.volume: +13%
+
+Global: master_volume=0.42  mono=off  poly=8

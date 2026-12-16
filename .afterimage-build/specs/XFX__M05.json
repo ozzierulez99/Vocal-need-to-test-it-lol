@@ -1,0 +1,144 @@
+{
+ "name": "Seven from One",
+ "description": "Effect first. Hyper at 7 voices, Detune 77 and 94% wet. It receives a narrow core, with the source oscillator unison set to one.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_warm",
+   "table_position": 93.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.57,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": true,
+   "wavetable": "analog_basic",
+   "table_position": 0.0,
+   "octave": 1.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.0,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0,
+   "filter_routing": "filter"
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_24",
+   "cutoff": 0.64,
+   "resonance": 11.0,
+   "drive": 3.0,
+   "stereo": 50.0,
+   "wet": 100.0,
+   "key_track": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.026,
+   "hold": 0.0,
+   "decay": 0.49,
+   "sustain": 0.72,
+   "release": 0.18
+  },
+  {
+   "attack": 0.007,
+   "hold": 0.0,
+   "decay": 0.115,
+   "sustain": 0.0,
+   "release": 0.036
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Anchor",
+   "value": 0.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXHyperD",
+   "rack": 0,
+   "wet": 94.0,
+   "params": {
+    "kParamRate": 47.0,
+    "kParamDetune": 77.0,
+    "kParamUnison": 7.0,
+    "kParamDimESize": 10.0,
+    "kParamDimEWet": 0.0
+   }
+  },
+  {
+   "type": "FXEQ",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamFreq1": 290.0,
+    "kParamGain1": -2.9,
+    "kParamFreq2": 3940.0,
+    "kParamGain2": -2.4
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 9.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 24.0,
+    "kParamDelay": 21.0,
+    "kParamWidth": 72.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "env1",
+   "destination": "oscillator1.volume",
+   "amount": 26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "velocity",
+   "destination": "filter0.cutoff",
+   "amount": 13.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "fx0.wet",
+   "amount": -26.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "master_volume": 0.36,
+  "mono": false,
+  "poly_count": 4.0,
+  "portamento_time": 0.0
+ }
+}

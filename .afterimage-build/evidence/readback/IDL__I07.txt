@@ -1,0 +1,29 @@
+Preset: Coax Low End
+Description: Bass. A slightly nasal saw-style bass with softened peaks. Brief cutoff motion gives it enough articulation to carry a two-note loop.
+Author: serum-mcp
+
+Osc A: ON   octave=+0  volume=0.44  pan=+0  wavetable=analog_warm  table_pos=116.0  warp=fm(0.00)
+Osc B: ON   octave=+0  volume=0.19  pan=+0  wavetable=analog_basic  table_pos=0.0  warp=fm(0.00)
+Osc C: off  octave=+0  volume=0.75  pan=+0  wavetable=default  table_pos=0.0  warp=fm(0.00)
+Osc Noise: off  octave=+0  volume=0.75  pan=+0  noise_type=White
+Osc Sub: off  octave=+0  volume=0.75  pan=+0  sub_shape=saw
+
+Filter 1: ON   type=moog_lowpass_24  cutoff=0.39  resonance=17%  drive=11%  stereo=50%
+Filter 2: off  type=lowpass_24  cutoff=0.50  resonance=10%  drive=0%  stereo=50%
+
+Env 1: attack=12.0ms  decay=0.26s  sustain=0.67  release=0.11s
+Env 2: attack=4.0ms  decay=0.14s  sustain=0.00  release=0.04s
+Env 3: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+Env 4: attack=0.5ms  decay=1.00s  sustain=1.00  release=0.01s
+
+Macro 1 "Dull": 24%
+
+FX chain:
+  - FXDistortion (wet=23%)
+
+Mod matrix (recognized routes only):
+  - env1 -> filter0.cutoff: +22%
+  - macro0 -> filter0.cutoff: -15%
+  - velocity -> oscillator0.volume: +12%
+
+Global: master_volume=0.40  mono=on  poly=1

@@ -1,0 +1,104 @@
+{
+ "name": "Postcard With a Crease",
+ "description": "A sweet dry phrase catches and fuzzes where it overlaps its own echo.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 103.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.46,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.57,
+   "resonance": 15.0,
+   "drive": 3.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.005,
+   "hold": 0.0,
+   "decay": 0.17,
+   "sustain": 0.16,
+   "release": 0.077
+  }
+ ],
+ "lfos": [],
+ "macros": [
+  {
+   "name": "Push",
+   "value": 25.0
+  }
+ ],
+ "fx_chain": [
+  {
+   "type": "FXDelay",
+   "rack": 0,
+   "wet": 41.0,
+   "params": {
+    "kParamTimeL": 0.158,
+    "kParamTimeR": 0.158,
+    "kParamBeatSync": false,
+    "kParamFeedback": 23.0,
+    "kParamFreq": 4600.0
+   }
+  },
+  {
+   "type": "FXDistortion",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamMode": "kSoftClip",
+    "kParamDrive": 24.0
+   }
+  }
+ ],
+ "mod_routes": [
+  {
+   "source": "velocity",
+   "destination": "oscillator0.volume",
+   "amount": 17.0,
+   "bipolar": false,
+   "aux_inverted": false
+  },
+  {
+   "source": "macro0",
+   "destination": "oscillator0.volume",
+   "amount": 22.0,
+   "bipolar": false,
+   "aux_inverted": false
+  }
+ ],
+ "global": {
+  "mono": false,
+  "poly_count": 8.0,
+  "master_volume": 0.38,
+  "portamento_time": 0.0
+ }
+}

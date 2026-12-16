@@ -1,0 +1,100 @@
+{
+ "name": "Subway Glass",
+ "description": "A centered low note with a cold reverb that hangs only around its upper harmonics.",
+ "oscillators": [
+  {
+   "enabled": true,
+   "wavetable": "analog_mini",
+   "table_position": 146.0,
+   "octave": 0.0,
+   "semitone": 0.0,
+   "fine": 0.0,
+   "volume": 0.44,
+   "pan": 0.0,
+   "unison": 1.0,
+   "detune": 0.0
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": false
+  },
+  {
+   "enabled": true,
+   "sub_shape": "triangle",
+   "octave": 0.0,
+   "volume": 0.22,
+   "pan": 0.0
+  }
+ ],
+ "filters": [
+  {
+   "enabled": true,
+   "type": "lowpass_12",
+   "cutoff": 0.66,
+   "resonance": 17.0,
+   "drive": 0.0,
+   "wet": 100.0
+  },
+  {
+   "enabled": false
+  }
+ ],
+ "envelopes": [
+  {
+   "attack": 0.009,
+   "hold": 0.0,
+   "decay": 0.35,
+   "sustain": 0.78,
+   "release": 0.11
+  }
+ ],
+ "lfos": [],
+ "macros": [],
+ "fx_chain": [
+  {
+   "type": "FXSplit",
+   "rack": 0,
+   "wet": 100.0,
+   "params": {
+    "kParamModuleCount1": 0.0,
+    "kParamModuleCount2": 2.0,
+    "kParamFreq": 280.0
+   }
+  },
+  {
+   "type": "FXChorus",
+   "rack": 0,
+   "wet": 30.0,
+   "params": {
+    "kParamRate": 0.28,
+    "kParamDepth": 6.1,
+    "kParamDelay": 10.0,
+    "kParamFeedback": 0.0,
+    "kParamFilt": 4100.0
+   }
+  },
+  {
+   "type": "FXReverb",
+   "rack": 0,
+   "wet": 30.0,
+   "params": {
+    "kParamType": "kHall",
+    "kParamSize": 59.0,
+    "kParamDelay": 17.0,
+    "kParamWidth": 89.0
+   }
+  }
+ ],
+ "mod_routes": [],
+ "global": {
+  "mono": false,
+  "poly_count": 6.0,
+  "master_volume": 0.4,
+  "portamento_time": 0.0
+ }
+}
